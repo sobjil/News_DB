@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "retentionDays": 7,
-  "count": 149,
+  "count": 146,
   "events": [
     {
       "id": "156790271",
@@ -80,71 +80,6 @@
       "emoji": "📰",
       "flavor": "국제 기후변화협약 총회 소식이 전해졌지만 당장 우리 농장에 직접적인 영향은 없어요.",
       "weight": 1
-    },
-    {
-      "id": "156790160",
-      "agency": "해양수산부",
-      "title": "올해 일등어촌에 '경기 화성 궁평리마을' 선정",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790160",
-      "pubDate": "2026-11-22T00:00:00+09:00",
-      "scope": "어업",
-      "kind": "중립",
-      "strength": "약",
-      "emoji": "📰",
-      "flavor": "올해의 일등어촌 선정 발표 소식을 들으니 우리 어촌 마을도 멋진 체험 휴양마을로 가꿔보고 싶어지네요!",
-      "weight": 2
-    },
-    {
-      "id": "156790159",
-      "agency": "해양수산부",
-      "title": "민간·공공 협력으로 동유럽 물류거점 확보에 박차를 가한다",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790159",
-      "pubDate": "2026-11-22T00:00:00+09:00",
-      "scope": "무관",
-      "kind": "중립",
-      "strength": "약",
-      "emoji": "📰",
-      "flavor": "동유럽 물류거점 확보 소식은 반갑지만, 아쉽게도 우리 농장 경영에는 별다른 영향을 주지 않네요.",
-      "weight": 1
-    },
-    {
-      "id": "156790158",
-      "agency": "해양수산부",
-      "title": "김장철을 맞아 천일염과 젓갈에 대한 원산지 표시를 더 꼼꼼하게 점검한다",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790158",
-      "pubDate": "2026-11-22T00:00:00+09:00",
-      "scope": "직판",
-      "kind": "중립",
-      "strength": "약",
-      "emoji": "📰",
-      "flavor": "김장철 수산물 원산지 특별 점검이 시작되어 우리 농직판매장의 젓갈과 천일염 표시를 꼼꼼하게 확인했어요!",
-      "weight": 2
-    },
-    {
-      "id": "156790157",
-      "agency": "농림축산식품부",
-      "title": "민간 소독시설 활용 확대로 축산차량 방역체계 현장 중심으로 개선",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790157",
-      "pubDate": "2026-11-22T00:00:00+09:00",
-      "scope": "축산",
-      "kind": "중립",
-      "strength": "약",
-      "emoji": "📰",
-      "flavor": "가까운 민간 소독시설을 이용할 수 있게 되어 축산차량 방역과 이동이 훨씬 편리해졌어요!",
-      "weight": 2
-    },
-    {
-      "id": "156790277",
-      "agency": "해양수산부",
-      "title": "(동정) 해양수산부 장관, 실종 어선 '해광호' 선체 확인에 따른 실종자 구조 총력 지시",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156790277",
-      "pubDate": "2026-11-22T00:00:00+09:00",
-      "scope": "어업",
-      "kind": "재해",
-      "strength": "강",
-      "emoji": "🌀",
-      "flavor": "바다에서 안타까운 어선 실종 사고가 발생해 온 마을이 실종자들의 무사 구조를 간절히 바라고 있어요.",
-      "weight": 5
     },
     {
       "id": "156790453",
@@ -1939,6 +1874,32 @@
       "emoji": "🌀",
       "flavor": "고병원성 조류인플루엔자 확산 소식에 우리 농장도 가금류 방역 관리를 한층 강화하게 되었어요!",
       "weight": 5
+    },
+    {
+      "id": "156791269",
+      "agency": "행정안전부",
+      "title": "행정안전부 장관, 인천 옹진군 인근 부선(성진21호)-어선(민성2호) 충돌사고 관련 긴급지시",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791269",
+      "pubDate": "2026-11-29T00:00:00+09:00",
+      "scope": "어업",
+      "kind": "재해",
+      "strength": "약",
+      "emoji": "🌀",
+      "flavor": "인천 해상에서 어선 충돌 사고가 발생하여 해상 안전 점검과 주의가 필요해졌어요!",
+      "weight": 5
+    },
+    {
+      "id": "156791270",
+      "agency": "해양수산부",
+      "title": "해수부, 해양 위기 대응 역량 강화를 위한 민·관 소통의 장을 마련한다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791270",
+      "pubDate": "2026-11-29T00:00:00+09:00",
+      "scope": "무관",
+      "kind": "중립",
+      "strength": "약",
+      "emoji": "📰",
+      "flavor": "해운 선박 보안과 해적 피해 예방 연수회 소식이라 우리 농장이나 어가에는 특별한 영향이 없겠어요.",
+      "weight": 1
     }
   ]
 }
