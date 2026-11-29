@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T00:07:54.189911+00:00",
-  "count": 2425,
+  "updated": "2026-11-29T00:23:00.360694+00:00",
+  "count": 2429,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -61,6 +61,75 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "데이터로 읽는 우리 교육 제19호 발간",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791266",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-11-29T00:00:00+09:00",
+      "description": "데이터로 읽는 우리 교육 제19호 발간",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598675&tblKey=GMN",
+          "filename": "[교육부 11-30(월) 조간 보도참고자료] 데이터로 읽는 우리 교육 제19호 발간.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598676&tblKey=GMN",
+          "filename": "[별첨] 데이터로 읽는 우리 교육 2026년 제19호_데이터로 보는 디지털새싹 5년(2022~2026) 누적 110만 명, 무엇이 달라졌나.pdf"
+        }
+      ],
+      "_attAt": "2026-11-29T00:22:53.453701+00:00"
+    },
+    {
+      "title": "교육부 청년 실습생(청년인턴) 제도 운영 사례 발표회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791265",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-11-29T00:00:00+09:00",
+      "description": "교육부 청년 실습생(청년인턴) 제도 운영 사례 발표회 개최",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598674&tblKey=GMN",
+          "filename": "[교육부 11-30(월) 조간보도자료] 교육부 청년 실습생(청년인턴) 제도 운영 사례 발표회 개최.hwpx"
+        }
+      ],
+      "_attAt": "2026-11-29T00:22:53.453701+00:00"
+    },
+    {
+      "title": "아시아·태평양 경제협의체(APEC) 11개국 고위정책가들, 함께 교육의 미래를 논의한다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791264",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-11-29T00:00:00+09:00",
+      "description": "아시아·태평양 경제협의체(APEC) 11개국 고위정책가들, 함께 교육의 미래를 논의한다",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598673&tblKey=GMN",
+          "filename": "[교육부 11-30(월) 조간보도자료] 아시아·태평양 경제협의체(APEC) 11개국 고위정책가들, 함께 교육의 미래를 논의한다.hwpx"
+        }
+      ],
+      "_attAt": "2026-11-29T00:22:53.453701+00:00"
+    },
+    {
+      "title": "2026년 전국육아종합지원센터 운영 우수기관 시상 및 화합의 장 마련",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791263",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-11-29T00:00:00+09:00",
+      "description": "2026년 전국육아종합지원센터 운영 우수기관 시상 및 화합의 장 마련",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598672&tblKey=GMN",
+          "filename": "[교육부 11-30(월) 조간보도자료] 2026년 전국육아종합지원센터 운영 우수기관 시상 및 화합의 장 마련.hwpx"
+        }
+      ],
+      "_attAt": "2026-11-29T00:22:53.453701+00:00"
+    },
     {
       "title": "유럽국장, 독일 방문 결과",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791249",
