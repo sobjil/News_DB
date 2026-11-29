@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T02:52:54.650068+00:00",
-  "count": 2433,
+  "updated": "2026-11-29T03:07:59.834665+00:00",
+  "count": 2436,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -237,6 +237,58 @@
       "_attAt": "2026-11-29T02:07:53.967603+00:00"
     },
     {
+      "title": "우리나라 `25년 연구개발 투자(정부+민간) 총 139조 원",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791274",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-11-29T00:00:00+09:00",
+      "description": "우리나라 `25년 연구개발 투자(정부+민간) 총 139조 원 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "attachments": [],
+      "_attAt": "2026-11-29T03:07:53.072975+00:00"
+    },
+    {
+      "title": "인공지능 경쟁력의 기반, 2026 소프트웨어 주간 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791273",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-11-29T00:00:00+09:00",
+      "description": "- '전환·성장', '혁신·신뢰' 2개 주제로 13개 행사(11.30.~12.4.), 약 2만 5천 명 참석 예상 -- 소프트웨어 산업인의 날, 인공지능 × 소프트웨이브, 소프트웨어 산업전망 학술회의, 공개 소프트웨어 축제 등 열려 -",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598700&tblKey=GMN",
+          "filename": "261130 조간 (보도) AI 경쟁력의 기반, 2026 소프트웨어 주간 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598701&tblKey=GMN",
+          "filename": "261130 조간 (보도) AI 경쟁력의 기반, 2026 소프트웨어 주간 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-11-29T03:07:53.072975+00:00"
+    },
+    {
+      "title": "(주)리치빔의 불공정하도급거래행위 제재",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791272",
+      "agency": "공정거래위원회",
+      "agencyCode": "ftc",
+      "pubDate": "2026-11-29T00:00:00+09:00",
+      "description": "㈜리치빔, '피치양념치킨소스' 제조위탁 후 부당한 수령 거부 등 하도급법 위반행위 제재- 서면 미발급, 부당한 수령 거부, 대금 지연지급 및 지연이자 미지급 제재 -- 시정명령(향후 재발방지명령, 지연이자 지급명령) 부과 - 공정거래위원회(위원장 주병기, 이하 '공정위')는 ㈜리치빔(이하 '리치빔')이 수급사업자에게 양념치킨 소스 종류인 '피치양념치킨소스' 제조를 위탁하면서 ① 서면 발급 의무 위반, ② 부당한 수령 거부, ③ 대금 지연지급 및 지연이자 미지급 등 「하도급거래 공정화에 관한 법률」(이하 '하도급법') 위반 행위를 한",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598697&tblKey=GMN",
+          "filename": "261130(조간) (주)리치빔의 하도급법 위반행위 제재.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598698&tblKey=GMN",
+          "filename": "261130(조간) (주)리치빔의 하도급법 위반행위 제재.pdf"
+        }
+      ],
+      "_attAt": "2026-11-29T03:07:53.072975+00:00"
+    },
+    {
       "title": "유럽국장, 독일 방문 결과",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791249",
       "agency": "외교부",
@@ -321,8 +373,8 @@
           "filename": "261127 청년미래콘서트 보도자료(최종).pdf"
         }
       ],
-      "_attAt": "2026-11-28T20:52:54.500271+00:00",
-      "_attRev": 2
+      "_attAt": "2026-11-29T03:07:53.072975+00:00",
+      "_attRev": 3
     },
     {
       "title": "땅속 광섬유로 '작은 지진'의 파열 순간을 1000분의 1초 단위로 포착",
