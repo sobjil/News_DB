@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T07:22:58.991923+00:00",
-  "count": 2445,
+  "updated": "2026-11-29T07:38:05.346611+00:00",
+  "count": 2446,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -441,7 +441,7 @@
       "_attAt": "2026-11-29T04:22:54.749687+00:00"
     },
     {
-      "title": "노？사？정이 사회적대화를 통해 맺은 약속, 야간노동자 건강보호를 위한 현장의 실천으로 이어간다.",
+      "title": "노 사 정이 사회적대화를 통해 맺은 약속, 야간노동자 건강보호를 위한 현장의 실천으로 이어간다.",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791284",
       "agency": "고용노동부",
       "agencyCode": "moel",
@@ -486,6 +486,27 @@
         }
       ],
       "_attAt": "2026-11-29T07:22:53.651725+00:00"
+    },
+    {
+      "title": "근로복지공단, 업무상 질병 처리기간 단축으로 조직혁신대상 '대상' 수상",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791285",
+      "agency": "고용노동부",
+      "agencyCode": "moel",
+      "pubDate": "2026-11-29T00:00:00+09:00",
+      "description": "- 근골격계 질병 처리기간 195.2일에서 127.5일로 34.7% 단축- 처리건 수 12,207건(44.4%) 증가..업무처리 효율성과 전문성 동시 높여- 인공지능(AI)기술 도입, 질병별 전담조직 구축, 업무처리절차 개선 등 3대 혁신 추진 근로복지공단(이사장 박승흡)은 지난 27일 한국조직학회가 주관하는 '2026년 조직혁신대상'에서 최고상인 대상을 수상했다고 밝혔다. 이번 수상은 AI·조직·프로세스 3대 혁신을 통해 업무상 질병 처리체계를 근본적으로 개선하고, 업무량 증가에도 처리기간을 크게 단축한 성과를 인정받은 결과다. ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598768&tblKey=GMN",
+          "filename": "261129_보도자료_조직혁신대상 수상(근로복지공단).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598767&tblKey=GMN",
+          "filename": "261129_보도자료_조직혁신대상 수상(근로복지공단).pdf"
+        }
+      ],
+      "_attAt": "2026-11-29T07:38:02.305569+00:00"
     },
     {
       "title": "유럽국장, 독일 방문 결과",
