@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T23:14:51.397670+00:00",
-  "count": 2453,
+  "updated": "2026-11-29T23:29:48.381493+00:00",
+  "count": 2455,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -291,6 +291,48 @@
         }
       ],
       "_attAt": "2026-11-29T23:14:41.467123+00:00"
+    },
+    {
+      "title": "[보도참고] 의료기기 온라인 불법광고, 온라인 판매처 등을 통한 소비자 고지 추진",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791337",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "[보도참고] 의료기기 온라인 불법광고, 온라인 판매처 등을 통한 소비자 고지 추진",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598894&tblKey=GMN",
+          "filename": "[26.11.30.(월) 보도참고자료] 의료기기 온라인 불법광고, 온라인 판매처 등을 통한 소비자 고지 추진.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598893&tblKey=GMN",
+          "filename": "[26.11.30.(월) 보도참고자료] 의료기기 온라인 불법광고, 온라인 판매처 등을 통한 소비자 고지 추진.pdf"
+        }
+      ],
+      "_attAt": "2026-11-29T23:29:42.258535+00:00"
+    },
+    {
+      "title": "[보도참고] 식약처, 체외진단 인사이트 포럼 2026 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791336",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "[보도참고] 식약처, 체외진단 인사이트 포럼 2026 개최",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598891&tblKey=GMN",
+          "filename": "[26.11.30.(월) 보도참고자료] 식약처, 체외진단 인사이트 포럼 2026 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598892&tblKey=GMN",
+          "filename": "[26.11.30.(월) 보도참고자료] 식약처, 체외진단 인사이트 포럼 2026 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-11-29T23:29:42.258535+00:00"
     },
     {
       "title": "데이터로 읽는 우리 교육 제19호 발간",
