@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T09:52:54.918096+00:00",
-  "count": 2446,
+  "updated": "2026-11-29T10:07:58.128572+00:00",
+  "count": 2447,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -519,6 +519,27 @@
         }
       ],
       "_attAt": "2026-11-29T07:38:02.305569+00:00"
+    },
+    {
+      "title": "인천 강화 소(牛) 농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791324",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-11-29T00:00:00+09:00",
+      "description": "구제역 중앙사고수습본부(본부장 송미령 농림축산식품부 장관, 이하 '중수본')는 11월 29일(일) 인천 강화군 기존 방역지역 내 예찰 검사에서 소(牛) 농장 4호에서 구제역이 추가 확인되어 방역관리를 강화한다고 밝혔다. 1. 발생 상황 중수본은 이번 발생농장(4호)는 지난번 인천 강화 발생 3건(확진일 : 9월 16일, 9월 19일, 10월 28일) 관련 방역지역(3km) 내에 위치하여 이동제한 등 관리 중인 소 농장으로 해당 방역지역 해제를 위한 예찰 검사에서 구제역 양성축 24두를 확인하였다. ※ '26년 발생(총 20건) : ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598849&tblKey=GMN",
+          "filename": "(방역정책국-구제역방역과) 인천 강화 소(牛) 농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화(11. 29. 배포 시).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598850&tblKey=GMN",
+          "filename": "(방역정책국-구제역방역과) 인천 강화 소(牛) 농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화(11. 29. 배포 시).pdf"
+        }
+      ],
+      "_attAt": "2026-11-29T10:07:54.857712+00:00"
     },
     {
       "title": "유럽국장, 독일 방문 결과",
