@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T00:52:54.534214+00:00",
-  "count": 2429,
+  "updated": "2026-11-29T01:08:04.293332+00:00",
+  "count": 2430,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -129,6 +129,27 @@
         }
       ],
       "_attAt": "2026-11-29T00:22:53.453701+00:00"
+    },
+    {
+      "title": "강원대병원 및 제주대병원, 12월 1일부터 준보훈병원 진료 개시",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791267",
+      "agency": "국가보훈부",
+      "agencyCode": "mpva",
+      "pubDate": "2026-11-29T00:00:00+09:00",
+      "description": "261129 보도자료(강원대병원 및 제주대병원, 12월 1일부터 준보훈병원 진료 개시)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598678&tblKey=GMN",
+          "filename": "261129 보도자료(강원대병원 및 제주대병원, 12월 1일부터 준보훈병원 진료 개시)최종.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598677&tblKey=GMN",
+          "filename": "261129 보도자료(강원대병원 및 제주대병원, 12월 1일부터 준보훈병원 진료 개시)최종.pdf"
+        }
+      ],
+      "_attAt": "2026-11-29T01:08:01.430743+00:00"
     },
     {
       "title": "유럽국장, 독일 방문 결과",
