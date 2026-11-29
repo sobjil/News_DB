@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T13:37:55.494395+00:00",
+  "updated": "2026-11-29T13:52:56.669267+00:00",
   "count": 2447,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
@@ -512,16 +512,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198598768&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598772&tblKey=GMN",
           "filename": "261129_보도자료_조직혁신대상 수상(근로복지공단).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198598767&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598771&tblKey=GMN",
           "filename": "261129_보도자료_조직혁신대상 수상(근로복지공단).pdf"
         }
       ],
-      "_attAt": "2026-11-29T07:38:02.305569+00:00"
+      "_attAt": "2026-11-29T13:52:54.188414+00:00",
+      "_attRev": 1
     },
     {
       "title": "인천 강화 소(牛) 농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화",
