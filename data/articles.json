@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-29T21:08:11.902106+00:00",
-  "count": 2445,
+  "updated": "2026-11-29T21:22:59.456323+00:00",
+  "count": 2446,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -123,6 +123,27 @@
         }
       ],
       "_attAt": "2026-11-29T21:08:01.188976+00:00"
+    },
+    {
+      "title": "국가생물종목록 6만 2,604종 통계, 그림과 도표로 한눈에 본다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791328",
+      "agency": "기후에너지환경부",
+      "agencyCode": "mcee",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "▷ 국립생물자원관, '통계로 보는 국가생물다양성 2025' 발간기후에너지환경부 소속 국립생물자원관(관장 유호)은 우리나라 생물다양성 현황과 변화를 한눈에 볼 수 있는 '통계로 보는 국가생물다양성 2025(이하 통계자료집)'를 국가생물다양성 정보공유체계 누리집(kbr.go.kr)에 전자책(e-book)으로 11월 30일 공개한다고 밝혔다.이번 통계자료집에 따르면 국가생물종목록에 수록된 우리나라 생물종은 2024년 6만 1,230종에서 2025년 6만 2,604종으로 1,374종 늘었다. 국제적 멸종위기종은 4만 909종에서 4만 1,",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598865&tblKey=GMN",
+          "filename": "국가생물종목록 6만 2 604종 통계 그림과 도표로 한눈에 본다(보도자료)(자원관 11.30).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598866&tblKey=GMN",
+          "filename": "국가생물종목록 6만 2 604종 통계 그림과 도표로 한눈에 본다(보도자료)(자원관 11.30).pdf"
+        }
+      ],
+      "_attAt": "2026-11-29T21:22:56.020470+00:00"
     },
     {
       "title": "데이터로 읽는 우리 교육 제19호 발간",
