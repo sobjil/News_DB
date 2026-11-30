@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T05:48:53.298657+00:00",
-  "count": 2558,
+  "updated": "2026-11-30T06:03:54.090900+00:00",
+  "count": 2561,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -367,7 +367,8 @@
           "filename": "(261130) 국적과 관계없이 보편적인 행정서비스를 다문화가족 외국인 배우자의 행정편의 높인다(최종).pdf"
         }
       ],
-      "_attAt": "2026-11-29T23:59:45.285407+00:00"
+      "_attAt": "2026-11-30T06:03:41.938677+00:00",
+      "_attRev": 1
     },
     {
       "title": "'26.10월 산업활동동향 및 평가",
@@ -388,7 +389,8 @@
           "filename": "★261129 (보도자료) 10월 산업활동동향_Final.pdf"
         }
       ],
-      "_attAt": "2026-11-29T23:59:45.285407+00:00"
+      "_attAt": "2026-11-30T06:03:41.938677+00:00",
+      "_attRev": 1
     },
     {
       "title": "일 잘하는 6급 주무관 96명, 더 빨리 사무관 된다",
@@ -2405,6 +2407,69 @@
       "_attAt": "2026-11-30T05:48:47.100852+00:00"
     },
     {
+      "title": "[참고] 서소문고가 철거공사 붕괴사고 조사기간, 내년 1월 30일까지 연장",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791492",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "[참고] 서소문고가 철거공사 붕괴사고 조사기간, 내년 1월 30일까지 연장 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599498&tblKey=GMN",
+          "filename": "261130(참고) 서소문고가 철거공사 붕괴사고 조사기간, 내년 1월 30일까지 연장(건설안전과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599499&tblKey=GMN",
+          "filename": "261130(참고) 서소문고가 철거공사 붕괴사고 조사기간, 내년 1월 30일까지 연장(건설안전과).pdf"
+        }
+      ],
+      "_attAt": "2026-11-30T06:03:41.938677+00:00"
+    },
+    {
+      "title": "\"청년 장애인에게 필요한 변화, 직접 제안한다\" 제3차 청년 장애인정책 포럼 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791490",
+      "agency": "보건복지부",
+      "agencyCode": "mw",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "\"청년 장애인에게 필요한 변화, 직접 제안한다\" 제3차 청년 장애인정책 포럼 개최- 청년 장애인, 자립 지원 및 AI 정보 접근성 강화 등 실질적 정책 과제 논의 -【관련 국정과제】 79. 장애인 삶의 질 향상과 기본적 권리보장 보건복지부(장관 정은경)와 한국장애인개발원(원장 김정열)은 11월 30일(월) 서울시 마포구 소재 청년문화공간 JU에서 제3차 청년 장애인정책 포럼*을 개최해 청년 장애인의 자립과 정보 접근성 강화를 주제로 하여 주요 현안과 정책 개선 과제를 집중적으로 다루었다고 밝혔다. * 장애 청년이 자신의 삶과 일상을",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599473&tblKey=GMN",
+          "filename": "[보도참고자료] 청년 장애인에게 필요한 변화, 직접 제안한다 제3차 청년 장애인정책 포럼 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599474&tblKey=GMN",
+          "filename": "[보도참고자료] 청년 장애인에게 필요한 변화, 직접 제안한다 제3차 청년 장애인정책 포럼 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-11-30T06:03:41.938677+00:00"
+    },
+    {
+      "title": "꿈을 향한 도전, 「도약ON 학습지원사업」으로 함께합니다!",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791489",
+      "agency": "보건복지부",
+      "agencyCode": "mw",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "꿈을 향한 도전, 「도약ON 학습지원사업」으로 함께합니다!- 보건복지부·메가스터디교육,2027년 중3~고3 총 300명 온라인 학습지원 아동 모집 -- 12월 1일부터 14일까지 온라인 신청 접수 - 보건복지부(장관 정은경)와 메가스터디교육(회장 손주은)은 아동들이 자신의 꿈을 향해 도전하고 대학 진학의 기회를 넓힐 수 있도록 지원하는 「도약ON 학습지원사업」의 2027년도 참여 학생을 12월 1일(화)부터 모집한다고 밝혔다. 「도약ON 학습지원사업」은 '너의 꿈을 ON, 미래를 향해 도약!'이라는 의미를 담아, 학습 기회가 부족한",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599471&tblKey=GMN",
+          "filename": "[보도참고자료] 꿈을 향한 도전, 도약ON 학습지원사업으로 함께합니다!.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599472&tblKey=GMN",
+          "filename": "[보도참고자료] 꿈을 향한 도전, 도약ON 학습지원사업으로 함께합니다!.pdf"
+        }
+      ],
+      "_attAt": "2026-11-30T06:03:41.938677+00:00"
+    },
+    {
       "title": "데이터로 읽는 우리 교육 제19호 발간",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791266",
       "agency": "교육부",
@@ -2908,7 +2973,8 @@
           "filename": "(유통소비정책관-농축산위생품질팀) 축산물 위생관리의 디지털 전환 가금류 도축장 스마트해썹(HACCP) 시스템 전국 확대 오픈(11. 29. 11시부터).pdf"
         }
       ],
-      "_attAt": "2026-11-29T23:59:45.285407+00:00"
+      "_attAt": "2026-11-30T06:03:41.938677+00:00",
+      "_attRev": 1
     },
     {
       "title": "위성·스마트폰을 활용한 농업 AI 솔루션으로 아시아 농업시장 공략",
@@ -2929,7 +2995,8 @@
           "filename": "(농산업혁신정책관-스마트농업정책과) 위성·스마트폰을 활용한 농업 AI 솔루션으로 아시아 농업시장 공략(11. 29. 11시부터).pdf"
         }
       ],
-      "_attAt": "2026-11-29T23:59:45.285407+00:00"
+      "_attAt": "2026-11-30T06:03:41.938677+00:00",
+      "_attRev": 1
     },
     {
       "title": "[보도자료] 한성숙 국무총리, 인천 옹진군 해역 어선 충돌·침몰사고 관련 긴급지시",
@@ -2941,16 +3008,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198598902&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598910&tblKey=GMN",
           "filename": "261129 한성숙 국무총리 인천 옹진군 어선 충돌사고 관련 긴급지시.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198598903&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198598911&tblKey=GMN",
           "filename": "261129 한성숙 국무총리 인천 옹진군 어선 충돌사고 관련 긴급지시.pdf"
         }
       ],
-      "_attAt": "2026-11-29T23:59:45.285407+00:00"
+      "_attAt": "2026-11-30T06:03:41.938677+00:00",
+      "_attRev": 1
     },
     {
       "title": "농식품부, 폭염 등에 따른 배 열과 피해농가에 재해복구비 지원",
