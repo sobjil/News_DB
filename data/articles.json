@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T01:44:45.718308+00:00",
-  "count": 2497,
+  "updated": "2026-11-30T01:59:45.918845+00:00",
+  "count": 2498,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1106,6 +1106,32 @@
       "_attAt": "2026-11-30T01:29:43.241748+00:00"
     },
     {
+      "title": "'쉬었음' 청년 10명 중 8명은 일해 본 경험 있어... 청년고용, '눈높이' 넘어 '기회'에도 주목해야 (한국고용정보원, 『고용이슈』 가을호 발간)",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791400",
+      "agency": "고용노동부",
+      "agencyCode": "moel",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "- 청년에게 필요한 것은 다시 일할 수 있는 기회… 노동시장 '경력 사다리' 복원해야- 조사 대상 취업 청년 4명 중 3명은 당초 희망한 최소 임금보다 낮은 임금 받아- 일해 본 청년, 쉬고 있는 청년… 노동시장으로 돌아가는 길을 다시 설계할 필요한국고용정보원(원장 이창수)은 청년층의 노동시장 진입과 이탈, 일자리 선택, 국내외 청년고용정책을 분석한 『고용이슈』 2026년 가을호를 발간했다고 밝혔다.이번 호에서는 '청년 노동시장의 변화와 과제'를 기획주제로 경제활동인구조사, 청년패널조사, 청년 당사자 및 전문가 심층면접 등 다양한 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599141&tblKey=GMN",
+          "filename": "261129_보도자료_ 『고용이슈』 가을호 발간(한국고용정보원).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599142&tblKey=GMN",
+          "filename": "2026 고용이슈 가을호 (통합편집본).pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599144&tblKey=GMN",
+          "filename": "261129_보도자료_ 『고용이슈』 가을호 발간(한국고용정보원).pdf"
+        }
+      ],
+      "_attAt": "2026-11-30T01:59:41.352222+00:00"
+    },
+    {
       "title": "데이터로 읽는 우리 교육 제19호 발간",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791266",
       "agency": "교육부",
@@ -1565,8 +1591,8 @@
           "filename": "261129_보도자료_조직혁신대상 수상(근로복지공단).pdf"
         }
       ],
-      "_attAt": "2026-11-29T19:52:54.652562+00:00",
-      "_attRev": 2
+      "_attAt": "2026-11-30T01:59:41.352222+00:00",
+      "_attRev": 3
     },
     {
       "title": "인천 강화 소(牛) 농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화",
