@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T03:36:43.664554+00:00",
-  "count": 2543,
+  "updated": "2026-11-30T03:51:44.818082+00:00",
+  "count": 2544,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -2089,6 +2089,27 @@
         }
       ],
       "_attAt": "2026-11-30T03:21:42.004568+00:00"
+    },
+    {
+      "title": "한-체코 두코바니 신규원전(APR1000) 규제협력 추진",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791458",
+      "agency": "원자력안전위원회",
+      "agencyCode": "nssc",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "한-체코 두코바니 신규원전(APR1000) 규제협력 추진프라하서 규제기술 워크숍 개최…건설허가 심사 대비 안전규제 경험 공유 원자력안전위원회(위원장 최원호, 이하 원안위)는 11월 30일(월)부터 12월 3일(목)까지 4일간 체코 프라하에서 한국원자력안전기술원(KINS)과 체코 원자력안전청(SUJB, State Office for Nuclear Safety)의 기술지원기관인 체코 국립방사선방호연구소(SURO, Czech National Radiation Protection Institute) 간 원전 규제기술 워크숍을 개최한다고 밝",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599326&tblKey=GMN",
+          "filename": "261130_한-체코 두코바니 신규원전 규제협력 추진_보도자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599327&tblKey=GMN",
+          "filename": "261130_한-체코 두코바니 신규원전 규제협력 추진_보도자료.pdf"
+        }
+      ],
+      "_attAt": "2026-11-30T03:51:41.555278+00:00"
     },
     {
       "title": "데이터로 읽는 우리 교육 제19호 발간",
