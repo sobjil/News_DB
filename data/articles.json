@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T02:29:53.115833+00:00",
-  "count": 2522,
+  "updated": "2026-11-30T02:36:44.460091+00:00",
+  "count": 2523,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1644,6 +1644,27 @@
         }
       ],
       "_attAt": "2026-11-30T02:29:45.813837+00:00"
+    },
+    {
+      "title": "軍 대장 인사 및 신임 해병대사령관 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791430",
+      "agency": "국방부",
+      "agencyCode": "mnd",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "軍 대장 인사 및 신임 해병대사령관 발표□ 정부는 11월 30일부로 합동참모의장 및 차장, 육군참모총장, 공군참모총장 등 총 6명의 대장급 인선을 내정하고, 신임 해병대사령관 인사를 실시하였습니다.□ 합동참모의장에는 現 육군참모총장인 김규하 대장을 보직하고, 육군참모총장에는 現 합동참모차장인 권대원 중장을, 공군참모총장에는 現 국방정보본부장인 김준호 중장을, 지상작전사령관에는 現 지상작전사령부 부사령관인 서진하 중장을, 합동참모차장에는 現 해병대사령관인 주일석 중장을, 2작전사령관에는 現 육군참모차장인 최장식 중장을각각 대장으로 진",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599227&tblKey=GMN",
+          "filename": "261130 [국방부 보도자료] 軍 대장 인사 및 신임 해병대사령관 발표_게시.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599228&tblKey=GMN",
+          "filename": "261130 [국방부 보도자료] 軍 대장 인사 및 신임 해병대사령관 발표_게시.pdf"
+        }
+      ],
+      "_attAt": "2026-11-30T02:36:40.988031+00:00"
     },
     {
       "title": "데이터로 읽는 우리 교육 제19호 발간",
