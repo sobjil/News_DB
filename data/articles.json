@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T07:29:56.095409+00:00",
-  "count": 2571,
+  "updated": "2026-11-30T07:44:51.063447+00:00",
+  "count": 2576,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1121,16 +1121,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198599123&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599135&tblKey=GMN",
           "filename": "[보도자료]겨울 광릉숲을 찾는 붉은빛 손님들.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198599124&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599136&tblKey=GMN",
           "filename": "[보도자료]겨울 광릉숲을 찾는 붉은빛 손님들.pdf"
         }
       ],
-      "_attAt": "2026-11-30T01:29:43.241748+00:00"
+      "_attAt": "2026-11-30T07:44:40.812901+00:00",
+      "_attRev": 1
     },
     {
       "title": "법무부, 현장과 함께 동포 정착지원의 새 길 모색",
@@ -1142,16 +1143,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198599128&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599401&tblKey=GMN",
           "filename": "(보도자료) 법무부, 현장과 함께 동포 정착지원의 새 길 모색 (배포즉시보도).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198599127&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599400&tblKey=GMN",
           "filename": "(보도자료) 법무부, 현장과 함께 동포 정착지원의 새 길 모색 (배포즉시보도).pdf"
         }
       ],
-      "_attAt": "2026-11-30T01:29:43.241748+00:00"
+      "_attAt": "2026-11-30T07:44:40.812901+00:00",
+      "_attRev": 1
     },
     {
       "title": "'쉬었음' 청년 10명 중 8명은 일해 본 경험 있어... 청년고용, '눈높이' 넘어 '기회'에도 주목해야 (한국고용정보원, 『고용이슈』 가을호 발간)",
@@ -2602,7 +2604,7 @@
       "agency": "지식재산처",
       "agencyCode": "moip",
       "pubDate": "2026-11-30T00:00:00+09:00",
-      "description": "지식재산처가 이끈 자료 표준, 세계지식재산기구(WIPO) 국제표준으로 최초 채택 - 지식재산처·세계지식재산기구(WIPO) 공동 주도로 신규 표준 제정 - - 표준안 개발부터 회원국 합의까지...지식재산 자료 국제표준 논의 선도 - 지식재산처(처장 김용선)는 스위스 제네바에서 열린('26.11.23.~27.) 제14차 세계지식재산기구(WIPO) 표준위원회(CWS*)에서 세계지식재산기구(WIPO) 사무국과 공동으로 제정을 주도한 명칭 자료 정비표준(ST.93)이 신규 국제표준으로 채택되었다고 밝혔다. * CWS(Committee on ",
+      "description": "지식재산처가 이끈 자료 표준,세계지식재산기구(WIPO) 국제표준으로 최초 채택 - 지식재산처·세계지식재산기구(WIPO) 공동 주도로 신규 표준 제정 - - 표준안 개발부터 회원국 합의까지...지식재산 자료 국제표준 논의 선도 - 지식재산처(처장 김용선)는 스위스 제네바에서 열린('26.11.23.~27.) 제14차 세계지식재산기구(WIPO) 표준위원회(CWS*)에서 세계지식재산기구(WIPO) 사무국과 공동으로 제정을 주도한 명칭 자료 정비표준(ST.93)이 신규 국제표준으로 채택되었다고 밝혔다.* CWS(Committee on WI",
       "attachments": [
         {
           "ext": "hwpx",
@@ -2716,6 +2718,105 @@
         }
       ],
       "_attAt": "2026-11-30T07:29:41.895950+00:00"
+    },
+    {
+      "title": "지역 복지 현장 이끌 '핵심 리더' 70명 배출, 공공복지 미래 연다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791511",
+      "agency": "보건복지부",
+      "agencyCode": "mw",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "지역 복지 현장 이끌 '핵심 리더' 70명 배출, 공공복지 미래 연다- 지방정부 사회복지직 팀장급 공무원 장기교육 수료식 및 간담회 개최 -- 보건복지부는 지방정부 핵심리더 양성 지속 확대 추진 - 보건복지부(장관 정은경)는 한국보건복지인재원(원장 은민수, 이하 인재원)과 11월 30일(월) 오후 1시, 인재원 서래당(청주 흥덕구 소재)에서 공공복지의 미래를 여는 핵심리더 양성과정수료식 및 현수엽 제1차관 주재 간담회를 진행하였다고 밝혔다. 지방정부 사회복지직 팀장급 공무원을 대상으로 두 번째 수료생을 배출하는 이번 교육과정은 전국",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599592&tblKey=GMN",
+          "filename": "[보도참고자료] 지역 복지 현장 이끌 ‘핵심 리더’ 70명 배출, 공공복지 미래 연다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599593&tblKey=GMN",
+          "filename": "[보도참고자료] 지역 복지 현장 이끌 ‘핵심 리더’ 70명 배출, 공공복지 미래 연다.pdf"
+        }
+      ],
+      "_attAt": "2026-11-30T07:44:40.812901+00:00"
+    },
+    {
+      "title": "서부지방산림청, 벌목작업 중대재해 예방을 위한 합동점검 실시",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791510",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "서부지방산림청, 벌목작업 중대재해 예방을 위한 합동점검 실시- 광주지방고용노동청·안전보건공단과 솎아베기 사업장 위험요인 점검 -서부지방산림청(청장 김인천)은 11월 30일 광주지방고용노동청, 안전보건공단 광주광역본부와 함께 장성군 소재 솎아베기 사업장에서 벌목작업 중대재해 예방을 위한 유관기관 합동 안전점검을 실시했다고 밝혔다.이번 합동점검은 벌목작업 중 발생할 수 있는 나무에 맞음, 넘어짐, 기계톱 사용 중 베임 등 주요 위험요인을 사전에 발굴·개선하고, 관계기관 간 협력을 통해 산림사업장 안전보건관리 수준을 높이기 위해 마련됐다",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599588&tblKey=GMN",
+          "filename": "보도자료(서부지방산림청, 벌목작업 중대재해 예방을 위한 합동점검 실시).hwpx"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599587&tblKey=GMN",
+          "filename": "보도자료(서부지방산림청, 벌목작업 중대재해 예방을 위한 합동점검 실시).hwp"
+        }
+      ],
+      "_attAt": "2026-11-30T07:44:40.812901+00:00"
+    },
+    {
+      "title": "충주국유림관리소, 산림사업장 안전사고 예방에 총력",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791508",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "산림청 충주국유림관리소(소장 조창준)는 시공중인 산림사업장에 대하여 매월 안전보건협의체 개최, 매주 현장점검을 실시하고, 금년도 전문가 활용 현장 밀착형 안전보건 컨설팅을 도입하는 등 안전사고 예방에 총력을 기울이고 있다. 금년도 처음 도입한 현장 밀착형 안전보건 컨설팅은, 안전보건에 특화된 전문업체를 활용하여 '현장점검→개선방안제시→개선조치→재점검→개선확인'으로 현장의 위험요인 제거, 안전조치 이행상태를 개선하는데 중점을 두고 있다. 또한, 매월 진행하는 안전보건협의체는 도급인과 수급인이 작업 현장의 위험요인을 공유하고 산업재해 ",
+      "attachments": [],
+      "_attAt": "2026-11-30T07:44:40.812901+00:00"
+    },
+    {
+      "title": "2026년 국세행정포럼, '국세를 넘어, 국경을 넘어' 새로운 미래를 여는 국세행정의 역할과 과제",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791512",
+      "agency": "국세청",
+      "agencyCode": "nts",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "2026년 국세행정포럼, '국세를 넘어, 국경을 넘어' 새로운 미래를 여는 국세행정의 역할과 과제 관련 보도자료 내용입니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599594&tblKey=GMN",
+          "filename": "261130 2026년 국세행정포럼 ‘국세를 넘어, 국경을 넘어’ 새로운 미래를 여는 국세행정의 역할과 과제.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599596&tblKey=GMN",
+          "filename": "261130 2026년 국세행정포럼 ‘국세를 넘어, 국경을 넘어’ 새로운 미래를 여는 국세행정의 역할과 과제.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599595&tblKey=GMN",
+          "filename": "261130 2026년 국세행정포럼 ‘국세를 넘어, 국경을 넘어’ 새로운 미래를 여는 국세행정의 역할과 과제.hwp"
+        }
+      ],
+      "_attAt": "2026-11-30T07:44:40.812901+00:00"
+    },
+    {
+      "title": "2026 국방 홍보 영상 공모전 시상식 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791506",
+      "agency": "국방부",
+      "agencyCode": "mnd",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "2026 국방 홍보 영상 공모전 시상식 개최□ 국방홍보원(원장 배종호)은 11월 30일(월) 오후 국방홍보원 방송스튜디오에서 '2026 국방 홍보 영상 공모전' 시상식을 개최했다.ㅇ국민과 군이 참여하는 소통의 장을 마련하기 위해 개최한 '국방 홍보 영상 공모전'은 국민 누구나 참여할 수 있는 영상 공모전으로, 올해는 인공지능(AI)을 활용한 작품과 '쇼츠', '롱폼' 등 영상 형식에 제한 없이 다양한 콘텐츠가 공모됐다.ㅇ올해로 20회째를 맞는 이번 공모전에는 지난 8월 3일부터 10월 23일 기간 중 총 89개 작품이 접수되었고, ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599574&tblKey=GMN",
+          "filename": "261130 [국방홍보원 보도자료] 2026 국방 홍보 영상 공모전 시상식 개최_게시.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599575&tblKey=GMN",
+          "filename": "261130 [국방홍보원 보도자료] 2026 국방 홍보 영상 공모전 시상식 개최_게시.pdf"
+        }
+      ],
+      "_attAt": "2026-11-30T07:44:40.812901+00:00"
     },
     {
       "title": "데이터로 읽는 우리 교육 제19호 발간",
