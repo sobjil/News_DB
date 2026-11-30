@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-30T07:44:51.063447+00:00",
-  "count": 2576,
+  "updated": "2026-11-30T07:59:50.301812+00:00",
+  "count": 2579,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1179,7 +1179,8 @@
           "filename": "261129_보도자료_ 『고용이슈』 가을호 발간(한국고용정보원).pdf"
         }
       ],
-      "_attAt": "2026-11-30T01:59:41.352222+00:00"
+      "_attAt": "2026-11-30T07:59:42.843112+00:00",
+      "_attRev": 1
     },
     {
       "title": "'26.6월말 기준 외국인 주택·토지 보유통계",
@@ -2817,6 +2818,69 @@
         }
       ],
       "_attAt": "2026-11-30T07:44:40.812901+00:00"
+    },
+    {
+      "title": "법무부, 외국인 불법 배달라이더 근절을 위해 배달 플랫폼 업체와 간담회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791518",
+      "agency": "법무부",
+      "agencyCode": "moj",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "법무부, 외국인 불법 배달라이더 근절을 위해 배달 플랫폼 업체와 간담회 개최- 배달계정 명의대여·계좌 대여 관련 수사 강화 -- 실제 배달원 본인확인 강화 및 배달 대행 영업점 합동점검 추진 - 법무부(장관 이용철)는 11월 27일(금) 배달 플랫폼 업체 관계자와 출입국관서 담당자가 참석한 가운데 외국인 불법 배달라이더 근절을 위한 간담회를 개최하였습니다. ※ (참석 업체 6개) 우아한 청년들, 쿠팡이츠서비스, 로지올(생각대로), 바로고, 래티브, 부릉 [※ 상세내용 첨부파일 참조]",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599637&tblKey=GMN",
+          "filename": "(보도자료) 법무부, 외국인 불법 배달라이더 근절을 위해 배달 플랫폼 업체와 간담회 개최 (배포즉시보도).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599636&tblKey=GMN",
+          "filename": "(보도자료) 법무부, 외국인 불법 배달라이더 근절을 위해 배달 플랫폼 업체와 간담회 개최 (배포즉시보도).pdf"
+        }
+      ],
+      "_attAt": "2026-11-30T07:59:42.843112+00:00"
+    },
+    {
+      "title": "농촌진흥청 개발 기술로 전통장류 품질·관리 수준 끌어올린다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791515",
+      "agency": "농촌진흥청",
+      "agencyCode": "rda",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "농촌진흥청(청장 이승돈) 국립식량과학원은 11월 25일 경기도 수원시 중북부작물연구센터에서 식품명인·전수자와 장류 업체 관계자 등이 참석한 가운데 '전통장 품질관리 기술공유회'를 개최했다. 이번 기술 공유회는 '전통과 현대를 잇는 기술, 함께 높이는 장류 품질'을 주제로 열렸다. 대한민국식품명인협회, 한국장류협동조합 등과의 민관 기술 교류로 전통장 품질관리 역량을 높이고, 현장 소통을 강화하자는 취지로 마련됐다. 이날 행사에서는 ▲전통장 품질·안전 개선을 위한 발효종균 및 원료 전처리 기술(국립식량과학원 장현욱 연구사) ▲장류 발효",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599616&tblKey=GMN",
+          "filename": "26-2_농촌진흥청_개발_기술로_전통장의_품질·관리_수준_끌어올린다(식량원).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599617&tblKey=GMN",
+          "filename": "26-2_농촌진흥청_개발_기술로_전통장의_품질·관리_수준_끌어올린다(식량원).pdf"
+        }
+      ],
+      "_attAt": "2026-11-30T07:59:42.843112+00:00"
+    },
+    {
+      "title": "국산 겨울 시금치, \"살짝 데쳐도 항산화 성분 그대로!\"",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791513",
+      "agency": "농촌진흥청",
+      "agencyCode": "rda",
+      "pubDate": "2026-11-30T00:00:00+09:00",
+      "description": "농촌진흥청(청장 이승돈)은 국산 겨울 시금치를 정밀 분석한 결과, 항산화 성분인 '플라보노이드(Flavonoid)'가 풍부하고, 끓는 물에 살짝 데친 후에도 그 함량에 유의미한 차이가 없었다고 밝혔다. 시금치는 항산화를 돕는 베타카로틴을 비롯해 눈 건강에 좋은 루테인과 비타민, 미네랄(철분)이 풍부한 대표 녹황색 채소다. 특히 노지에서 겨울을 나는 시금치는 얼지 않으려고, 잎에 당분과 영양소를 축적하기 때문에 잎이 두껍고 단맛이 강하다. 연구진이 전국 주산지에서 노지 재배한 시금치를 분석한 결과, 스피나세틴(spinacetin) 계",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599612&tblKey=GMN",
+          "filename": "26-1_겨울_시금치__“살짝데쳐도항산화성분그대로!”(식량원).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198599613&tblKey=GMN",
+          "filename": "26-1_겨울_시금치__“살짝데쳐도항산화성분그대로!”(식량원).pdf"
+        }
+      ],
+      "_attAt": "2026-11-30T07:59:42.843112+00:00"
     },
     {
       "title": "데이터로 읽는 우리 교육 제19호 발간",
