@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T23:29:56.146082+00:00",
-  "count": 2625,
+  "updated": "2026-12-01T23:44:47.774633+00:00",
+  "count": 2627,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -224,6 +224,48 @@
         }
       ],
       "_attAt": "2026-12-01T23:29:50.806861+00:00"
+    },
+    {
+      "title": "국민이 함께한 자살 예방 캠페인 <플레이리스트 109>, '2026 대한민국 광고대상' 동상 수상",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791856",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-02T00:00:00+09:00",
+      "description": "국민이 함께한 자살 예방 캠페인 플레이리스트 109, '2026 대한민국 광고대상' 동상 수상 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1202]문체부보도자료-자살 예방 캠페인 플레이리스트 109 대한민국 광고대상 동상 수상.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198600880&tblKey=GMN",
+          "filename": "[1202]문체부보도자료-자살 예방 캠페인 플레이리스트 109 대한민국 광고대상 동상 수상.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198600879&tblKey=GMN",
+          "filename": "[1202]문체부보도자료-자살 예방 캠페인 플레이리스트 109 대한민국 광고대상 동상 수상.pdf"
+        }
+      ],
+      "_attAt": "2026-12-01T23:44:43.204915+00:00"
+    },
+    {
+      "title": "글로벌 시장을 주도하는 '전기차 선도국' 도약 추진 - 「전기차 산업 경쟁력 강화방안」 발표 -",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791857",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-02T00:00:00+09:00",
+      "description": "글로벌 시장을 주도하는 '전기차 선도국' 도약 추진 - 「전기차 산업 경쟁력 강화방안」 발표 - 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198600881&tblKey=GMN",
+          "filename": "02. [보도자료] 261202 전기차 산업 경쟁력 강화방안 발표.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198600882&tblKey=GMN",
+          "filename": "02. [보도자료] 261202 전기차 산업 경쟁력 강화방안 발표.pdf"
+        }
+      ],
+      "_attAt": "2026-12-01T23:44:43.204915+00:00"
     },
     {
       "title": "푸른 점 안의 작은 점, 위치를 찾아온 인류의 여정과 만나다",
