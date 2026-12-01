@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T09:44:47.457182+00:00",
-  "count": 2731,
+  "updated": "2026-12-01T09:59:49.091971+00:00",
+  "count": 2732,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -3055,6 +3055,27 @@
         }
       ],
       "_attAt": "2026-12-01T09:29:43.856720+00:00"
+    },
+    {
+      "title": "재외국민 보호망을 더욱 촘촘하게!",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791807",
+      "agency": "외교부",
+      "agencyCode": "mofa",
+      "pubDate": "2026-12-01T00:00:00+09:00",
+      "description": "외교부는 재외공관장회의 이틀째인 12.1.(화) 재외공관장과 본부 관계자 등이 참석한 가운데 재외국민 보호에 관한 심층 토의를 갖고 해외 위난과 사건사고가 동시다발적으로 발생하고 있는 상황에서 재외국민 보호망을 더욱 촘촘하게 구축하기 위한 방안에 대해 논의했다. 임상우 공공외교·영사안전대사는 우리 국민 해외 출국자 수 및 사건사고 발생 건수가 역대 최대치를 기록하고 중동 전쟁, 네팔 홍수 등 해외 위난은 점점 예측이 어렵고 복잡·다양해지고 있다면서, 재외공관에서 우리 국민 피해 예방 및 적시 대응 태세를 더욱 꼼꼼히 점검해 줄 것을",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198600740&tblKey=GMN",
+          "filename": "[26-999](보도자료) 재외국민 보호망을 더욱 촘촘하게!.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198600741&tblKey=GMN",
+          "filename": "[26-999](보도자료) 재외국민 보호망을 더욱 촘촘하게!.pdf"
+        }
+      ],
+      "_attAt": "2026-12-01T09:59:44.669507+00:00"
     },
     {
       "title": "국민 삶 바꾼 보건복지부 우수 정책 제3회 '힘이 되는 평생 친구상' 시상",
