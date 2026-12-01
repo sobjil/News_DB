@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-01T04:24:47.331787+00:00",
-  "count": 2675,
+  "updated": "2026-12-01T04:39:51.247116+00:00",
+  "count": 2677,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -181,7 +181,8 @@
           "filename": "(12.1.(화) 조간 보도자료) 재난현장부터 행정혁신까지…소방청 하반기 국민안전 우수 특별성과 68건 선정.hwpx"
         }
       ],
-      "_attAt": "2026-11-30T22:24:42.269642+00:00"
+      "_attAt": "2026-12-01T04:39:44.995728+00:00",
+      "_attRev": 1
     },
     {
       "title": "[보도참고] 식약처, '초기 알츠하이머병 치료제의 임상시험 시 고려사항(민원인안내서)' 마련",
@@ -1783,6 +1784,48 @@
         }
       ],
       "_attAt": "2026-12-01T04:24:41.600752+00:00"
+    },
+    {
+      "title": "중기부, 지역 창업 생태계를 이끌 창업중심대학 6곳 신규 모집",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791705",
+      "agency": "중소벤처기업부",
+      "agencyCode": "mss",
+      "pubDate": "2026-12-01T00:00:00+09:00",
+      "description": "중소벤처기업부(장관 이소영, 이하 중기부)는 지역 창업생태계를 활성화하고 대학 중심의 창업지원 거버넌스를 강화하기 위해 12월 2일(수)부터 창업중심대학 6곳을 신규 모집한다고 밝혔다. '창업중심대학'은 대학이 보유한 우수한 인력·기술·인프라와 창업지원 역량을 활용하여 유망 창업기업을 발굴·육성하고, 지역 및 대학발 창업을 활성화하는 창업생태계 선도기관이다. 현재 중기부는 권역별 창업지원 역량이 우수한 11개 대학과 첨단기술 기반의 혁신창업을 육성하는 심층기술(딥테크) 특화 창업중심대학 4곳 등 총 15곳의 '창업중심대학'을 운영하",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198600264&tblKey=GMN",
+          "filename": "261201_(보도자료)_중기부,_지역_창업_생태계를_이끌_창업중심대학_6곳_신규_모집.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198600265&tblKey=GMN",
+          "filename": "261201_(보도자료)_중기부,_지역_창업_생태계를_이끌_창업중심대학_6곳_신규_모집.pdf"
+        }
+      ],
+      "_attAt": "2026-12-01T04:39:44.995728+00:00"
+    },
+    {
+      "title": "2026년 팁스(TIPS) 성과공유회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791704",
+      "agency": "중소벤처기업부",
+      "agencyCode": "mss",
+      "pubDate": "2026-12-01T00:00:00+09:00",
+      "description": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 1일(화) 부산 파라다이스호텔에서 '2026년 팁스(TIPS)* 성과공유회'를 개최했다고 밝혔다. * 팁스(TIPS, Tech Incubator Program for Startups): 민간 운영사가 유망 기술창업기업을 선별하여 투자하면, 연구개발(R&D)과 창업사업화 자금을 연계지원하는 민관협력형 창업지원 체계 팁스 성과공유회 개요 ㅇ (일시/장소) 2026. 12. 1.(화) 16:00 ~ 12. 2.(수) 14:00 / 부산 파라다이스 호텔 ㅇ (참석자) 중기부 창업벤처혁신실",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198600262&tblKey=GMN",
+          "filename": "261201_(보도자료)_2026_TIPS_성과공유회_개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198600263&tblKey=GMN",
+          "filename": "261201_(보도자료)_2026_TIPS_성과공유회_개최.pdf"
+        }
+      ],
+      "_attAt": "2026-12-01T04:39:44.995728+00:00"
     },
     {
       "title": "국민 삶 바꾼 보건복지부 우수 정책 제3회 '힘이 되는 평생 친구상' 시상",
