@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T23:16:38.615116+00:00",
-  "count": 2634,
+  "updated": "2026-12-02T23:31:29.015216+00:00",
+  "count": 2635,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -266,6 +266,27 @@
         }
       ],
       "_attAt": "2026-12-02T23:16:26.645491+00:00"
+    },
+    {
+      "title": "'디지털관광주민증' 혜택 개선, 인구감소지역 여행 더 특별하게",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792055",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-03T00:00:00+09:00",
+      "description": "'디지털관광주민증' 혜택 개선, 인구감소지역 여행 더 특별하게 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1203]문체부보도자료-디지털관광주민증 법제화 및 혜택 개선.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601806&tblKey=GMN",
+          "filename": "[1203]문체부보도자료-디지털관광주민증 법제화 및 혜택 개선.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601805&tblKey=GMN",
+          "filename": "[1203]문체부보도자료-디지털관광주민증 법제화 및 혜택 개선.pdf"
+        }
+      ],
+      "_attAt": "2026-12-02T23:31:25.528277+00:00"
     },
     {
       "title": "세계시민교육의 미래, 학교 현장의 경험에서 찾는다",
