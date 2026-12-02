@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T05:16:40.498885+00:00",
-  "count": 2712,
+  "updated": "2026-12-02T05:31:37.981504+00:00",
+  "count": 2714,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -230,7 +230,8 @@
           "filename": "[1202]문체부보도자료-2026 대한민국 콘텐츠 대상 스토리 부문 시상식 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-01T23:29:50.806861+00:00"
+      "_attAt": "2026-12-02T05:31:27.047011+00:00",
+      "_attRev": 1
     },
     {
       "title": "국민이 함께한 자살 예방 캠페인 <플레이리스트 109>, '2026 대한민국 광고대상' 동상 수상",
@@ -2113,6 +2114,53 @@
         }
       ],
       "_attAt": "2026-12-02T05:16:26.782170+00:00"
+    },
+    {
+      "title": "안전의 눈으로, 감사의 기준을 세우다. 「Safe-9 감사혁신 얼라이언스」 공동협약 체결",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791972",
+      "agency": "고용노동부",
+      "agencyCode": "moel",
+      "pubDate": "2026-12-02T00:00:00+09:00",
+      "description": "- 한국산업안전보건공단 등 한국안전공공기관 감사협의회, 인공지능(AI)·데이터 기반 감사도구 공동 개발 및 내부통제 선진화로 감사성과 제고·안전문화 확산한국산업안전보건공단(KOSHA, 상임감사 정혜선, 이하 \"공단\")은 12월 2일 충북 음성군 소재 한국가스안전공사 본사에서 공단 포함 한국안전공공기관감사협의회 9개 공공기관과 「Safe-9 감사혁신 얼라이언스」 공동협약을 체결했다.『Safe-9 감사혁신 얼라이언스』 공동협약- 일시 : 2026. 12. 2.(수) 14:00~- 장소 : 한국가스안전공사공사 본사(충북 음성군 맹동면 원",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601339&tblKey=GMN",
+          "filename": "261202_보도자료_안전보건공단-한국안전공공기관감사협의회 공동협약 체결(안전보건공단).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601338&tblKey=GMN",
+          "filename": "261202_보도자료_안전보건공단-한국안전공공기관감사협의회 공동협약 체결(안전보건공단).pdf"
+        }
+      ],
+      "_attAt": "2026-12-02T05:31:27.047011+00:00"
+    },
+    {
+      "title": "과세취약분야 관리실태(재산제세를 중심으로)",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791971",
+      "agency": "감사원",
+      "agencyCode": "",
+      "pubDate": "2026-12-02T00:00:00+09:00",
+      "description": "과세취약분야 관리실태(재산제세를 중심으로) 자세한 내용은 첨부파일 확인해주세요.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601325&tblKey=GMN",
+          "filename": "(20261202)보도자료(과세취약분야 관리실태(재산제세를 중심으로))_배포.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601323&tblKey=GMN",
+          "filename": "공개문 전문.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601324&tblKey=GMN",
+          "filename": "(20261202)보도자료(과세취약분야 관리실태(재산제세를 중심으로))_배포.pdf"
+        }
+      ],
+      "_attAt": "2026-12-02T05:31:27.047011+00:00"
     },
     {
       "title": "푸른 점 안의 작은 점, 위치를 찾아온 인류의 여정과 만나다",
@@ -5201,8 +5249,8 @@
           "filename": "[26-1001](보도자료) 2026년도 재외공관장회의 ｢원자력 및 방산 분야 중점의제 전략회의｣ 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-01T23:29:50.806861+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-02T05:31:27.047011+00:00",
+      "_attRev": 3
     },
     {
       "title": "2026년도 재외공관장회의 '핵심광물 공급망' 전략회의 개최",
@@ -5223,8 +5271,8 @@
           "filename": "[26-1000](보도자료) 2026년도 재외공관장회의 ‘핵심광물 공급망’ 전략회의 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-01T23:29:50.806861+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-02T05:31:27.047011+00:00",
+      "_attRev": 3
     },
     {
       "title": "[보도자료] 한성숙 국무총리 주재 교육감 간담회",
