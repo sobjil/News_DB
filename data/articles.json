@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T07:01:33.158793+00:00",
-  "count": 2726,
+  "updated": "2026-12-02T07:16:41.833310+00:00",
+  "count": 2728,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -779,7 +779,8 @@
           "filename": "261202(참고) 교실에서 싹트는 ‘공정’한 미래…한국공정거래조정원 전국 교사 대상 연수 실시.pdf"
         }
       ],
-      "_attAt": "2026-12-02T01:01:26.166890+00:00"
+      "_attAt": "2026-12-02T07:16:27.184956+00:00",
+      "_attRev": 1
     },
     {
       "title": "< 2026년 사업주훈련 우수사례 경진대회 3편 > '스피드랙' 중소기업(AX) 부문 대상 수상",
@@ -800,7 +801,8 @@
           "filename": "261202_보도자료_26년 사업주훈련 우수사례(스피드랙)(한국산업인력공단).pdf"
         }
       ],
-      "_attAt": "2026-12-02T01:01:26.166890+00:00"
+      "_attAt": "2026-12-02T07:16:27.184956+00:00",
+      "_attRev": 1
     },
     {
       "title": "\"최근 3년간 동물복지 민원, 3만 건 넘어\"… 동물의 생명도 '존중'하는 사회로 발전해",
@@ -826,7 +828,8 @@
           "filename": "[붙임]동물복지 관련 민원분석(최종).pdf"
         }
       ],
-      "_attAt": "2026-12-02T01:16:26.382054+00:00"
+      "_attAt": "2026-12-02T07:16:27.184956+00:00",
+      "_attRev": 1
     },
     {
       "title": "북부지방산림청, '친환경적 목재수확 우?수사례 경진대회' 최우수 기관 선정",
@@ -838,16 +841,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198601014&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601043&tblKey=GMN",
           "filename": "(북부지방산림청) 북부지방산림청, ‘친환경적 목재수확 우수사례 경진대회’ 최우수 기관 선정.hwpx"
         },
         {
           "ext": "hwp",
-          "url": "https://www.korea.kr/common/download.do?fileId=198601013&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601042&tblKey=GMN",
           "filename": "(북부지방산림청) 북부지방산림청, ‘친환경적 목재수확 우수사례 경진대회’ 최우수 기관 선정.hwp"
         }
       ],
-      "_attAt": "2026-12-02T01:16:26.382054+00:00"
+      "_attAt": "2026-12-02T07:16:27.184956+00:00",
+      "_attRev": 1
     },
     {
       "title": "국가데이터처·인구전략위원회 업무협약 체결",
@@ -859,21 +863,22 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198601022&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601050&tblKey=GMN",
           "filename": "국가데이터처·인구전략위원회 업무협약 체결 보도자료.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198601024&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601052&tblKey=GMN",
           "filename": "국가데이터처·인구전략위원회 업무협약 체결 보도자료.pdf"
         },
         {
           "ext": "hwp",
-          "url": "https://www.korea.kr/common/download.do?fileId=198601023&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601051&tblKey=GMN",
           "filename": "국가데이터처·인구전략위원회 업무협약 체결 보도자료.hwp"
         }
       ],
-      "_attAt": "2026-12-02T01:16:26.382054+00:00"
+      "_attAt": "2026-12-02T07:16:27.184956+00:00",
+      "_attRev": 1
     },
     {
       "title": "'성층권에서 재난 감시·긴급 통신까지' 태양광 무인기 실증 플랫폼 개발 본격 착수",
@@ -894,7 +899,8 @@
           "filename": "261203(조간)‘성층권에서 재난 감시·긴급 통신까지’ 태양광 무인기 실증 플랫폼 개발 본격 착수.hwp"
         }
       ],
-      "_attAt": "2026-12-02T01:16:26.382054+00:00"
+      "_attAt": "2026-12-02T07:16:27.184956+00:00",
+      "_attRev": 1
     },
     {
       "title": "전국민 인공지능 서비스 「모두의 AI」로 확정",
@@ -915,7 +921,8 @@
           "filename": "261202 즉시 (보도) 전국민 AI 서비스 「모두의 AI」로 확정 (1).pdf"
         }
       ],
-      "_attAt": "2026-12-02T01:16:26.382054+00:00"
+      "_attAt": "2026-12-02T07:16:27.184956+00:00",
+      "_attRev": 1
     },
     {
       "title": "사기 의심 전화에 인공지능을 부른다... 27,185건 중 최고의 아이디어에 상금 1억원",
@@ -2454,6 +2461,48 @@
         }
       ],
       "_attAt": "2026-12-02T07:01:25.674998+00:00"
+    },
+    {
+      "title": "탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791992",
+      "agency": "기후에너지환경부",
+      "agencyCode": "mcee",
+      "pubDate": "2026-12-02T00:00:00+09:00",
+      "description": "▷ 광물탄산화·바이오차·해양흡수원 등 탄소 포집·활용·저장 및 제거 방법론 신규 등록▷ 절차 간소화, 국민참여사업 확대 등과 함께 외부사업 활성화 방안에 포함·발표▷ 제72차 배출량 인증위, 외부사업 70건 승인, 연간 총 63만 3천톤 감축 기대기후에너지환경부(장관 김성환)는 12월 1일부터 2일까지 제72차 배출량 인증위원회(이하 인증위원회)를 개최해 탄소 포집·활용·저장(CCUS*) 및 탄소제거(CDR**) 실적을 배출권거래제 외부사업***에서 인정하는 내용을 담은 '배출권거래제 외부사업 활성화 방안'을 인증위원회에 보고한 후",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601496&tblKey=GMN",
+          "filename": "탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다(보도자료)(관계부처합동 12.2).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601497&tblKey=GMN",
+          "filename": "탄소 포집·활용·저장 및 제거(CCUS·CDR) 실적 배출권거래제 활용 가능해진다(보도자료)(관계부처합동 12.2).pdf"
+        }
+      ],
+      "_attAt": "2026-12-02T07:16:27.184956+00:00"
+    },
+    {
+      "title": "[관계부처 합동] 차단해도 다시 살아나는 불법사이트, 인공지능으로 끝까지 찾아낸다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791993",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-02T00:00:00+09:00",
+      "description": "- 범부처 협업을 통해 인공지능 기반 불법사이트 대응 기술개발 즉시 착수 -- 변종 사이트 식별, 운영자 수익원 추적, 불법성 판단 지원 기술을 개발하여 현장에 실증·적용 추진 -",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601498&tblKey=GMN",
+          "filename": "261203 조간 (보도) 차단해도 다시 살아나는 불법사이트, AI로 끝까지 찾아낸다 (1).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601499&tblKey=GMN",
+          "filename": "261203 조간 (보도) 차단해도 다시 살아나는 불법사이트, AI로 끝까지 찾아낸다 (1).pdf"
+        }
+      ],
+      "_attAt": "2026-12-02T07:16:27.184956+00:00"
     },
     {
       "title": "푸른 점 안의 작은 점, 위치를 찾아온 인류의 여정과 만나다",
