@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T06:46:28.306583+00:00",
-  "count": 2725,
+  "updated": "2026-12-02T07:01:33.158793+00:00",
+  "count": 2726,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -703,7 +703,8 @@
           "filename": "261202 (경력채용과 5급공채팀) 지역인재 9급 면접 응시자 전원, 금속탐지 보안 검색.pdf"
         }
       ],
-      "_attAt": "2026-12-02T00:56:43.454869+00:00"
+      "_attAt": "2026-12-02T07:01:25.674998+00:00",
+      "_attRev": 1
     },
     {
       "title": "(동정) 청년의 새로운 시선으로 해양수산의 내일을 그리다",
@@ -715,16 +716,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198600982&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601007&tblKey=GMN",
           "filename": "261201 (동정) 청년의 새로운 시선으로 해양수산의 내일을 그리다.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198600983&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601008&tblKey=GMN",
           "filename": "261201 (동정) 청년의 새로운 시선으로 해양수산의 내일을 그리다.pdf"
         }
       ],
-      "_attAt": "2026-12-02T00:56:43.454869+00:00"
+      "_attAt": "2026-12-02T07:01:25.674998+00:00",
+      "_attRev": 1
     },
     {
       "title": "우리 전기차 산업의 글로벌 도약 지원",
@@ -736,16 +738,27 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198600978&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198600999&tblKey=GMN",
           "filename": "261202(보도자료) 우리 전기차 산업의 글로벌 도약 지원.hwpx"
         },
         {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601001&tblKey=GMN",
+          "filename": "261201[참고] 공공매입임대 추진방안.hwpx"
+        },
+        {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198600979&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601000&tblKey=GMN",
           "filename": "261202(보도자료) 우리 전기차 산업의 글로벌 도약 지원.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601002&tblKey=GMN",
+          "filename": "261201[참고] 공공매입임대 추진방안.pdf"
         }
       ],
-      "_attAt": "2026-12-02T00:56:43.454869+00:00"
+      "_attAt": "2026-12-02T07:01:25.674998+00:00",
+      "_attRev": 1
     },
     {
       "title": "교실에서 싹트는 '공정'한 미래… 한국공정거래조정원, 전국 교사 대상 연수 실시",
@@ -2420,6 +2433,27 @@
         }
       ],
       "_attAt": "2026-12-02T06:31:26.615783+00:00"
+    },
+    {
+      "title": "2026년 제54차 위원회 결과",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791990",
+      "agency": "방송미디어통신위원회",
+      "agencyCode": "kmcc",
+      "pubDate": "2026-12-02T00:00:00+09:00",
+      "description": "2026년 제54차 위원회 결과[의결 안건]가. 유진이엔티 주식회사 청문에 관한 건 o 유진이엔티 주식회사에 대한 청문 행정절차 참여 관련, 전국언론노조 YTN 지부와 YTN 우리사주조합을 승인하는 것으로 의결했습니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601481&tblKey=GMN",
+          "filename": "261202 제54차 위원회 결과 (서면) 브리핑.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601480&tblKey=GMN",
+          "filename": "261202 제54차 위원회 결과 (서면) 브리핑.pdf"
+        }
+      ],
+      "_attAt": "2026-12-02T07:01:25.674998+00:00"
     },
     {
       "title": "푸른 점 안의 작은 점, 위치를 찾아온 인류의 여정과 만나다",
