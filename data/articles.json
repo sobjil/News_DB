@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T03:17:15.547396+00:00",
-  "count": 2695,
+  "updated": "2026-12-02T03:31:30.979843+00:00",
+  "count": 2697,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1751,6 +1751,53 @@
         }
       ],
       "_attAt": "2026-12-02T03:16:25.164175+00:00"
+    },
+    {
+      "title": "\"대한민국 최고의 인공지능 보안인재를 가린다\" 2026 인공지능 해킹방어대회(ACDC) 시상식 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791950",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-02T00:00:00+09:00",
+      "description": "- 예선 260팀 1,040명 참가 신청, 본선 일반 및 학생부 각 20개팀 경쟁 -- 종합우승에 Dropper팀(안랩 소속), 과기정통부 장관상 및 상금 5천만 원 수여 -",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601214&tblKey=GMN",
+          "filename": "261203 조간 (보도) “대한민국 최고의 AI 보안인재를 가린다” 2026 AI 해킹방어대회(ACDC) 시상식 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601215&tblKey=GMN",
+          "filename": "261203 조간 (보도) “대한민국 최고의 AI 보안인재를 가린다” 2026 AI 해킹방어대회(ACDC) 시상식 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-12-02T03:31:26.413153+00:00"
+    },
+    {
+      "title": "2026년도 재외공관 업무보고 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791949",
+      "agency": "외교부",
+      "agencyCode": "mofa",
+      "pubDate": "2026-12-02T00:00:00+09:00",
+      "description": "외교부는 12.2.(수) 청와대 영빈관에서 대통령 앞 재외공관 업무보고를 실시하였다. 「2026년도 재외공관장회의」 계기 이루어진 이번 업무보고는 국민주권정부 출범 이후 변화된 재외공관의 모습과 국정 성과를 국민에게 투명하게 공개하고자 사상 최초 생중계 방식으로 진행되었다. 이날 현장에는 외교부 제1·2차관, 재외동포청장을 비롯한 간부들과 전 세계 각지에서 모인 153명의 재외공관장이 참석하여 외교 현장의 생생한 의견을 전달하였다. 업무보고는 먼저 박윤주 제1차관과 김진아 제2차관이 국민주권정부 출범 이후의 재외공관 변화 및 활동 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601203&tblKey=GMN",
+          "filename": "[26-1002](보도자료) 2026년도 재외공관 업무보고 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601204&tblKey=GMN",
+          "filename": "[26-1002](보도자료) 2026년도 재외공관 업무보고 개최.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601205&tblKey=GMN",
+          "filename": "2026년도 재외공관 업무보고 개최 (PPT).pdf"
+        }
+      ],
+      "_attAt": "2026-12-02T03:31:26.413153+00:00"
     },
     {
       "title": "푸른 점 안의 작은 점, 위치를 찾아온 인류의 여정과 만나다",
