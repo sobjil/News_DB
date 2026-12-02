@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-02T01:31:31.451266+00:00",
-  "count": 2655,
+  "updated": "2026-12-02T01:46:31.846947+00:00",
+  "count": 2657,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -914,6 +914,48 @@
         }
       ],
       "_attAt": "2026-12-02T01:31:25.907097+00:00"
+    },
+    {
+      "title": "'26.11월 소비자물가 동향",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791898",
+      "agency": "재정경제부",
+      "agencyCode": "moef",
+      "pubDate": "2026-12-02T00:00:00+09:00",
+      "description": "'26.11월 소비자물가 동향 보도자료입니다.자세한 사항은 첨부파일을 참고하시기 바랍니다문의. 재정경제부 민생경제국 물가정책과 권기민 (044-215-2822)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601062&tblKey=GMN",
+          "filename": "261202 11월 소비자물가 동향 보도자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601063&tblKey=GMN",
+          "filename": "261202 11월 소비자물가 동향 보도자료.pdf"
+        }
+      ],
+      "_attAt": "2026-12-02T01:46:25.170666+00:00"
+    },
+    {
+      "title": "인구위·국가데이터처, 저출산 중심의 통계 협력을 인구정책 전반으로 확대",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156791897",
+      "agency": "인구전략위원회",
+      "agencyCode": "",
+      "pubDate": "2026-12-02T00:00:00+09:00",
+      "description": "인구위·국가데이터처, 저출산 중심의 통계 협력을 인구정책 전반으로 확대- 인구위, 지역별 맞춤형 인구정책 수립한다- - 지역 간 격차 해소를 위한 지역통계 개발·보완- 국가 인구전략 기본계획 지표 체계화 및 이행 점검·평가에 데이터 연계·활용 □ 인구전략위원회(이하 '인구위')와 국가데이터처는 12월 1일(화) 정부대전청사에서 「인구전략위원회–국가데이터처 업무협약」을 체결했다. ○ 두 기관은 2023년 저출산고령사회위원회와 통계청이 저출산 통계지표 구축을 위해 시작한 협력을 인구정책 전반으로 넓히고, 정책의 수립·조정·평가에 통계와",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601056&tblKey=GMN",
+          "filename": "[인구전략위원회](12.2.(수) 10시 이후 보도) 인구위-데이터처 업무협약 체결.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198601055&tblKey=GMN",
+          "filename": "[인구전략위원회](12.2.(수) 10시 이후 보도) 인구위-데이터처 업무협약 체결.pdf"
+        }
+      ],
+      "_attAt": "2026-12-02T01:46:25.170666+00:00"
     },
     {
       "title": "푸른 점 안의 작은 점, 위치를 찾아온 인류의 여정과 만나다",
