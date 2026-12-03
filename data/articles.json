@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T10:16:35.961330+00:00",
-  "count": 2759,
+  "updated": "2026-12-03T10:31:32.225052+00:00",
+  "count": 2760,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1783,16 +1783,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602204&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602248&tblKey=GMN",
           "filename": "261203 관세청, 내수기업·소상공인 해외진출 돕는 「모두의 수출」 종합대책 추진.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602205&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602249&tblKey=GMN",
           "filename": "261203 관세청, 내수기업·소상공인 해외진출 돕는 「모두의 수출」 종합대책 추진.pdf"
         }
       ],
-      "_attAt": "2026-12-03T04:31:26.568704+00:00"
+      "_attAt": "2026-12-03T10:31:26.865730+00:00",
+      "_attRev": 1
     },
     {
       "title": "《접경의 목소리 평화를 말하다》 토론회 개최(12.4.)",
@@ -2932,6 +2933,22 @@
         }
       ],
       "_attAt": "2026-12-03T10:16:27.477499+00:00"
+    },
+    {
+      "title": "산림분야 국제감축실적, 신뢰도를 어떻게 높일까? - 국립산림과학원, 디지털 MRV·안전장치 등 환경건전성 확보 방안을 위한 학술회의 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792265",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-12-03T00:00:00+09:00",
+      "description": "산림청 국립산림과학원(원장 김용관)은 3일(목) 열린 2026 한국기후변화학회 국제학술대회에서 '산림분야 고품질 ITMOs 확보 방안' 기획세션을 개최했다고 밝혔다.이번 기획세션은 디지털 MRV(측정·보고·검증) 기술 활용과 안전장치 평가체계 사례를 공유하고, 파리협정 제6조 기반 산림분야 국제감축실적의 신뢰도를 높이기 위한 '환경·사회적 건전성을 갖춘 고품질 ITMOs' 발전 방안을 모색하고자 마련됐다.고품질 ITMOs 신뢰성 확보를 위한 산림분야의 객관적 근거를 중심으로한 주요 발표 주제는 ▲산림분야 국제감축사업의 고품질 ITM",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602716&tblKey=GMN",
+          "filename": "(국립산림과학원 보도자료) 산림분야 국제감축실적, 신뢰도를 어떻게 높일까.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-03T10:31:26.865730+00:00"
     },
     {
       "title": "세계시민교육의 미래, 학교 현장의 경험에서 찾는다",
