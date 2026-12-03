@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T23:16:36.173994+00:00",
-  "count": 2669,
+  "updated": "2026-12-03T23:31:29.727623+00:00",
+  "count": 2671,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -161,6 +161,48 @@
         }
       ],
       "_attAt": "2026-12-03T23:16:25.459840+00:00"
+    },
+    {
+      "title": "장애인스포츠의 공정한 경쟁 기반, 스포츠등급분류 체계 강화한다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792292",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "장애인스포츠의 공정한 경쟁 기반, 스포츠등급분류 체계 강화한다 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1204]문체부보도자료-2026 제3회 장애인스포츠 등급분류 포럼 개최.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602882&tblKey=GMN",
+          "filename": "[1204]문체부보도자료-2026 제3회 장애인스포츠 등급분류 포럼 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602881&tblKey=GMN",
+          "filename": "[1204]문체부보도자료-2026 제3회 장애인스포츠 등급분류 포럼 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-12-03T23:31:25.004963+00:00"
+    },
+    {
+      "title": "한-중, 식품 안전 협력 대응에 손잡아",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792293",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "한-중, 식품 안전 협력 대응에 손잡아",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602883&tblKey=GMN",
+          "filename": "[26.12.4.(금) 보도자료] 한-중, 식품 안전 협력 대응에 손잡아.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602884&tblKey=GMN",
+          "filename": "[26.12.4.(금) 보도자료] 한-중, 식품 안전 협력 대응에 손잡아.pdf"
+        }
+      ],
+      "_attAt": "2026-12-03T23:31:25.004963+00:00"
     },
     {
       "title": "현대·기아 등 자발적 시정조치(리콜)",
