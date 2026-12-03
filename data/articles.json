@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T10:31:32.225052+00:00",
+  "updated": "2026-12-03T10:46:29.190935+00:00",
   "count": 2760,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
@@ -1805,16 +1805,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602226&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602254&tblKey=GMN",
           "filename": "261203 (통일부 보도자료) 《접경의 목소리 평화를 말하다》 토론회 개최(12.4.).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602227&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602255&tblKey=GMN",
           "filename": "261203 (통일부 보도자료) 《접경의 목소리 평화를 말하다》 토론회 개최(12.4.).pdf"
         }
       ],
-      "_attAt": "2026-12-03T04:46:25.334741+00:00"
+      "_attAt": "2026-12-03T10:46:27.178886+00:00",
+      "_attRev": 1
     },
     {
       "title": "국민이 기록한 가을, '전국 단풍지도'에 담았다",
