@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T08:46:36.754262+00:00",
-  "count": 2755,
+  "updated": "2026-12-03T09:01:28.940502+00:00",
+  "count": 2756,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1930,12 +1930,12 @@
       "_attAt": "2026-12-03T05:31:26.214922+00:00"
     },
     {
-      "title": "?청소년 중독성 범죄 자진신고 기간11.16.~12.15.? 운영 2주간 중간 결과 발표",
+      "title": "'청소년 중독성 범죄 자진신고 기간 11.16.~12.15.' 운영 2주간 중간 결과 발표",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792172",
       "agency": "경찰청",
       "agencyCode": "npa",
       "pubDate": "2026-12-03T00:00:00+09:00",
-      "description": "청소년 중독성 범죄 자진신고 기간11.16.~12.15. 운영 2주간 중간 결과 발표 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "description": "'청소년 중독성 범죄 자진신고 기간 11.16.~12.15.' 운영 2주간 중간 결과 발표 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
       "attachments": [
         {
           "ext": "hwpx",
@@ -2836,6 +2836,27 @@
         }
       ],
       "_attAt": "2026-12-03T08:46:26.594889+00:00"
+    },
+    {
+      "title": "'2026 월드 웹툰 어워즈' 대상, <전지적 독자 시점> 수상",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792238",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-03T00:00:00+09:00",
+      "description": "'2026 월드 웹툰 어워즈' 대상, 전지적 독자 시점 수상 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1203]문체부보도자료-2026 월드 웹툰 어워즈 시상.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602625&tblKey=GMN",
+          "filename": "[1203]문체부보도자료-2026 월드 웹툰 어워즈 시상.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602624&tblKey=GMN",
+          "filename": "[1203]문체부보도자료-2026 월드 웹툰 어워즈 시상.pdf"
+        }
+      ],
+      "_attAt": "2026-12-03T09:01:24.902925+00:00"
     },
     {
       "title": "세계시민교육의 미래, 학교 현장의 경험에서 찾는다",
