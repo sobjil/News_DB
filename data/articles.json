@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T23:01:27.230012+00:00",
-  "count": 2668,
+  "updated": "2026-12-03T23:16:36.173994+00:00",
+  "count": 2669,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -135,6 +135,32 @@
         }
       ],
       "_attAt": "2026-12-03T22:16:25.989261+00:00"
+    },
+    {
+      "title": "외교부 공관장 인사",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792291",
+      "agency": "외교부",
+      "agencyCode": "mofa",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "붙임 파일 참조. 끝.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602879&tblKey=GMN",
+          "filename": "국영문 이력서.hwpx"
+        },
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602877&tblKey=GMN",
+          "filename": "[26-1015](보도자료) 외교부 공관장 인사.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602878&tblKey=GMN",
+          "filename": "[26-1015](보도자료) 외교부 공관장 인사.pdf"
+        }
+      ],
+      "_attAt": "2026-12-03T23:16:25.459840+00:00"
     },
     {
       "title": "현대·기아 등 자발적 시정조치(리콜)",
@@ -1888,8 +1914,8 @@
           "filename": "261203 (통일부 보도자료) 《접경의 목소리 평화를 말하다》 토론회 개최(12.4.).pdf"
         }
       ],
-      "_attAt": "2026-12-03T17:01:30.530168+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-03T23:16:25.459840+00:00",
+      "_attRev": 3
     },
     {
       "title": "국민이 기록한 가을, '전국 단풍지도'에 담았다",
@@ -1910,8 +1936,8 @@
           "filename": "[보도자료]국민이 기록한 가을 ‘전국 단풍지도’에 담았다.pdf"
         }
       ],
-      "_attAt": "2026-12-03T17:01:30.530168+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-03T23:16:25.459840+00:00",
+      "_attRev": 3
     },
     {
       "title": "원안위원장 \"원전 안전은 제작 단계부터\" 두산에너빌리티㈜ 현장 점검",
@@ -1932,8 +1958,8 @@
           "filename": "261203_원안위원장_원전 안전은 제작 단계부터_두산에너빌리티 현장점검_보도자료.pdf"
         }
       ],
-      "_attAt": "2026-12-03T17:01:30.530168+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-03T23:16:25.459840+00:00",
+      "_attRev": 3
     },
     {
       "title": "입법의 품질, 국회와 정부가 함께 높입니다!",
@@ -1954,8 +1980,8 @@
           "filename": "[12월 3일 배포] 입법의 품질, 국회와 정부가 함께 높입니다!.pdf"
         }
       ],
-      "_attAt": "2026-12-03T17:01:30.530168+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-03T23:16:25.459840+00:00",
+      "_attRev": 3
     },
     {
       "title": "글로벌 제약사 수준의 AI 신약개발과 제조 혁신 역량 확보 위해 발전 방향 모색",
