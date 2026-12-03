@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T12:01:41.088434+00:00",
-  "count": 2761,
+  "updated": "2026-12-03T12:16:54.085774+00:00",
+  "count": 2762,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -406,8 +406,8 @@
           "filename": "261203 [국방부 보도자료] 2027년 국방예산 확정_게시.pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:01:27.622878+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 2
     },
     {
       "title": "(참고자료)2027년 산업부 예산 역대 최대 규모 13조 4,281억원 확정",
@@ -428,8 +428,8 @@
           "filename": "(참고자료)기획재정담당관, 2027년 산업부 예산 역대 최대 규모 13조 4,281억원 확정.pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:01:27.622878+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 2
     },
     {
       "title": "동포가 모국에서 미래를 꿈꾸도록… 법무부·학계, 동포 정착지원 해법 모색",
@@ -450,8 +450,8 @@
           "filename": "(보도자료) 동포가 모국에서 미래를 꿈꾸도록…법무부·학계, 동포 정착지원 해법 모색 (배포즉시보도).pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:01:27.622878+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 2
     },
     {
       "title": "농식품부 예산 역대 최대로 증가한22조 8,536억원으로 확정",
@@ -472,8 +472,8 @@
           "filename": "(정책기획관-기획재정담당관) 농식품부 예산 역대 최대로 증가한 22조 8 536억원으로 확정(12. 3. 08시부터)(수정).pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:01:27.622878+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 2
     },
     {
       "title": "원자력안전위원회 '27년 예산 3,079억 원 확정",
@@ -2140,16 +2140,22 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602356&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602534&tblKey=GMN",
           "filename": "261203(참고) 제31회 소비자의 날 기념식 개최.hwpx"
         },
         {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602536&tblKey=GMN",
+          "filename": "[붙임3] 위원장 개회사.hwpx"
+        },
+        {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602358&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602535&tblKey=GMN",
           "filename": "261203(참고) 제31회 소비자의 날 기념식 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:01:27.622878+00:00"
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 1
     },
     {
       "title": "노사가 함께 만드는 변화, 일터혁신으로 이어지다",
@@ -2170,7 +2176,8 @@
           "filename": "261203_보도자료_&#039;26년 일터혁신 콘퍼런스.pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:01:27.622878+00:00"
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 1
     },
     {
       "title": "공장에 AI 심는 '현장 주치의(K-FDE)' 2만 명 키운다… '30년까지 1만 명 배치",
@@ -2191,7 +2198,8 @@
           "filename": "1203(04조간, 3일(목) 14시30분엠바고)제조인공지능전환협력과, 공장에 AI 심는 ‘현장 주치의(K-FDE)’ 2만 명 키운다… ’30년까지 1만 명 배치.pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:01:27.622878+00:00"
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 1
     },
     {
       "title": "공단, 경북 민·관과 장애인 선수 고용 협약 체결",
@@ -2212,7 +2220,8 @@
           "filename": "261203_보도자료_장애인고용공단 보도자료_공단-경북 장애인선수고용 협약 체결.pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:16:27.594524+00:00"
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 1
     },
     {
       "title": "2027년도 국가보훈부 예산 7조 2,941억원 확정",
@@ -2233,7 +2242,8 @@
           "filename": "261203 보도자료(2027년도 국가보훈부 예산 7조 2,941억원 확정)최종.pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:16:27.594524+00:00"
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 1
     },
     {
       "title": "지식재산처, 「2026 영업비밀 보호 연구회」 개최",
@@ -2245,16 +2255,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602389&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602488&tblKey=GMN",
           "filename": "402 [지식재산처] 지식재산처, 「2026 영업비밀 보호 연구회」 개최.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602390&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602489&tblKey=GMN",
           "filename": "402 [지식재산처] 지식재산처, 「2026 영업비밀 보호 연구회」 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:16:27.594524+00:00"
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 1
     },
     {
       "title": "\"농작업 자동화\" 농업로봇 분야 전문인력 양성 나서",
@@ -2275,7 +2286,8 @@
           "filename": "3-2_농작업자동화농업로봇분야전문인력양성나서(농과원).pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:16:27.594524+00:00"
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 1
     },
     {
       "title": "[참고] 2027년 화물자동차 안전운임 확정",
@@ -2296,7 +2308,8 @@
           "filename": "261203(참고) 2027년 화물자동차 안전운임 확정(물류산업과).pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:16:27.594524+00:00"
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 1
     },
     {
       "title": "농촌진흥청, '2026년 농촌자원사업 우수사례' 12개 기관 선정",
@@ -2317,7 +2330,8 @@
           "filename": "3-1_농촌진흥청2026년농촌자원사업우수사례12개기관선정(지원국).pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:16:27.594524+00:00"
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 1
     },
     {
       "title": "인공지능·로봇이 여는 고령자 돌봄 시대, 한국이 앞장선다",
@@ -2329,16 +2343,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602387&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602462&tblKey=GMN",
           "filename": "401 [지식재산처] 인공지능·로봇이 여는 고령자 돌봄 시대, 한국이 앞장선다.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602388&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602463&tblKey=GMN",
           "filename": "401 [지식재산처] 인공지능·로봇이 여는 고령자 돌봄 시대, 한국이 앞장선다.pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:16:27.594524+00:00"
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 1
     },
     {
       "title": "인공지능 시대, 기술을 넘어 '지식안보'를 위한 범정부 협력 착수",
@@ -2350,16 +2365,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602385&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602460&tblKey=GMN",
           "filename": "400 [지식재산처] 인공지능 시대, 기술을 넘어 ‘지식안보’를 위한 범정부 협력 착수.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602386&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602461&tblKey=GMN",
           "filename": "400 [지식재산처] 인공지능 시대, 기술을 넘어 ‘지식안보’를 위한 범정부 협력 착수.pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:16:27.594524+00:00"
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 1
     },
     {
       "title": "질병청, 2027년도 예산 1조 4,808억원 확정(12.3.목)",
@@ -2371,16 +2387,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602369&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602464&tblKey=GMN",
           "filename": "[12.3.보도참고자료] 질병청, 2027년도 예산 1조 4,808억원 확정.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602370&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602465&tblKey=GMN",
           "filename": "[12.3.보도참고자료] 질병청, 2027년도 예산 1조 4,808억원 확정.pdf"
         }
       ],
-      "_attAt": "2026-12-03T06:16:27.594524+00:00"
+      "_attAt": "2026-12-03T12:16:31.610687+00:00",
+      "_attRev": 1
     },
     {
       "title": "동부지방산림청, 임업경영체 업무 4년 연속 우수사례 선정… 실무 노하우 전파!",
@@ -2980,6 +2997,27 @@
         }
       ],
       "_attAt": "2026-12-03T11:46:26.135449+00:00"
+    },
+    {
+      "title": "[보도참고] 2027년 과학기술정보통신부 예산 29.7조 원 확정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792280",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-03T00:00:00+09:00",
+      "description": "2026년 12월 2일(수) 국회 본회의 의결을 통해 최종 확정된 과기정통부의 2027년도 예산 주요 내용은 붙임과 같습니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602786&tblKey=GMN",
+          "filename": "261203 즉시 (보도참고) 2027년 과학기술정보통신부 예산 29.7조원 확정.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602787&tblKey=GMN",
+          "filename": "261203 즉시 (보도참고) 2027년 과학기술정보통신부 예산 29.7조원 확정.pdf"
+        }
+      ],
+      "_attAt": "2026-12-03T12:16:31.610687+00:00"
     },
     {
       "title": "세계시민교육의 미래, 학교 현장의 경험에서 찾는다",
