@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T02:01:30.054073+00:00",
-  "count": 2682,
+  "updated": "2026-12-03T02:16:31.941247+00:00",
+  "count": 2684,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1248,6 +1248,48 @@
         }
       ],
       "_attAt": "2026-12-03T02:01:26.078345+00:00"
+    },
+    {
+      "title": "'26년 스마트도시 '인증' 경남 김해, 서울 서초 등 8개 도시 선정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792125",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-03T00:00:00+09:00",
+      "description": "'26년 스마트도시 '인증' 경남 김해, 서울 서초 등 8개 도시 선정 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602053&tblKey=GMN",
+          "filename": "261204(조간)_’26년_스마트도시_‘인증’_경남_김해__서울_서초_등_8개_도시_선정(도시경제과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602054&tblKey=GMN",
+          "filename": "261204(조간)_’26년_스마트도시_‘인증’_경남_김해__서울_서초_등_8개_도시_선정(도시경제과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-03T02:16:24.891389+00:00"
+    },
+    {
+      "title": "지방공항에서도 튀르키예 직항길 넓어진다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792124",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-03T00:00:00+09:00",
+      "description": "지방공항에서도 튀르키예 직항길 넓어진다 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602051&tblKey=GMN",
+          "filename": "261204(조간)_지방공항에서도_튀르키예_직항길_넓어진다(국제항공과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602052&tblKey=GMN",
+          "filename": "261204(조간)_지방공항에서도_튀르키예_직항길_넓어진다(국제항공과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-03T02:16:24.891389+00:00"
     },
     {
       "title": "세계시민교육의 미래, 학교 현장의 경험에서 찾는다",
@@ -3851,8 +3893,8 @@
           "filename": "1202(03조간, 2일(수) 16시엠바고)섬유탄소나노과, 장인의 기술에서 AI 혁신까지, K-패션의 미래를 열다!.pdf"
         }
       ],
-      "_attAt": "2026-12-02T20:01:36.251340+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-03T02:16:24.891389+00:00",
+      "_attRev": 3
     },
     {
       "title": "엘살바도르, 멕시코 등 12개국 특별여행주의보 연장 또는 해제",
