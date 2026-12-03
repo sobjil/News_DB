@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T05:16:47.743410+00:00",
-  "count": 2710,
+  "updated": "2026-12-03T05:31:34.877577+00:00",
+  "count": 2713,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -296,7 +296,8 @@
           "filename": "[1203]문체부보도자료-디지털관광주민증 법제화 및 혜택 개선.pdf"
         }
       ],
-      "_attAt": "2026-12-02T23:31:25.528277+00:00"
+      "_attAt": "2026-12-03T05:31:26.214922+00:00",
+      "_attRev": 1
     },
     {
       "title": "양극화 해소·민생안정 대폭 보강한 '2027 국민예산', 여야 합의로 법정기한 내 확정",
@@ -1835,6 +1836,69 @@
         }
       ],
       "_attAt": "2026-12-03T05:16:35.992657+00:00"
+    },
+    {
+      "title": "경찰청, 농어촌 어르신 40만 명께 「우리집 피싱 예방 편지」 보낸다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792173",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-03T00:00:00+09:00",
+      "description": "경찰청, 농어촌 어르신 40만 명께 「우리집 피싱 예방 편지」 보낸다 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602291&tblKey=GMN",
+          "filename": "261204(조간용) 경찰청, 농어촌 어르신 40만 명께 「우리집 피싱 예방 편지」 보낸다(신고대응).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602290&tblKey=GMN",
+          "filename": "261204(조간용) 경찰청, 농어촌 어르신 40만 명께 「우리집 피싱 예방 편지」 보낸다(신고대응).pdf"
+        }
+      ],
+      "_attAt": "2026-12-03T05:31:26.214922+00:00"
+    },
+    {
+      "title": "?청소년 중독성 범죄 자진신고 기간11.16.~12.15.? 운영 2주간 중간 결과 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792172",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-03T00:00:00+09:00",
+      "description": "청소년 중독성 범죄 자진신고 기간11.16.~12.15. 운영 2주간 중간 결과 발표 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602289&tblKey=GMN",
+          "filename": "261204(조간용) 청소년 중독성 범죄 자진신고 기간 운영, 2주간 중간결과(청소년보호).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602288&tblKey=GMN",
+          "filename": "261204(조간용) 청소년 중독성 범죄 자진신고 기간 운영, 2주간 중간결과(청소년보호).pdf"
+        }
+      ],
+      "_attAt": "2026-12-03T05:31:26.214922+00:00"
+    },
+    {
+      "title": "경찰대학, '디지털 수사의 혁신과 미래' 학술컨퍼런스 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792171",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-03T00:00:00+09:00",
+      "description": "경찰대학, '디지털 수사의 혁신과 미래' 학술컨퍼런스 개최 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602287&tblKey=GMN",
+          "filename": "261203(1400) 경찰대학 학술 컨퍼런스 개최(경찰대학).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602286&tblKey=GMN",
+          "filename": "261203(1400) 경찰대학 학술 컨퍼런스 개최(경찰대학).pdf"
+        }
+      ],
+      "_attAt": "2026-12-03T05:31:26.214922+00:00"
     },
     {
       "title": "세계시민교육의 미래, 학교 현장의 경험에서 찾는다",
