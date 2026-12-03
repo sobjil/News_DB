@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T21:02:04.984098+00:00",
-  "count": 2664,
+  "updated": "2026-12-03T21:16:36.308873+00:00",
+  "count": 2667,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,64 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "국립특수교육원-네이버 커넥트재단, '모두를 위한 인공지능' 특수교육 발표회(세미나) 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792289",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "국립특수교육원-네이버 커넥트재단, '모두를 위한 인공지능' 특수교육 발표회(세미나) 개최",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602866&tblKey=GMN",
+          "filename": "[교육부 12-04(금) 석간 보도참고자료] (국립특수교육원) 국립특수교육원-네이버 커넥트재단 &#039;모두를 위한 인공지능&#039; 특수교육 발표회(세니마) 개최.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-03T21:16:25.767173+00:00"
+    },
+    {
+      "title": "항공권 총액운임 실태점검… 기준 위반 15개사 적발",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792287",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "항공권 총액운임 실태점검… 기준 위반 15개사 적발 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602862&tblKey=GMN",
+          "filename": "261204(석간) 항공권 총액운임 실태점검 기준 위반 15개사 적발(국제항공과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602863&tblKey=GMN",
+          "filename": "261204(석간) 항공권 총액운임 실태점검 기준 위반 15개사 적발(국제항공과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-03T21:16:25.767173+00:00"
+    },
+    {
+      "title": "유해성에 맞게 개정된 취급시설 기준… 해설서로 이해부터 현장 적용까지 더 쉽게",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792288",
+      "agency": "기후에너지환경부",
+      "agencyCode": "mcee",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "▷ 제도 개정사항과 반복 민원, 현장 적용사례를 담아 실무 이해도 제고▷ 정보가 부족한 중·소규모 사업장의 개정 취급시설 기준 이행 지원기후에너지환경부 소속 화학물질안전원(원장 박봉균)은 유해화학물질 취급시설 기준 해설서를 마련하고, 12월 4일부터 화학물질안전원 누리집(nics.mcee.go.kr)을 통해 공개한다고 밝혔다.'화학물질관리법' 개편에 따라 획일적으로 적용되던 유해화학물질 취급시설 기준은 지난 2025년 12월 유해성에 맞게 차등화하여 개정됐다. 이번 해설서는 관련 정보가 부족한 중·소규모 사업장이 달라진 기준을 쉽게",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602864&tblKey=GMN",
+          "filename": "유해성에 맞게 개정된 취급시설 기준… 해설서로 이해부터 현장 적용까지 더 쉽게(보도자료)(안전원 12.4).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602865&tblKey=GMN",
+          "filename": "유해성에 맞게 개정된 취급시설 기준… 해설서로 이해부터 현장 적용까지 더 쉽게(보도자료)(안전원 12.4).pdf"
+        }
+      ],
+      "_attAt": "2026-12-03T21:16:25.767173+00:00"
+    },
     {
       "title": "현대·기아 등 자발적 시정조치(리콜)",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792045",
