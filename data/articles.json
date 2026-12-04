@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T01:14:56.973922+00:00",
-  "count": 2691,
+  "updated": "2026-12-04T01:29:48.774622+00:00",
+  "count": 2694,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -628,6 +628,69 @@
         }
       ],
       "_attAt": "2026-12-04T01:14:44.224877+00:00"
+    },
+    {
+      "title": "대한민국 민관이 함께 세계 인공지능 저작권 논의 선도",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792323",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "대한민국 민관이 함께 세계 인공지능 저작권 논의 선도 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1204]문체부보도자료-세계지식재산기구 제49차 저작권상설위원회 참석.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602994&tblKey=GMN",
+          "filename": "[1204]문체부보도자료-세계지식재산기구 제49차 저작권상설위원회 참석.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602993&tblKey=GMN",
+          "filename": "[1204]문체부보도자료-세계지식재산기구 제49차 저작권상설위원회 참석.pdf"
+        }
+      ],
+      "_attAt": "2026-12-04T01:29:42.947975+00:00"
+    },
+    {
+      "title": "2027 재정경제부 소관 예산 39.0조원 확정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792322",
+      "agency": "재정경제부",
+      "agencyCode": "moef",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "2027년 재정경제부 소관 예산 및 기금운용계획이 39.0조원으로 확정되었습니다. 자세한 내용은 붙임의 보도자료를 참조하여 주시기 바랍니다. 문의. 재정경제부 정책기획관 기획재정담당관 손주연 (044-215-2513)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602985&tblKey=GMN",
+          "filename": "261204 (보도자료) 2027년도 예산안 국회 통과_F.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602986&tblKey=GMN",
+          "filename": "261204 (보도자료) 2027년도 예산안 국회 통과_F.pdf"
+        }
+      ],
+      "_attAt": "2026-12-04T01:29:42.947975+00:00"
+    },
+    {
+      "title": "스포츠레저 업종 표준대리점계약서 제정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792321",
+      "agency": "공정거래위원회",
+      "agencyCode": "ftc",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "공정거래위원회(위원장 주병기, 이하 '공정위')는 스포츠레저 용품을 공급하는 제조·수입사와 공급받은 제품을 소비자에게 재판매하는 대리점 간 거래에 적용되는 스포츠레저 업종 표준대리점계약서를 제정하였다. 공정위는 공급업자와 대리점이 대등한 입장에서 공정하게 계약을 체결할 수 있도록 대리점 거래가 활발한 주요 업종*에 대한 표준계약서를 마련하여 사업자들이 이를 사용하도록 권장하고 있다. * 대리점법 시행('16.12월) 이후 식음료·의류·통신 등 19개 업종 표준대리점계약서 旣 제정 전년도에 실시한 대리점거래 실태조사 결과에 따르면, ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602983&tblKey=GMN",
+          "filename": "261204(참고) 스포츠레저 업종 표준대리점계약서 제정.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602984&tblKey=GMN",
+          "filename": "261204(참고) 스포츠레저 업종 표준대리점계약서 제정.pdf"
+        }
+      ],
+      "_attAt": "2026-12-04T01:29:42.947975+00:00"
     },
     {
       "title": "현대·기아 등 자발적 시정조치(리콜)",
