@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T09:00:43.252170+00:00",
-  "count": 2750,
+  "updated": "2026-12-04T09:15:46.444939+00:00",
+  "count": 2751,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1958,6 +1958,27 @@
         }
       ],
       "_attAt": "2026-12-04T08:30:41.629379+00:00"
+    },
+    {
+      "title": "현장이 묻고, AI가 답하다.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792401",
+      "agency": "법무부",
+      "agencyCode": "moj",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "현장이 묻고, AI가 답하다.법무부, 2026년도 ｢이민정책·행정 혁신 발표회｣ 개최 법무부(장관 이용철)는 12월 4일(금) 정부과천청사 국제회의실에서 ｢2026년 이민정책·행정 혁신 발표회｣ 본선 심사 및 시상식을 개최하였다. [※ 상세내용 첨부파일 참조]",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603362&tblKey=GMN",
+          "filename": "(보도자료) 현장이 묻고, AI가 답하다. (배포즉시보도).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603361&tblKey=GMN",
+          "filename": "(보도자료) 현장이 묻고, AI가 답하다. (배포즉시보도).pdf"
+        }
+      ],
+      "_attAt": "2026-12-04T09:15:42.531448+00:00"
     },
     {
       "title": "현대·기아 등 자발적 시정조치(리콜)",
