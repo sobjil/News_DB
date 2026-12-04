@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T07:00:51.824154+00:00",
-  "count": 2742,
+  "updated": "2026-12-04T07:15:52.478979+00:00",
+  "count": 2744,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -609,7 +609,8 @@
           "filename": "261204_월성 원자력안전정보공유센터 개소, 지역주민과의 안전정보 소통 강화_보도자료.pdf"
         }
       ],
-      "_attAt": "2026-12-04T01:14:44.224877+00:00"
+      "_attAt": "2026-12-04T07:15:42.776161+00:00",
+      "_attRev": 1
     },
     {
       "title": "[보도참고] 식약처, 담배 유해성분 검사기관 추가 지정",
@@ -630,7 +631,8 @@
           "filename": "[26.12.4.(금) 보도참고자료] 식약처, 담배 유해성분 검사기관 추가 지정.pdf"
         }
       ],
-      "_attAt": "2026-12-04T01:14:44.224877+00:00"
+      "_attAt": "2026-12-04T07:15:42.776161+00:00",
+      "_attRev": 1
     },
     {
       "title": "보훈대상자 주택, 안전 점검부터 환경 개선까지 '원스톱' 지원",
@@ -642,16 +644,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602974&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603013&tblKey=GMN",
           "filename": "261204 보도자료(보훈대상자 주택, 안전 점검부터 환경 개선까지 &#039;원스톱&#039; 지원)최종.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602973&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603012&tblKey=GMN",
           "filename": "261204 보도자료(보훈대상자 주택, 안전 점검부터 환경 개선까지 &#039;원스톱&#039; 지원)최종.pdf"
         }
       ],
-      "_attAt": "2026-12-04T01:14:44.224877+00:00"
+      "_attAt": "2026-12-04T07:15:42.776161+00:00",
+      "_attRev": 1
     },
     {
       "title": "대한민국 민관이 함께 세계 인공지능 저작권 논의 선도",
@@ -1758,6 +1761,48 @@
         }
       ],
       "_attAt": "2026-12-04T07:00:42.540756+00:00"
+    },
+    {
+      "title": "(참고) 「(약칭) 초광역특구법 관련 원포인트 사회적 대화」 제13차 실무협의체 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792389",
+      "agency": "고용노동부",
+      "agencyCode": "moel",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "고용노동부(장관 김영훈)는 12.4.(금) 이해당사자인 노사와 관계부처가 모두 참여하는「(약칭) 초광역특구법 관련 원포인트 사회적 대화」제13차 실무협의체(실장급)*를 개최했다고 밝혔다.* 실무협의체 참석자 (노동계) 한국노총 정책본부장, 민주노총 정책실장 (경영계) 경총 이사, 대한상의 본부장 (정부) 노동부, 국조실, 산업부 실국장 (경사노위) 기획위원(代)오늘 회의에서는 그간의 논의 내용을 재확인하고, 향후 논의계획을 결정하였다.제14차 실무협의체는 12.15.(화) 12:00에 개최하여 노동특례 적용절차, 인력양성, 산업안전",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603314&tblKey=GMN",
+          "filename": "261204_보도참고_초광역특구_사회적_대화_제13차_실무협의체.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603313&tblKey=GMN",
+          "filename": "261204_보도참고_초광역특구_사회적_대화_제13차_실무협의체.pdf"
+        }
+      ],
+      "_attAt": "2026-12-04T07:15:42.776161+00:00"
+    },
+    {
+      "title": "[보도참고] 무신고 소분·판매한 과·채가공품 회수 조치",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792388",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "[보도참고] 무신고 소분·판매한 과·채가공품 회수 조치",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603309&tblKey=GMN",
+          "filename": "[26.12.4.(금) 보도참고자료] 무신고 소분·판매한 과·채가공품 회수 조치.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603310&tblKey=GMN",
+          "filename": "[26.12.4.(금) 보도참고자료] 무신고 소분·판매한 과·채가공품 회수 조치.pdf"
+        }
+      ],
+      "_attAt": "2026-12-04T07:15:42.776161+00:00"
     },
     {
       "title": "현대·기아 등 자발적 시정조치(리콜)",
