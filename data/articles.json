@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T04:15:43.775635+00:00",
+  "updated": "2026-12-04T04:30:45.384624+00:00",
   "count": 2719,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
@@ -133,11 +133,12 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198602873&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602880&tblKey=GMN",
           "filename": "(12.4.(금) 조간 보도자료) 「2025년 급성심장정지조사 통계」 발표.hwpx"
         }
       ],
-      "_attAt": "2026-12-03T22:16:25.989261+00:00"
+      "_attAt": "2026-12-04T04:30:43.087533+00:00",
+      "_attRev": 1
     },
     {
       "title": "외교부 공관장 인사",
