@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T05:30:50.581751+00:00",
-  "count": 2728,
+  "updated": "2026-12-04T05:45:52.565465+00:00",
+  "count": 2731,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -186,7 +186,8 @@
           "filename": "[1204]문체부보도자료-2026 제3회 장애인스포츠 등급분류 포럼 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-03T23:31:25.004963+00:00"
+      "_attAt": "2026-12-04T05:45:43.524419+00:00",
+      "_attRev": 1
     },
     {
       "title": "한-중, 식품 안전 협력 대응에 손잡아",
@@ -207,7 +208,8 @@
           "filename": "[26.12.4.(금) 보도자료] 한-중, 식품 안전 협력 대응에 손잡아.pdf"
         }
       ],
-      "_attAt": "2026-12-03T23:31:25.004963+00:00"
+      "_attAt": "2026-12-04T05:45:43.524419+00:00",
+      "_attRev": 1
     },
     {
       "title": "법무부-국방부, 보호관찰 대상자 병적정보 조회 체계 구축",
@@ -1430,6 +1432,69 @@
         }
       ],
       "_attAt": "2026-12-04T05:30:45.868970+00:00"
+    },
+    {
+      "title": "관세청 미래성장혁신위원회 출범 1주년, 민간전문가 참여 확대 및 관세행정 혁신 박차",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792370",
+      "agency": "관세청",
+      "agencyCode": "customs",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "관세청 미래성장혁신위원회 출범 1주년, 민간전문가 참여 확대 및 관세행정 혁신 박차 - 제6차 미래성장혁신위원회 개최, 민간전문가들과 관세행정 현안 공유 및 논의 ▲K-제조업 보호 방안, ▲인공지능(AI) 전문인재 양성 및 현장 혁신 추진, ▲공소청중수청과 상시 협력체계 구축 (1) 위원회 개최 및 민간 전문가 참여 확대 관세청(청장 이종욱)은 12월 4일(금) 서울에서 「제6차 미래성장혁신위원회」를 개최하였다. 이날 회의에서는 관세행정의 미래성장과 혁신을 위해 주요 정책 현안을 공유하고 앞으로의 발전방향을 논의하는 시간을 가졌다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603220&tblKey=GMN",
+          "filename": "261204 관세청 미래성장혁신위원회 출범 1주년, 민간전문가 참여 확대 및 관세행정 혁신 박차.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603221&tblKey=GMN",
+          "filename": "261204 관세청 미래성장혁신위원회 출범 1주년, 민간전문가 참여 확대 및 관세행정 혁신 박차.pdf"
+        }
+      ],
+      "_attAt": "2026-12-04T05:45:43.524419+00:00"
+    },
+    {
+      "title": "\"브로커 개입에 따른 외국인근로자 인권침해, 범정부가 함께 막는다\"",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792369",
+      "agency": "법무부",
+      "agencyCode": "moj",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "\"브로커 개입에 따른 외국인근로자 인권침해, 범정부가 함께 막는다\"- 법무부, ｢이주민·동포 인권권익 관계기관 협의체｣ 첫 회의 개최- 모집부터 피해구제까지 단계별 부처 역할 논의법무부(장관 이용철)는 12월 3일(목) 오후 3시 정부과천청사에서 출입국·외국인정책본부 국적통합단장 주재로 문화체육관광부, 농림축산식품부, 고용노동부, 성평등가족부, 해양수산부, 경찰청, 지방자치단체(충청남도) 등이 참석하는 ｢이주민·동포 인권권익 관계기관 협의체｣ 제1차 회의를 개최하였습니다. [※ 상세내용 첨부파일 참조]",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603219&tblKey=GMN",
+          "filename": "(보도자료) “브로커 개입에 따른 외국인근로자 인권침해, 범정부가 함께 막는다” (배포즉시보도).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603218&tblKey=GMN",
+          "filename": "(보도자료) “브로커 개입에 따른 외국인근로자 인권침해, 범정부가 함께 막는다” (배포즉시보도).pdf"
+        }
+      ],
+      "_attAt": "2026-12-04T05:45:43.524419+00:00"
+    },
+    {
+      "title": "식약처, GMO 완전표시제 2026년 12월 31일부터 시행",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792368",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "식약처, GMO 완전표시제 2026년 12월 31일부터 시행",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603216&tblKey=GMN",
+          "filename": "[26.12.4.(금) 보도자료] 식약처, GMO 완전표시제 2026년 12월 31일부터 시행.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603217&tblKey=GMN",
+          "filename": "[26.12.4.(금) 보도자료] 식약처, GMO 완전표시제 2026년 12월 31일부터 시행.pdf"
+        }
+      ],
+      "_attAt": "2026-12-04T05:45:43.524419+00:00"
     },
     {
       "title": "현대·기아 등 자발적 시정조치(리콜)",
