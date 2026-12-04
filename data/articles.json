@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T08:00:49.168169+00:00",
-  "count": 2747,
+  "updated": "2026-12-04T08:15:54.503428+00:00",
+  "count": 2748,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -869,16 +869,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198603063&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603096&tblKey=GMN",
           "filename": "261204 (통일부 보도자료) 「2026 통일백서 영문판」 발간.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198603064&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603097&tblKey=GMN",
           "filename": "261204 (통일부 보도자료) 「2026 통일백서 영문판」 발간.pdf"
         }
       ],
-      "_attAt": "2026-12-04T02:14:44.487285+00:00"
+      "_attAt": "2026-12-04T08:15:42.181975+00:00",
+      "_attRev": 1
     },
     {
       "title": "「2026 북한경제연구포럼」 개최",
@@ -890,16 +891,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198603061&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603094&tblKey=GMN",
           "filename": "261204 (통일부 보도자료) 「2026 북한경제연구포럼」 개최.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198603062&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603095&tblKey=GMN",
           "filename": "261204 (통일부 보도자료) 「2026 북한경제연구포럼」 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-04T02:14:44.487285+00:00"
+      "_attAt": "2026-12-04T08:15:42.181975+00:00",
+      "_attRev": 1
     },
     {
       "title": "기상측기 검정 통합 관리, 기상관측자료의 신뢰도 높인다",
@@ -925,7 +927,8 @@
           "filename": "20261204_보도자료_기상측기 검정 통합 관리, 기상관측자료의 신뢰도 높인다.hwp"
         }
       ],
-      "_attAt": "2026-12-04T02:14:44.487285+00:00"
+      "_attAt": "2026-12-04T08:15:42.181975+00:00",
+      "_attRev": 1
     },
     {
       "title": "희귀질환자의 더 나은 내일을 위한 걸음, 「2026 희귀질환관리 심포지엄」 개최(12.4.금)",
@@ -951,7 +954,8 @@
           "filename": "[별첨] 「2026 희귀질환관리 심포지엄」 발표자료.pdf"
         }
       ],
-      "_attAt": "2026-12-04T02:14:44.487285+00:00"
+      "_attAt": "2026-12-04T08:15:42.181975+00:00",
+      "_attRev": 1
     },
     {
       "title": "(참고자료)수출 1조 달러 시대, '제품 수출'을 넘어 '함께 성장'하는 무역으로",
@@ -977,7 +981,8 @@
           "filename": "별첨_수출 1조 달러 시대의 新무역·통상비전 발표자료.pdf"
         }
       ],
-      "_attAt": "2026-12-04T02:14:44.487285+00:00"
+      "_attAt": "2026-12-04T08:15:42.181975+00:00",
+      "_attRev": 1
     },
     {
       "title": "「2026 APEC 역량강화 워크숍」 개최",
@@ -989,16 +994,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198603059&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603083&tblKey=GMN",
           "filename": "[26-1016](보도자료) 「2026 APEC 역량강화 워크숍」 개최.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198603060&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603084&tblKey=GMN",
           "filename": "[26-1016](보도자료) 「2026 APEC 역량강화 워크숍」 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-04T02:14:44.487285+00:00"
+      "_attAt": "2026-12-04T08:15:42.181975+00:00",
+      "_attRev": 1
     },
     {
       "title": "2026년도 재외공관장회의 지역별 분임토론 개최",
@@ -1875,6 +1881,27 @@
         }
       ],
       "_attAt": "2026-12-04T07:45:42.301662+00:00"
+    },
+    {
+      "title": "행안부, 2027년 업무 계획에 청년 아이디어 담는 '2030청년자문단 워크숍' 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792396",
+      "agency": "행정안전부",
+      "agencyCode": "mois",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "- 12월 4일(금) '청년의 질문에서 시작되는 정책의 변화' 주제로 워크숍 열어 - 제4기 자문단 첫 청년영향평가 진행 및 행안·과기정통·문체부 3개 부처 자문단 합동 교류- 청년세대의 감수성과 창의성으로 행정안전부의 새로운 정책방향 논의 행정안전부(장관 윤호중)는 12월 4일(금), 정책에 청년의 목소리를 적극적으로 반영하고 범부처 청년 소통협력을 강화하기 위해 '행정안전부 2030청년자문단 워크숍'을 개최하였다.※ '2030청년자문단'은 공개모집으로 선발한 19세~39세 청년으로 구성된 자문기구로 행정안전부 정책에 대한 청년세",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603333&tblKey=GMN",
+          "filename": "261205 (17시) 행안부 2027년 업무 계획에 청년 아이디어 담는 ‘2030청년자문단 워크숍’ 개최(혁신행정담당관).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603334&tblKey=GMN",
+          "filename": "261205 (17시) 행안부 2027년 업무 계획에 청년 아이디어 담는 ‘2030청년자문단 워크숍’ 개최(혁신행정담당관).pdf"
+        }
+      ],
+      "_attAt": "2026-12-04T08:15:42.181975+00:00"
     },
     {
       "title": "현대·기아 등 자발적 시정조치(리콜)",
