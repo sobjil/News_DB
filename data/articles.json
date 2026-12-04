@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-04T06:00:47.823707+00:00",
-  "count": 2732,
+  "updated": "2026-12-04T06:15:53.454248+00:00",
+  "count": 2736,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -252,7 +252,8 @@
           "filename": "[26.12.4.(금) 보도자료] 식약처 비만치료제 불법유통에 대해 온라인부터 현장까지 끝까지 추적한다.pdf"
         }
       ],
-      "_attAt": "2026-12-04T00:01:26.156200+00:00"
+      "_attAt": "2026-12-04T06:15:41.665219+00:00",
+      "_attRev": 1
     },
     {
       "title": "2026년 6·25 전사자 유해발굴작전 종료",
@@ -1517,6 +1518,105 @@
         }
       ],
       "_attAt": "2026-12-04T06:00:43.112726+00:00"
+    },
+    {
+      "title": "행복청, 2027년 예산 5,741억 원 확정, 올해보다 2배 가까이(97.7%) 늘어",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792380",
+      "agency": "행정중심복합도시건설청",
+      "agencyCode": "",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "행복청, 2027년 예산 5,741억 원 확정, 올해보다 2배 가까이(97.7%) 늘어 보도자료입니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603261&tblKey=GMN",
+          "filename": "261203 행복청 26-103 보도자료(행복청 2027년 예산안 5,741억원 확정).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603260&tblKey=GMN",
+          "filename": "261203 행복청 26-103 보도자료(행복청 2027년 예산안 5,741억원 확정).pdf"
+        }
+      ],
+      "_attAt": "2026-12-04T06:15:41.665219+00:00"
+    },
+    {
+      "title": "새만금청, 유관기관·입주기업과 합동 헌혈 실시",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792377",
+      "agency": "새만금개발청",
+      "agencyCode": "sda",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "\"누군가의 내일을 지키는 생명나눔\"새만금청, 유관기관·입주기업과 합동 헌혈 실시 - 겨울철 혈액 수급 안정과 생명나눔 문화 확산에 동참 -□ 새만금개발청(청장 문성요)은 12월 4일 겨울철 혈액 수급 안정과 생명나눔 문화 확산을 위해 새만금개발공사, 국립새만금간척박물관, 새만금 산업단지 입주기업과 함께 사랑의 헌혈 행사를 실시했다고 밝혔다. ㅇ 겨울철은 한파와 독감 유행, 방학 등으로 헌혈 참여가 줄어 혈액 수급이 어려워지는 시기다. 이번 행사에는 새만금 국가산업단지 입주기업도 참여해 공공기관과 기업이 함께하는 생명나눔의 의미를 더",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603255&tblKey=GMN",
+          "filename": "261204 새만금청 유관기관·입주기업과 합동 헌혈 실시.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603256&tblKey=GMN",
+          "filename": "261204 새만금청 유관기관·입주기업과 합동 헌혈 실시.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603254&tblKey=GMN",
+          "filename": "261204 새만금청 유관기관·입주기업과 합동 헌혈 실시.hwp"
+        }
+      ],
+      "_attAt": "2026-12-04T06:15:41.665219+00:00"
+    },
+    {
+      "title": "새만금개발청, 22개국 해외공무원에 새만금 개발 경험 공유",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792375",
+      "agency": "새만금개발청",
+      "agencyCode": "sda",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "새만금개발청, 22개국 해외공무원에 새만금 개발 경험 공유- 새만금 개발 현장 방문을 통해 투자 여건 홍보 및 국제교류 확대 -□ 새만금개발청(청장 문성요)은 12월 4일 서울시립대학교 국제도시과학대학원에 재학 중인 22개국 해외공무원 등 40여 명을 대상으로 새만금 사업설명회와 현장 견학을 진행했다. ㅇ 이번 행사는 아시아·아프리카 등 개발도상국의 정책 담당자들에게 새만금의 개발 경험을 공유하고, 새만금의 발전 비전과 투자 여건을 국제사회에 알리기 위해 마련됐다.□ 새만금개발청은 사업설명회를 통해 새만금 사업의 추진 경과와 전반적",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603249&tblKey=GMN",
+          "filename": "261204 새만금개발청 22개국 해외공무원에 새만금 개발 경험 공유.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603250&tblKey=GMN",
+          "filename": "261204 새만금개발청 22개국 해외공무원에 새만금 개발 경험 공유.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603248&tblKey=GMN",
+          "filename": "261204 새만금개발청 22개국 해외공무원에 새만금 개발 경험 공유.hwp"
+        }
+      ],
+      "_attAt": "2026-12-04T06:15:41.665219+00:00"
+    },
+    {
+      "title": "제11기 새만금 정책기자단 「새만금 스포일러」 해단식 성료",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792373",
+      "agency": "새만금개발청",
+      "agencyCode": "sda",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "제11기 새만금 정책기자단 「새만금 스포일러」 해단식 성료 - \"하루하루 달라지는 새만금, 국민의 시선으로 짚어내다\"새만금개발청 정책기자단 1년 활동 마무리 -□새만금개발청(청장 문성요)은 12월 4일 새만금 투자전시관에서 '제11기 새만금 정책기자단 「새만금 스포일러」해단식'을 열어 1년간의 정책기자단 활동을 공식적으로 마무리했다. * 새만금 스포일러 : 새만금의 반전 매력을 영화 예고편처럼 미리 보여주고, 새만금의 내일을 국민께 가장 먼저 스포(미리알리기)한다는 의미□총 10명*으로 구성된 정책기자단은 수변도시, RE100 등 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603243&tblKey=GMN",
+          "filename": "261204 제11기 새만금 정책기자단 새만금 스포일러 해단식 성료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603244&tblKey=GMN",
+          "filename": "261204 제11기 새만금 정책기자단 새만금 스포일러 해단식 성료.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603242&tblKey=GMN",
+          "filename": "261204 제11기 새만금 정책기자단 새만금 스포일러 해단식 성료.hwp"
+        }
+      ],
+      "_attAt": "2026-12-04T06:15:41.665219+00:00"
     },
     {
       "title": "현대·기아 등 자발적 시정조치(리콜)",
@@ -4481,8 +4581,8 @@
           "filename": "(국립산림과학원 보도자료) 산불위험예보, 국경 넘어 함께 푼다...4개국 머리 맞대.hwpx"
         }
       ],
-      "_attAt": "2026-12-04T00:01:26.156200+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-04T06:15:41.665219+00:00",
+      "_attRev": 3
     },
     {
       "title": "[보도참고] 2027년 과학기술정보통신부 예산 29.7조 원 확정",
