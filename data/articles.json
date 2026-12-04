@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-03T23:46:37.750894+00:00",
-  "count": 2672,
+  "updated": "2026-12-04T00:01:32.390490+00:00",
+  "count": 2673,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -224,6 +224,27 @@
         }
       ],
       "_attAt": "2026-12-03T23:46:26.545111+00:00"
+    },
+    {
+      "title": "식약처 비만치료제 불법유통에 대해 온라인부터 현장까지 끝까지 추적한다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792295",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-04T00:00:00+09:00",
+      "description": "식약처 비만치료제 불법유통에 대해 온라인부터 현장까지 끝까지 추적한다",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602889&tblKey=GMN",
+          "filename": "[26.12.4.(금) 보도자료] 식약처 비만치료제 불법유통에 대해 온라인부터 현장까지 끝까지 추적한다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198602890&tblKey=GMN",
+          "filename": "[26.12.4.(금) 보도자료] 식약처 비만치료제 불법유통에 대해 온라인부터 현장까지 끝까지 추적한다.pdf"
+        }
+      ],
+      "_attAt": "2026-12-04T00:01:26.156200+00:00"
     },
     {
       "title": "현대·기아 등 자발적 시정조치(리콜)",
@@ -3188,8 +3209,8 @@
           "filename": "(국립산림과학원 보도자료) 산불위험예보, 국경 넘어 함께 푼다...4개국 머리 맞대.hwpx"
         }
       ],
-      "_attAt": "2026-12-03T17:46:27.170993+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-04T00:01:26.156200+00:00",
+      "_attRev": 2
     },
     {
       "title": "[보도참고] 2027년 과학기술정보통신부 예산 29.7조 원 확정",
