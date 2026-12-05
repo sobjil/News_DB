@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-05T04:15:57.247315+00:00",
-  "count": 2660,
+  "updated": "2026-12-05T04:30:57.340491+00:00",
+  "count": 2661,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -124,6 +124,27 @@
         }
       ],
       "_attAt": "2026-12-05T04:15:53.434404+00:00"
+    },
+    {
+      "title": "제21차 유네스코 무형유산보호협약 정부간위원회 폐막",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792431",
+      "agency": "국가유산청",
+      "agencyCode": "khs",
+      "pubDate": "2026-12-05T00:00:00+09:00",
+      "description": "제21차 유네스코 무형유산보호협약 정부간위원회가 12월 5일(현지 시간) 폐막하였다. 11월 30일부터 중국 샤먼에서 개최된 이번 회의에서는 대한민국의 「한지 제작의 전통 지식과 기술 및 문화적 실천(Traditional knowledge and skills associated with the production of hanji and related cultural practices in the Republic of Korea)」을 비롯한 유네스코 인류무형유산 대표목록 57건(확장 5건, 목록 간 이동 1건 포함), 긴급보호목록 3",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603545&tblKey=GMN",
+          "filename": "1205 제21차 유네스코 무형유산보호협약 정부간위원회 폐막(본문).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603544&tblKey=GMN",
+          "filename": "1205 제21차 유네스코 무형유산보호협약 정부간위원회 폐막(붙임2).pdf"
+        }
+      ],
+      "_attAt": "2026-12-05T04:30:53.204072+00:00"
     },
     {
       "title": "국립특수교육원-네이버 커넥트재단, '모두를 위한 인공지능' 특수교육 발표회(세미나) 개최",
