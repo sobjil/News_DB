@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T00:00:58.518134+00:00",
-  "count": 2558,
+  "updated": "2026-12-06T00:15:58.916998+00:00",
+  "count": 2560,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,38 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "\"학생 마음건강, 예방부터 위기 지원까지\" 「2026년 학생 마음건강 사업 성과공유회」 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792436",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-12-06T00:00:00+09:00",
+      "description": "\"학생 마음건강, 예방부터 위기 지원까지\" 「2026년 학생 마음건강 사업 성과공유회」 개최",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603637&tblKey=GMN",
+          "filename": "[교육부 12-07(월) 조간보도자료] 학생 마음건강 예방부터 위기 지원까지 2026년 학생 마음건강 사업 성과공유회 개최.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-06T00:15:53.017011+00:00"
+    },
+    {
+      "title": "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792435",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-12-06T00:00:00+09:00",
+      "description": "대학생, 내년부터 구독료 부담 없이 인공지능(AI) 활용한다",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603636&tblKey=GMN",
+          "filename": "[교육부 12-07(월) 조간보도자료] 대학생 내년부터 구독료 부담없이 인공지능(AI) 활용한다.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-06T00:15:53.017011+00:00"
+    },
     {
       "title": "제8차 ｢재외공관 경제안보담당관 회의｣ 개최",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792420",
