@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T23:00:55.445281+00:00",
-  "count": 2567,
+  "updated": "2026-12-06T23:15:58.235433+00:00",
+  "count": 2568,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -103,6 +103,27 @@
         }
       ],
       "_attAt": "2026-12-06T22:45:55.517718+00:00"
+    },
+    {
+      "title": "[보도참고] 의사 필수연수 교육에 '의약품 부작용 피해구제' 과정 신설",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792473",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-07T00:00:00+09:00",
+      "description": "[보도참고] 의사 필수연수 교육에 '의약품 부작용 피해구제' 과정 신설",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603775&tblKey=GMN",
+          "filename": "[26.12.7.(월) 보도참고자료] 의사 필수연수 교육에 ‘의약품 부작용 피해구제’ 과정 신설.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603776&tblKey=GMN",
+          "filename": "[26.12.7.(월) 보도참고자료] 의사 필수연수 교육에 ‘의약품 부작용 피해구제’ 과정 신설.pdf"
+        }
+      ],
+      "_attAt": "2026-12-06T23:15:54.545086+00:00"
     },
     {
       "title": "\"학생 마음건강, 예방부터 위기 지원까지\" 「2026년 학생 마음건강 사업 성과공유회」 개최",
