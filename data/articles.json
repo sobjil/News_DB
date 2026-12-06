@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T21:00:56.161073+00:00",
-  "count": 2565,
+  "updated": "2026-12-06T21:15:57.912504+00:00",
+  "count": 2566,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,27 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "국립생물자원관, 자생생물 연구성과로 양조 산업에 활력",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792471",
+      "agency": "기후에너지환경부",
+      "agencyCode": "mcee",
+      "pubDate": "2026-12-07T00:00:00+09:00",
+      "description": "▷ 12월 7일 지평주조, 법무법인 지평과 3자 협약… 소재 개발에서 사업화까지 전 과정 협력기후에너지환경부 소속 국립생물자원관(관장 유호)은 12월 7일 법무법인 지평(서울시 중구 소재)에서 자생생물의 산업적 활용 확대와 상호 발전을 위해 주식회사 지평주조, 법무법인(유한) 지평과 3자 간 업무협약을 체결한다고 밝혔다.※ 양조회사 지평주조와 법무법인 지평은 지분 및 계열 관계가 없는 별개의 사업체로 같은 '지평'이라는 이름을 사용한다는 공통점을 계기로 올해 7월 24일 업무협약을 체결 이번 협약은 국립생물자원관이 보유한 생물자원 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603765&tblKey=GMN",
+          "filename": "국립생물자원관 자생생물 연구성과로 양조 산업에 활력(보도자료)(자원관 12.7).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603766&tblKey=GMN",
+          "filename": "국립생물자원관 자생생물 연구성과로 양조 산업에 활력(보도자료)(자원관 12.7).pdf"
+        }
+      ],
+      "_attAt": "2026-12-06T21:15:54.421258+00:00"
+    },
     {
       "title": "\"학생 마음건강, 예방부터 위기 지원까지\" 「2026년 학생 마음건강 사업 성과공유회」 개최",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792436",
