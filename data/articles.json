@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-06T07:15:53.581747+00:00",
-  "count": 2567,
+  "updated": "2026-12-06T07:30:58.431595+00:00",
+  "count": 2568,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -242,6 +242,27 @@
         }
       ],
       "_attAt": "2026-12-06T03:15:59.781569+00:00"
+    },
+    {
+      "title": "농식품부, 겨울철 호우·우박 등 피해 및 대비상황 긴급점검 추진",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792445",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-06T00:00:00+09:00",
+      "description": "농림축산식품부(장관 송미령, 이하 농식품부) 강동윤 농촌소득에너지정책관은 12월 6일(일) 오후 4시 농업재해대책상황실에서 호우 및 우박 피해 대비 긴급 점검회의를 개최하였다. 어제(12.5)부터 내린 호우와 우박으로 인해 전남·광주, 경남 및 제주 지역을 중심으로 양파, 노지 감귤 등에 대한 피해 신고가 접수되고 있다. 기상청은 이번 호우는 12월 10일 오전까지 전국적으로 지속되고 이후에는 강원도를 중심으로 비 또는 눈이 내릴 것으로 전망하였으며, 시간당 최대 강수량은 전국적으로 10~20mm 수준으로 예상하였다. 이번 점검회의",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603686&tblKey=GMN",
+          "filename": "(농촌소득에너지정책관-농업재해지원팀) 농식품부, 겨울철 호우·우박 등 피해 및 대비상황 긴급점검 추진(12. 6. 배포 시).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198603687&tblKey=GMN",
+          "filename": "(농촌소득에너지정책관-농업재해지원팀) 농식품부, 겨울철 호우·우박 등 피해 및 대비상황 긴급점검 추진(12. 6. 배포 시).pdf"
+        }
+      ],
+      "_attAt": "2026-12-06T07:30:54.387901+00:00"
     },
     {
       "title": "제8차 ｢재외공관 경제안보담당관 회의｣ 개최",
