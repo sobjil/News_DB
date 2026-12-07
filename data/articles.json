@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T08:56:49.302038+00:00",
-  "count": 2676,
+  "updated": "2026-12-07T09:11:45.864020+00:00",
+  "count": 2677,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1363,16 +1363,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198604115&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604235&tblKey=GMN",
           "filename": "261207 (통일부 보도자료) 과장급 인사발령(2026.12.7.자).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198604116&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604236&tblKey=GMN",
           "filename": "261207 (통일부 보도자료) 과장급 인사발령(2026.12.7.자).pdf"
         }
       ],
-      "_attAt": "2026-12-07T02:57:42.265700+00:00"
+      "_attAt": "2026-12-07T09:11:41.053490+00:00",
+      "_attRev": 1
     },
     {
       "title": "2026 초.중등 진로교육 현황조사 결과 발표",
@@ -2411,6 +2412,27 @@
         }
       ],
       "_attAt": "2026-12-07T08:56:41.492532+00:00"
+    },
+    {
+      "title": "농식품부, 제주지역 우박 농업피해 신속조사 실시 및 수급 상황 점검 추진",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792625",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-07T00:00:00+09:00",
+      "description": "농림축산식품부(장관 송미령, 이하 '농식품부')는 어제(12.6) 내린 제주 지역 우박 피해상황을 현장 점검하고 감귤 수급상황을 점검하였다. 농식품부는 12월 5일부터 내린 호우와 우박으로 인해 전남·광주, 경남, 경북 및 제주 지역을 중심으로 양파, 마늘, 양배추, 노지 감귤 등에 대한 피해 신고가 접수되어 12월 6일 긴급 점검회의를 개최하였으며, 월동작물 재배지역 및 하우스 시설 등 배수로 정비, 침수지역 신속한 퇴수 조치 등 총력대응을 당부한 바 있다. 이번 현장점검은 12월 6일 제주지역 우박 피해신고 규모가 커서 신속한 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604562&tblKey=GMN",
+          "filename": "(농촌소득에너지정책관-재해지원팀 유통소비정책관-원예경영과) 농식품부 제주지역 우박 농업피해 신속조사 실시 및 수급 상황 점검 추진(12. 7. 배포 시).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604561&tblKey=GMN",
+          "filename": "(농촌소득에너지정책관-재해지원팀 유통소비정책관-원예경영과) 농식품부 제주지역 우박 농업피해 신속조사 실시 및 수급 상황 점검 추진(12. 7. 배포 시).pdf"
+        }
+      ],
+      "_attAt": "2026-12-07T09:11:41.053490+00:00"
     },
     {
       "title": "\"학생 마음건강, 예방부터 위기 지원까지\" 「2026년 학생 마음건강 사업 성과공유회」 개최",
