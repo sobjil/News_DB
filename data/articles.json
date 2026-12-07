@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T08:41:56.441944+00:00",
-  "count": 2674,
+  "updated": "2026-12-07T08:56:49.302038+00:00",
+  "count": 2676,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1314,21 +1314,22 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198604081&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604105&tblKey=GMN",
           "filename": "국립산림품종관리센터, 임업인 대상 찾아가는 규제혁신 현장지원센터 운영_보도자료.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198604082&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604106&tblKey=GMN",
           "filename": "국립산림품종관리센터, 임업인 대상 찾아가는 규제혁신 현장지원센터 운영_보도자료.pdf"
         },
         {
           "ext": "hwp",
-          "url": "https://www.korea.kr/common/download.do?fileId=198604080&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604104&tblKey=GMN",
           "filename": "국립산림품종관리센터, 임업인 대상 찾아가는 규제혁신 현장지원센터 운영_보도자료.hwp"
         }
       ],
-      "_attAt": "2026-12-07T02:42:40.552790+00:00"
+      "_attAt": "2026-12-07T08:56:41.492532+00:00",
+      "_attRev": 1
     },
     {
       "title": "공급망 실사지침, EU에 직접 묻는다",
@@ -1349,7 +1350,8 @@
           "filename": "1207(08조간)신통상전략과, 공급망 실사지침, EU에 직접 묻는다.pdf"
         }
       ],
-      "_attAt": "2026-12-07T02:42:40.552790+00:00"
+      "_attAt": "2026-12-07T08:56:41.492532+00:00",
+      "_attRev": 1
     },
     {
       "title": "과장급 인사발령(2026.12.7.자)",
@@ -2367,6 +2369,48 @@
       "description": "2026년 12월 물가연동국고채 종목별 연동계수입니다. *자세한 사항은 붙임을 참고하시기 바랍니다.문의. 재정경제부 국고정책관 국채정책과 이지환 (044-215-5135)",
       "attachments": [],
       "_attAt": "2026-12-07T08:41:41.398918+00:00"
+    },
+    {
+      "title": "농식품부, 농업 분야 통상현안 대응 민관협의체 전체 회의 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792623",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-07T00:00:00+09:00",
+      "description": "농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 7일(월) 서울 삼정호텔에서 주요 농업인단체장, 품목별 생산자단체 및 전문가 등 150여 명이 참석한 가운데 '농업 분야 통상현안 대응 민관협의체' 제1차 전체 회의를 개최하였다. 이번 회의는 지난 10월 26일 대통령 주재 '농어민과의 대화' 후속조치의 일환으로, 주요 통상현안에 대한 농업계의 의견을 폭넓게 청취하기 위해 마련되었다. 회의에서는 포괄적·점진적 환태평양경제동반자협정(CPTPP) 관련 동향 및 향후 대응 방향에 대한 정부 입장을 설명하고, 농업계의 다양한 의견을",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604538&tblKey=GMN",
+          "filename": "(국제농식품협력관-자유무역협정팀) 농식품부 농업 분야 통상현안 대응 민관협의체 전체 회의 개최(12. 7. 배포 시).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604537&tblKey=GMN",
+          "filename": "(국제농식품협력관-자유무역협정팀) 농식품부 농업 분야 통상현안 대응 민관협의체 전체 회의 개최(12. 7. 배포 시).pdf"
+        }
+      ],
+      "_attAt": "2026-12-07T08:56:41.492532+00:00"
+    },
+    {
+      "title": "'세계의 시선이 대한민국으로, 여행의 발길이 지역으로', 2028년 방한객 3천만 명 시대 연다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792622",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-07T00:00:00+09:00",
+      "description": "□ 국가관광전략회의 대통령 소속 격상, 대통령 주재 첫 번째 회의 개최□ '지역관광으로 완성하는 방한객 3천만 시대(문체부)', '세계와 지역관광을 잇는 케이-교통전략(국토부)' 등 논의□ 관계부처·지방정부·관광업계·국민과 협업, 2028년 방한객 3천만 명 목표 정부는 12월 7일(월) 인천공항 제1터미널에서 이재명 대통령 주재로 '제12차 국가관광전략회의'를 열고, '지역관광으로 완성하는 방한객 3천만 시대'를 위한 3대 핵심 전략을 발표했다. 이번 회의에는 12개 중앙부처, 관광업계, 협회·단체, 민간기업 관계자, 관광 수요자",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604535&tblKey=GMN",
+          "filename": "(농촌정책국-농촌경제과) (관계부처 합동) &#039;세계의 시선이 대한민국으로 여행의 발길이 지역으로&#039; 2028년 방한객 3천만 명 시대 연다(12. 7. 행사 종료 후(별도 공지)).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604536&tblKey=GMN",
+          "filename": "(농촌정책국-농촌경제과) (관계부처 합동) &#039;세계의 시선이 대한민국으로 여행의 발길이 지역으로&#039; 2028년 방한객 3천만 명 시대 연다(12. 7. 행사 종료 후(별도 공지)).pdf"
+        }
+      ],
+      "_attAt": "2026-12-07T08:56:41.492532+00:00"
     },
     {
       "title": "\"학생 마음건강, 예방부터 위기 지원까지\" 「2026년 학생 마음건강 사업 성과공유회」 개최",
