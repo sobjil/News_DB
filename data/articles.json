@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T02:42:46.153880+00:00",
-  "count": 2626,
+  "updated": "2026-12-07T02:57:45.926165+00:00",
+  "count": 2627,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1288,6 +1288,27 @@
         }
       ],
       "_attAt": "2026-12-07T02:42:40.552790+00:00"
+    },
+    {
+      "title": "과장급 인사발령(2026.12.7.자)",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792552",
+      "agency": "통일부",
+      "agencyCode": "unikorea",
+      "pubDate": "2026-12-07T00:00:00+09:00",
+      "description": "【과장급 전보】 사회문화협력국 자립지원과장서기관고 원 형 붙임 : 인사 대상자 약력",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604115&tblKey=GMN",
+          "filename": "261207 (통일부 보도자료) 과장급 인사발령(2026.12.7.자).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604116&tblKey=GMN",
+          "filename": "261207 (통일부 보도자료) 과장급 인사발령(2026.12.7.자).pdf"
+        }
+      ],
+      "_attAt": "2026-12-07T02:57:42.265700+00:00"
     },
     {
       "title": "\"학생 마음건강, 예방부터 위기 지원까지\" 「2026년 학생 마음건강 사업 성과공유회」 개최",
