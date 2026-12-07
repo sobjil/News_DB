@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-07T04:26:50.210568+00:00",
-  "count": 2642,
+  "updated": "2026-12-07T04:41:46.791702+00:00",
+  "count": 2643,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1625,6 +1625,27 @@
         }
       ],
       "_attAt": "2026-12-07T04:12:43.255308+00:00"
+    },
+    {
+      "title": "경찰청, 2027년 예산 15조 460억 원 편성",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792576",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-07T00:00:00+09:00",
+      "description": "경찰청, 2027년 예산 15조 460억 원 편성 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604213&tblKey=GMN",
+          "filename": "261208(조간용) 경찰청 2027년도 예산 편성(재정).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604212&tblKey=GMN",
+          "filename": "261208(조간용) 경찰청 2027년도 예산 편성(재정).pdf"
+        }
+      ],
+      "_attAt": "2026-12-07T04:41:43.425691+00:00"
     },
     {
       "title": "\"학생 마음건강, 예방부터 위기 지원까지\" 「2026년 학생 마음건강 사업 성과공유회」 개최",
