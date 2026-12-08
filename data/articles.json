@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T21:05:08.871465+00:00",
-  "count": 2684,
+  "updated": "2026-12-08T21:19:53.819619+00:00",
+  "count": 2685,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -82,6 +82,27 @@
         }
       ],
       "_attAt": "2026-12-08T21:04:42.588859+00:00"
+    },
+    {
+      "title": "담수식물 '대가래'에서 피부 미백 효능 확인",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792838",
+      "agency": "기후에너지환경부",
+      "agencyCode": "mcee",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "description": "▷ 세포실험에서 멜라닌 생성량 약 24% 감소…피부 미백 소재로서의 가능성 보여기후에너지환경부 산하 국립낙동강생물자원관(관장 용석원)은 담수식물 '대가래(Potamogeton wrightii)' 추출물에서 피부세포의 멜라닌* 생성을 억제하는 효능을 최근 발견했다고 밝혔다. * 멜라닌: 피부색 결정에 관여하는 색소로 자외선으로부터 피부를 보호하는 역할을 하지만, 멜라닌이 과도하게 생성되면 기미 등 색소침착에 영향을 줄 수 있다.대가래는 가래과에 속하는 여러해살이 침수식물*로, 우리니라 전역에 분포한다. * 침수식물: 잎과 줄기 대부분",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605909&tblKey=GMN",
+          "filename": "담수식물 ‘대가래’에서 피부 미백 효능 확인(보도자료)(낙동강생물 12.9).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605910&tblKey=GMN",
+          "filename": "담수식물 ‘대가래’에서 피부 미백 효능 확인(보도자료)(낙동강생물 12.9).pdf"
+        }
+      ],
+      "_attAt": "2026-12-08T21:19:49.731874+00:00"
     },
     {
       "title": "\"철도 안전 사각지대 없앤다\" 긴급 시설 점검 근거 신설 및 음주 측정 방해 엄단",
