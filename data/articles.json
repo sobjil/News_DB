@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T04:11:50.932641+00:00",
-  "count": 2725,
+  "updated": "2026-12-08T04:26:49.544246+00:00",
+  "count": 2728,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1282,6 +1282,69 @@
         }
       ],
       "_attAt": "2026-12-08T03:41:47.845757+00:00"
+    },
+    {
+      "title": "2027년도 예산배정계획 확정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792743",
+      "agency": "기획예산처",
+      "agencyCode": "mpb",
+      "pubDate": "2026-12-08T00:00:00+09:00",
+      "description": "정부는 「2027년도 예산배정계획」을 12.8일(화) 국무회의에서 확정하였습니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605099&tblKey=GMN",
+          "filename": "(보도자료) 2027년도 예산배정계획 확정.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605098&tblKey=GMN",
+          "filename": "(보도자료) 2027년도 예산배정계획 확정.pdf"
+        }
+      ],
+      "_attAt": "2026-12-08T04:26:40.912781+00:00"
+    },
+    {
+      "title": "(동정) 남재헌 해양수산부 차관, '제4회 항만안전대상' 시상식 참석",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792744",
+      "agency": "해양수산부",
+      "agencyCode": "mof",
+      "pubDate": "2026-12-08T00:00:00+09:00",
+      "description": "남재헌 해양수산부 차관, '제4회 항만안전대상' 시상식 참석- 안전한 항만 사업장 조성 위해 한 해 동안 헌신한 개인과 단체 노고 격려 남재헌 해양수산부 차관은 12월 8일(화) 한국프레스센터에서 열린 '제4회 항만안전대상' 시상식에 참석하였다. 항만안전대상은 항만 하역 현장의 안전사고 예방과 근로자의 안전 의식 제고에 기여한 기업·단체 및 개인의 노고를 격려하는 자리로, '항만안전특별법' 시행('22. 8.)에 맞춰 자율적인 안전관리 체계를 정착시키고자 2023년부터 매년 개최되고 있다. 남 차관은 축사를 통해 항만 하역 사업자 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605192&tblKey=GMN",
+          "filename": "261208 (동정) 남재헌 해양수산부 차관 항만안전대상 시상식 참석(항만안전보안과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605191&tblKey=GMN",
+          "filename": "261208 (동정) 남재헌 해양수산부 차관 항만안전대상 시상식 참석(항만안전보안과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-08T04:26:40.912781+00:00"
+    },
+    {
+      "title": "무인 자율주행 상용화 골든타임…정부·업계 머리 맞대",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792745",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-08T00:00:00+09:00",
+      "description": "무인 자율주행 상용화 골든타임…정부·업계 머리 맞대 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605193&tblKey=GMN",
+          "filename": "261209(조간) 무인 자율주행 상용화 골든타임…정부·업계 머리 맞대(자율주행정책과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605194&tblKey=GMN",
+          "filename": "261209(조간) 무인 자율주행 상용화 골든타임…정부·업계 머리 맞대(자율주행정책과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-08T04:26:40.912781+00:00"
     },
     {
       "title": "국립생물자원관, 자생생물 연구성과로 양조 산업에 활력",
