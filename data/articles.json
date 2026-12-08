@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T04:26:49.544246+00:00",
-  "count": 2728,
+  "updated": "2026-12-08T04:41:47.614195+00:00",
+  "count": 2730,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -133,11 +133,12 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198604814&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604816&tblKey=GMN",
           "filename": "(12.8.(화) 조간 보도자료) 전국소방기술경연대회%2C ‘산불진화’ 종목 신설 추진.hwpx"
         }
       ],
-      "_attAt": "2026-12-07T22:26:41.502598+00:00"
+      "_attAt": "2026-12-08T04:41:40.664096+00:00",
+      "_attRev": 1
     },
     {
       "title": "신성장 4대 분야 혁신기업 300개사 발굴... 글로벌 선도기업으로 육성",
@@ -796,7 +797,7 @@
       "agency": "보건복지부",
       "agencyCode": "mw",
       "pubDate": "2026-12-08T00:00:00+09:00",
-      "description": "위기가구 발굴 앞장선 '그냥드림' 우수 지방정부 100곳 선정, 특별교부세 총 20억 원 지원 - 보건복지부행정안전부 합동 심사해 안산시·해남군·사하구 최우수 기관 선정 -- 촘촘한 틈새 복지안전매트 구축 및 우수사례 전국 확산 계기 마련 - 보건복지부(장관 정은경)와 행정안전부(장관 윤호중)는 그냥드림 사업 확산에 기여한 전국 우수 지방정부 100곳을 선정하고, 총 20억 원 규모의 특별교부세를 지급한다고 밝혔다. '그냥드림' 사업은 갑작스러운 생계 위기 등으로 어려움을 겪는 국민에게 복잡한 신청 절차나 소득 증빙 없이 먹거리와 ",
+      "description": "위기가구 발굴 앞장선 '그냥드림' 우수 지방정부 100곳 선정, 특별교부세 총 20억 원 지원 - 보건복지부·행정안전부 합동 심사해 안산시·해남군·사하구 최우수 기관 선정 -- 촘촘한 틈새 복지안전매트 구축 및 우수사례 전국 확산 계기 마련 - 보건복지부(장관 정은경)와 행정안전부(장관 윤호중)는 그냥드림 사업 확산에 기여한 전국 우수 지방정부 100곳을 선정하고, 총 20억 원 규모의 특별교부세를 지급한다고 밝혔다. '그냥드림' 사업은 갑작스러운 생계 위기 등으로 어려움을 겪는 국민에게 복잡한 신청 절차나 소득 증빙 없이 먹거리와",
       "attachments": [
         {
           "ext": "hwpx",
@@ -1345,6 +1346,53 @@
         }
       ],
       "_attAt": "2026-12-08T04:26:40.912781+00:00"
+    },
+    {
+      "title": "2026 국민생명보호 안전활동 유공 교통사고 사망자 감소 특별성과 포상금 수여",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792747",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-08T00:00:00+09:00",
+      "description": "2026 국민생명보호 안전활동 유공 교통사고 사망자 감소 특별성과 포상금 수여 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605292&tblKey=GMN",
+          "filename": "261209(조간용) 교통사고 사망자 감소 특별성과 포상금 수여(교통안전).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605291&tblKey=GMN",
+          "filename": "261209(조간용) 교통사고 사망자 감소 특별성과 포상금 수여(교통안전).pdf"
+        }
+      ],
+      "_attAt": "2026-12-08T04:41:40.664096+00:00"
+    },
+    {
+      "title": "중소형 병·의원 대상 랜섬웨어(NightSpire)감염 확산에 따른 보안 권고문 배포",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792746",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-08T00:00:00+09:00",
+      "description": "중소형 병·의원 대상 랜섬웨어(NightSpire)감염 확산에 따른 보안 권고문 배포 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605289&tblKey=GMN",
+          "filename": "261209(조간용) NightSpire 랜섬웨어 범죄 확산에 따른 보안권고문 배포(사이버테러대응)_수정본.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605288&tblKey=GMN",
+          "filename": "261209(조간용) NightSpire 랜섬웨어 범죄 확산에 따른 보안권고문 배포(사이버테러대응)_수정본.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605290&tblKey=GMN",
+          "filename": "261209_2026C0003_랜섬웨어 NightSpire 권고사항 안내.pdf"
+        }
+      ],
+      "_attAt": "2026-12-08T04:41:40.664096+00:00"
     },
     {
       "title": "국립생물자원관, 자생생물 연구성과로 양조 산업에 활력",
