@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T08:34:57.078810+00:00",
-  "count": 2764,
+  "updated": "2026-12-08T08:49:56.140105+00:00",
+  "count": 2765,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -995,7 +995,8 @@
           "filename": "[보도참고자료] 1인가구 식생활 ~ 근로자 건강관리까지, 지역사회 건강증진 우수사례 성과 공유.pdf"
         }
       ],
-      "_attAt": "2026-12-08T02:41:41.700648+00:00"
+      "_attAt": "2026-12-08T08:49:43.788539+00:00",
+      "_attRev": 1
     },
     {
       "title": "위기가구 발굴 앞장선 '그냥드림' 우수 지방정부 100곳 선정, 특별교부세 총 20억 원 지원",
@@ -1007,16 +1008,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198604991&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605013&tblKey=GMN",
           "filename": "261208 (국무회의 해당 안건 종료 시) 위기가구 발굴 앞장선 ‘그냥드림’ 우수 지방정부 100곳 선정 특별교부세 총 20억 원 지원(자치새마을협력과)(관계부처합동).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198604990&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605012&tblKey=GMN",
           "filename": "261208 (국무회의 해당 안건 종료 시) 위기가구 발굴 앞장선 ‘그냥드림’ 우수 지방정부 100곳 선정 특별교부세 총 20억 원 지원(자치새마을협력과)(관계부처합동).pdf"
         }
       ],
-      "_attAt": "2026-12-08T02:41:41.700648+00:00"
+      "_attAt": "2026-12-08T08:49:43.788539+00:00",
+      "_attRev": 1
     },
     {
       "title": "국립과천과학관, 12월 11일 올해 마지막 야간 개관 - 별빛과 과학이 어우러지는 ｢STARRY NIGHT, 특별한 겨울밤｣ -",
@@ -1037,7 +1039,8 @@
           "filename": "261208 즉시 (보도) 국립과천과학관, 12월 11일 올해 마지막 야간개관.pdf"
         }
       ],
-      "_attAt": "2026-12-08T02:41:41.700648+00:00"
+      "_attAt": "2026-12-08T08:49:43.788539+00:00",
+      "_attRev": 1
     },
     {
       "title": "국민권익위, 서울시 한강버스사업 관련 부패신고사건 수사기관 송부, 신고자 신분공개 한 국회의원, 기자 등도 비밀보장의무 위반으로 수사기관에 고발 결정",
@@ -2145,6 +2148,27 @@
         }
       ],
       "_attAt": "2026-12-08T08:34:42.950212+00:00"
+    },
+    {
+      "title": "[보도자료] 한성숙 국무총리, 국가통계위원회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792794",
+      "agency": "국무조정실",
+      "agencyCode": "opm",
+      "pubDate": "2026-12-08T00:00:00+09:00",
+      "description": "국가통계위, '총리 소속 격상·데이터처 출범' 후 첫 대면회의 개최- 소비자물가지수 조사 품목에 최근 소비지출 비중이 증가한 소프트웨어 구독료, 클라우드 이용료 및 스마트워치 등 추가, 비중이 감소한 고사리, 유치원 납입금, 보육시설 이용료 등은 제외- 한 총리, ▲정확성과 중립성 ▲현실 반영 ▲데이터 간 연계 등을 통한 AI 시대 국가통계의 역할 강조□ 한성숙 국무총리는 12월 8일(화) 15시, 정부서울청사에서 제24차 국가통계위원회(공동위원장: 국무총리, 민간위원장)를 개최하였다.※ 참석대상 : 국무총리(위원장), 민간위원장 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605688&tblKey=GMN",
+          "filename": "261208_한성숙 국무총리, 국가통계위원회 개최 보도자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605689&tblKey=GMN",
+          "filename": "261208_한성숙 국무총리, 국가통계위원회 개최 보도자료.pdf"
+        }
+      ],
+      "_attAt": "2026-12-08T08:49:43.788539+00:00"
     },
     {
       "title": "국립생물자원관, 자생생물 연구성과로 양조 산업에 활력",
