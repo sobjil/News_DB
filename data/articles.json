@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-08T07:34:47.485059+00:00",
-  "count": 2757,
+  "updated": "2026-12-08T07:49:58.651262+00:00",
+  "count": 2759,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -533,7 +533,8 @@
           "filename": "251208 석간 (동정) 구혁채 1차관, 정상외교 성과 점검을 위한 과학기술·정보통신 해외주재관 간담회 개최(수정).pdf"
         }
       ],
-      "_attAt": "2026-12-08T01:41:42.120561+00:00"
+      "_attAt": "2026-12-08T07:49:49.809092+00:00",
+      "_attRev": 1
     },
     {
       "title": "디자인·상표 분쟁대응 성과, 현장과 나누고 정책에 담는다",
@@ -554,7 +555,8 @@
           "filename": "412 [지식재산처] 디자인·상표 분쟁대응 성과, 현장과 나누고 정책에 담는다.pdf"
         }
       ],
-      "_attAt": "2026-12-08T01:41:42.120561+00:00"
+      "_attAt": "2026-12-08T07:49:49.809092+00:00",
+      "_attRev": 1
     },
     {
       "title": "까다로운 인공지능 해외특허 확보, 이제 쉽게 준비하세요",
@@ -575,7 +577,8 @@
           "filename": "411 [지식재산처] 까다로운 인공지능 해외특허 확보, 이제 쉽게 준비하세요.pdf"
         }
       ],
-      "_attAt": "2026-12-08T01:41:42.120561+00:00"
+      "_attAt": "2026-12-08T07:49:49.809092+00:00",
+      "_attRev": 1
     },
     {
       "title": "특허기술, 지역에서 실증하고 공공조달로 판매한다!",
@@ -587,16 +590,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198604903&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604920&tblKey=GMN",
           "filename": "410 [지식재산처] 특허기술, 지역에서 실증하고 공공조달로 판매한다!.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198604904&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198604921&tblKey=GMN",
           "filename": "410 [지식재산처] 특허기술, 지역에서 실증하고 공공조달로 판매한다!.pdf"
         }
       ],
-      "_attAt": "2026-12-08T01:41:42.120561+00:00"
+      "_attAt": "2026-12-08T07:49:49.809092+00:00",
+      "_attRev": 1
     },
     {
       "title": "국민과 함께 만드는 인공지능 시대 지식재산 정보서비스 \"인공지능 전환, 국민에게 묻는다\"",
@@ -1972,6 +1976,48 @@
         }
       ],
       "_attAt": "2026-12-08T07:34:40.749129+00:00"
+    },
+    {
+      "title": "국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792787",
+      "agency": "보건복지부",
+      "agencyCode": "mw",
+      "pubDate": "2026-12-08T00:00:00+09:00",
+      "description": "국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의- 복지부 제1차관 주재, 의료정보보호 협의체 제1차 회의(12.8.) 개최 - - 의료기관 보안관제 확대, 의료정보시스템 복원력 강화 방안 모색 - 보건복지부는 12월 8일(화) 16시 현수엽 제1차관 주재로 서울성모병원에서 의료정보보호 협의체(이하 '협의체') 제1차 회의를 개최해 갈수록 정교화되는 사이버 위협으로부터 국민의 소중한 의료정보를 보호하고, 안전한 의료서비스 환경을 조성하기 위한 방안을 논의하였다. 이번 회의는 지난 11월 12일 열린 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605535&tblKey=GMN",
+          "filename": "[보도참고자료] 국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605536&tblKey=GMN",
+          "filename": "[보도참고자료] 국민 의료정보 안전하게 지킨다, 민관 모여 의료기관 정보보호 강화 방안 본격 논의.pdf"
+        }
+      ],
+      "_attAt": "2026-12-08T07:49:49.809092+00:00"
+    },
+    {
+      "title": "[보도참고] 생명 존중과 과학의 만남 식약처, 동물대체시험법 활용 높인다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792786",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-08T00:00:00+09:00",
+      "description": "[보도참고] 생명 존중과 과학의 만남 식약처, 동물대체시험법 활용 높인다",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605533&tblKey=GMN",
+          "filename": "[26.12.8.(화) 보도참고자료] 생명 존중과 과학의 만남 식약처, 동물대체시험법 활용 높인다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605534&tblKey=GMN",
+          "filename": "[26.12.8.(화) 보도참고자료] 생명 존중과 과학의 만남 식약처, 동물대체시험법 활용 높인다.pdf"
+        }
+      ],
+      "_attAt": "2026-12-08T07:49:49.809092+00:00"
     },
     {
       "title": "국립생물자원관, 자생생물 연구성과로 양조 산업에 활력",
