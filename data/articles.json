@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T03:20:12.200499+00:00",
-  "count": 2755,
+  "updated": "2026-12-09T03:34:46.313054+00:00",
+  "count": 2756,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -94,16 +94,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198605909&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605913&tblKey=GMN",
           "filename": "담수식물 ‘대가래’에서 피부 미백 효능 확인(보도자료)(낙동강생물 12.9).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198605910&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198605914&tblKey=GMN",
           "filename": "담수식물 ‘대가래’에서 피부 미백 효능 확인(보도자료)(낙동강생물 12.9).pdf"
         }
       ],
-      "_attAt": "2026-12-08T21:19:49.731874+00:00"
+      "_attAt": "2026-12-09T03:34:40.749644+00:00",
+      "_attRev": 1
     },
     {
       "title": "[관계부처 합동] 한국이 제시하는 글로벌 과학기술의 미래, ｢2026 K-S&T 글로벌 포럼｣ 개최",
@@ -1649,6 +1650,27 @@
         }
       ],
       "_attAt": "2026-12-09T03:19:41.323707+00:00"
+    },
+    {
+      "title": "K-방산 군수지원 경쟁력 높인다... 민·관·군이 함께 발전방안 모색",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792920",
+      "agency": "방위사업청",
+      "agencyCode": "dapa",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "description": "- 방위사업청, '무기체계 통합체계지원(IPS) 업무 발전 토론회' 개최- 군수지원 제도 개선 및 인공지능·메타버스 등 첨단기술 활용방안 논의방위사업청(청장 직무대리 김일동)은 12월 9일(수) 정부과천청사에서 '무기체계 통합체계지원(IPS*) 업무 발전방안'을 주제로 토론회를 개최합니다. 이날 토론회에는 국방부, 각 군, 국방과학연구소, 방산업체 등 80여 명의 관계자가 참석할 예정입니다.* IPS(Integrated Product Support) : 무기체계를 운용하고 정비하는데 필요한 각종 기술 요소이번 토론회는 무기체계의 개",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606230&tblKey=GMN",
+          "filename": "261209 [방사청 보도자료] 무기체계 통합체계지원(IPS) 업무 발전 토론회 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606229&tblKey=GMN",
+          "filename": "261209 [방사청 보도자료] 무기체계 통합체계지원(IPS) 업무 발전 토론회 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T03:34:40.749644+00:00"
     },
     {
       "title": "\"철도 안전 사각지대 없앤다\" 긴급 시설 점검 근거 신설 및 음주 측정 방해 엄단",
