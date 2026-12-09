@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T10:34:49.742728+00:00",
+  "updated": "2026-12-09T10:49:53.860052+00:00",
   "count": 2824,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
@@ -1836,16 +1836,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606296&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606446&tblKey=GMN",
           "filename": "(농산업혁신정책관-스마트농업정책과) AI 제품 현장 실증을 넘어 시장으로 농식품부 장관 신속상용화 기업 간담회 개최(12. 9. 13시 30분부터).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606297&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606447&tblKey=GMN",
           "filename": "(농산업혁신정책관-스마트농업정책과) AI 제품 현장 실증을 넘어 시장으로 농식품부 장관 신속상용화 기업 간담회 개최(12. 9. 13시 30분부터).pdf"
         }
       ],
-      "_attAt": "2026-12-09T04:34:42.728706+00:00"
+      "_attAt": "2026-12-09T10:49:42.394289+00:00",
+      "_attRev": 1
     },
     {
       "title": "농촌 구석구석 달려온 왕진버스, 함께 이룬 성과를 나누다",
@@ -1857,16 +1858,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606295&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606444&tblKey=GMN",
           "filename": "(농촌정책국-농촌사회서비스과) 농촌 구석구석 달려온 왕진버스 함께 이룬 성과를 나누다(12. 9. 13시 30분부터).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606294&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606443&tblKey=GMN",
           "filename": "(농촌정책국-농촌사회서비스과) 농촌 구석구석 달려온 왕진버스 함께 이룬 성과를 나누다(12. 9. 13시 30분부터).pdf"
         }
       ],
-      "_attAt": "2026-12-09T04:34:42.728706+00:00"
+      "_attAt": "2026-12-09T10:49:42.394289+00:00",
+      "_attRev": 1
     },
     {
       "title": "(참고) 1,848번의 발걸음이 만든 변화, 서울 학교 건설현장 10개월째 중대재해 '제로'",
@@ -1887,7 +1889,8 @@
           "filename": "261209_보도참고_서울_학교_건설현장_불시점검.pdf"
         }
       ],
-      "_attAt": "2026-12-09T04:34:42.728706+00:00"
+      "_attAt": "2026-12-09T10:49:42.394289+00:00",
+      "_attRev": 1
     },
     {
       "title": "'철도시설, 방송국 등' 폭파 협박 불법행위에 대한 손해배상 청구 소송 제기",
@@ -1908,7 +1911,8 @@
           "filename": "261210(조간용) 방송국, 주유소 등 폭파협박 손해배상 청구 소송 제기(규제개혁법무).pdf"
         }
       ],
-      "_attAt": "2026-12-09T04:49:41.540608+00:00"
+      "_attAt": "2026-12-09T10:49:42.394289+00:00",
+      "_attRev": 1
     },
     {
       "title": "요양병원 간병서비스 제도화 시범사업 추진계획 마련 위한 대국민 공청회 개최",
@@ -1920,16 +1924,22 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606306&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606685&tblKey=GMN",
           "filename": "[12.9.수 공청회 시작(13시 30분) 이후] 요양병원 간병서비스 제도화 시범사업 추진계획 마련 위한 대국민 공청회 개최.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606307&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606686&tblKey=GMN",
           "filename": "[12.9.수 공청회 시작(13시 30분) 이후] 요양병원 간병서비스 제도화 시범사업 추진계획 마련 위한 대국민 공청회 개최.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606687&tblKey=GMN",
+          "filename": "(별첨) 요양병원 간병서비스 제도화 시범사업 추진계획 공청회 자료집.pdf"
         }
       ],
-      "_attAt": "2026-12-09T04:49:41.540608+00:00"
+      "_attAt": "2026-12-09T10:49:42.394289+00:00",
+      "_attRev": 1
     },
     {
       "title": "살던 곳에서 건강한 일상, 보건소가 만든 통합돌봄 우수사례 공유",
@@ -1941,16 +1951,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606304&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606683&tblKey=GMN",
           "filename": "[12.9.수 행사 시작(13시 30분) 이후] 살던 곳에서 건강한 일상, 보건소가 만든 통합돌봄 우수사례 공유.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606305&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606684&tblKey=GMN",
           "filename": "[12.9.수 행사 시작(13시 30분) 이후] 살던 곳에서 건강한 일상, 보건소가 만든 통합돌봄 우수사례 공유.pdf"
         }
       ],
-      "_attAt": "2026-12-09T04:49:41.540608+00:00"
+      "_attAt": "2026-12-09T10:49:42.394289+00:00",
+      "_attRev": 1
     },
     {
       "title": "경찰청, 재난관리평가 우수기관 선정 '국무총리 표창' 수상",
@@ -1971,7 +1982,8 @@
           "filename": "261209(1200) 경찰청 재난관리평가 우수기관 선정(대테러위기).pdf"
         }
       ],
-      "_attAt": "2026-12-09T04:49:41.540608+00:00"
+      "_attAt": "2026-12-09T10:49:42.394289+00:00",
+      "_attRev": 1
     },
     {
       "title": "대한민국, 연간 출입국자 사상 최초 1억 명 돌파!",
@@ -1992,7 +2004,8 @@
           "filename": "(보도자료) 대한민국, 연간 출입국자 사상 최초 1억 명 돌파! (배포즉시보도).pdf"
         }
       ],
-      "_attAt": "2026-12-09T04:49:41.540608+00:00"
+      "_attAt": "2026-12-09T10:49:42.394289+00:00",
+      "_attRev": 1
     },
     {
       "title": "관세청, '마약 Zero 대한민국'을 위한국경에서 마약밀수와 전면전 선포",
