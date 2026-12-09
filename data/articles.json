@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T06:04:45.318002+00:00",
-  "count": 2779,
+  "updated": "2026-12-09T06:19:57.461199+00:00",
+  "count": 2782,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -454,11 +454,12 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198605990&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606038&tblKey=GMN",
           "filename": "1209 ‘제3회 국가유산의 날’ 맞아 국가유산 보존·연구·활용에 힘쓴 유공자 표창(본문).hwpx"
         }
       ],
-      "_attAt": "2026-12-09T00:04:42.030757+00:00"
+      "_attAt": "2026-12-09T06:19:41.564315+00:00",
+      "_attRev": 1
     },
     {
       "title": "EU 집행委와 직접 소통으로 기술규제 해법 모색",
@@ -479,7 +480,8 @@
           "filename": "1208(09석간)기술규제정책과, EU 집행委와 직접 소통으로 기술규제 해법 모색.pdf"
         }
       ],
-      "_attAt": "2026-12-09T00:04:42.030757+00:00"
+      "_attAt": "2026-12-09T06:19:41.564315+00:00",
+      "_attRev": 1
     },
     {
       "title": "제30차 한-중남미 비즈니스 포럼 개최",
@@ -500,7 +502,8 @@
           "filename": "1208(09석간)중남미대양주통상팀, 제30차 한-중남미 비즈니스 포럼 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-09T00:04:42.030757+00:00"
+      "_attAt": "2026-12-09T06:19:41.564315+00:00",
+      "_attRev": 1
     },
     {
       "title": "'수출 1조달러 저력', 혁신기술로 이어간다.",
@@ -521,7 +524,8 @@
           "filename": "1208(09석간)산업기술시장과, 수출 1조달러 저력, 혁신기술로 이어간다..pdf"
         }
       ],
-      "_attAt": "2026-12-09T00:04:42.030757+00:00"
+      "_attAt": "2026-12-09T06:19:41.564315+00:00",
+      "_attRev": 1
     },
     {
       "title": "'혁신조달 탑티어' 수퍼빈 선정",
@@ -542,7 +546,8 @@
           "filename": "261209_(보도자료)_혁신조달 탑티어 수퍼빈 선정.pdf"
         }
       ],
-      "_attAt": "2026-12-09T00:19:41.284200+00:00"
+      "_attAt": "2026-12-09T06:19:41.564315+00:00",
+      "_attRev": 1
     },
     {
       "title": "비상경제장관회의 개최",
@@ -554,46 +559,47 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606010&tblKey=GMN",
-          "filename": "(별첨2) 현장중심 기업투자,혁신 지원방안(3차)★.hwpx"
-        },
-        {
-          "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606012&tblKey=GMN",
-          "filename": "(별첨3) 탄소중립항만 구축전략★.hwpx"
-        },
-        {
-          "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606006&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606026&tblKey=GMN",
           "filename": "261209 비상경제장관회의 보도자료★.hwpx"
         },
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606008&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606028&tblKey=GMN",
           "filename": "(별첨1) 부총리 모두말씀★.hwpx"
         },
         {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606030&tblKey=GMN",
+          "filename": "(별첨2) 현장중심 기업투자,혁신 지원방안(3차)★.hwpx"
+        },
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606032&tblKey=GMN",
+          "filename": "(별첨3) 탄소중립항만 구축전략★.hwpx"
+        },
+        {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606009&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606027&tblKey=GMN",
+          "filename": "261209 비상경제장관회의 보도자료★.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606029&tblKey=GMN",
           "filename": "(별첨1) 부총리 모두말씀★.pdf"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606011&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606031&tblKey=GMN",
           "filename": "(별첨2) 현장중심 기업투자,혁신 지원방안(3차)★.pdf"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606013&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606033&tblKey=GMN",
           "filename": "(별첨3) 탄소중립항만 구축전략★.pdf"
-        },
-        {
-          "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606007&tblKey=GMN",
-          "filename": "261209 비상경제장관회의 보도자료★.pdf"
         }
       ],
-      "_attAt": "2026-12-09T00:19:41.284200+00:00"
+      "_attAt": "2026-12-09T06:19:41.564315+00:00",
+      "_attRev": 1
     },
     {
       "title": "2026년도 2차 태양광 경쟁입찰 공고",
@@ -605,16 +611,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198605998&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606068&tblKey=GMN",
           "filename": "2026년도 2차 태양광 경쟁입찰 공고(보도자료)(재셍에너지정책 12.9).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198605999&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606069&tblKey=GMN",
           "filename": "2026년도 2차 태양광 경쟁입찰 공고(보도자료)(재셍에너지정책 12.9).pdf"
         }
       ],
-      "_attAt": "2026-12-09T00:19:41.284200+00:00"
+      "_attAt": "2026-12-09T06:19:41.564315+00:00",
+      "_attRev": 1
     },
     {
       "title": "\"새로운 시장은 열고, 투자의 길은 넓힙니다\", 「현장중심 기업투자·혁신 지원방안(3차)」 발표",
@@ -626,26 +633,27 @@
       "attachments": [
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606003&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606434&tblKey=GMN",
           "filename": "261209 현장중심 기업투자혁신 지원방안(3차) 보도자료.pdf"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606005&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606436&tblKey=GMN",
           "filename": "(안건) 현장중심 기업투자,혁신 지원방안(3차).pdf"
         },
         {
           "ext": "hwp",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606002&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606433&tblKey=GMN",
           "filename": "261209 현장중심 기업투자혁신 지원방안(3차) 보도자료.hwp"
         },
         {
           "ext": "hwp",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606004&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606435&tblKey=GMN",
           "filename": "(안건) 현장중심 기업투자,혁신 지원방안(3차).hwp"
         }
       ],
-      "_attAt": "2026-12-09T00:19:41.284200+00:00"
+      "_attAt": "2026-12-09T06:19:41.564315+00:00",
+      "_attRev": 1
     },
     {
       "title": "[보도자료] 2026 ODA 국민인식도 조사 결과",
@@ -2193,6 +2201,69 @@
         }
       ],
       "_attAt": "2026-12-09T06:04:41.299951+00:00"
+    },
+    {
+      "title": "조선업 인력난, 중장년에서 해답 찾는다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792958",
+      "agency": "고용노동부",
+      "agencyCode": "moel",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "description": "- 노사발전재단-(주)케이조선, 중장년 전문 기술 인력 양성·취업지원 확대키로 노사발전재단(사무총장 박종필)은 12월 9일 경남 창원시 진해구 소재 ㈜케이조선(조선소장 성현철)과 중장년 기술인력 양성 및 재취업을 지원하기 위한 업무협약을 체결했다. 이번 협약은 케이조선 사내·외 협력사의 채용수요에 공동 대응하고, 양 기관의 전문성과 자원을 연계해 중장년 기술인력 양성부터 취업까지 이어지는 지속적인 협력체계를 구축하기 위해 마련됐다. 재단은 2023년부터 영남지사 부산중장년내일센터(이하 부산센터)를 통해 삼성중공업 협력사를 대상으로 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606544&tblKey=GMN",
+          "filename": "261209 보도자료_노사발전재단-(주)케이조선 업무협약체결_노사발전재단.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606543&tblKey=GMN",
+          "filename": "261209 보도자료_노사발전재단-(주)케이조선 업무협약체결_노사발전재단.pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T06:19:41.564315+00:00"
+    },
+    {
+      "title": "해외시장 진출 지원 등 공직서 활약한 전문가 9명 표창",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792955",
+      "agency": "인사혁신처",
+      "agencyCode": "mpm",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "description": "수출 걸림돌이 됐던 규제를 해소해 우리 기업의 해외시장 진출을 지원한 산업통상부 국가기술표준원 서영진 국장 등 9명이 개방형 직위 우수임용자로 선정됐다. 인사혁신처(처장 최동석)는 각 부처 개방형 직위에 임용된 민간 출신 우수 공무원 9명과 제도 활성화에 기여한 업무유공자 3명 등 총 12명에게 처장 표창을 수여한다고 9일 밝혔다. 이번 표창 대상자는 산업부 국가기술표준원 서영진 기술규제대응국장 등 고위공무원단 2명과 문화체육관광부 홍덕호 장애인체육과장 등 과장급 7명이다. 수상자들은 ▲산업·통상 ▲재난 안전 ▲문화·체육 ▲환경 ▲",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606538&tblKey=GMN",
+          "filename": "261209 (개방교류과) 해외시장 진출 지원 등 공직서 활약한 전문가 9명 표창.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606537&tblKey=GMN",
+          "filename": "261209 (개방교류과) 해외시장 진출 지원 등 공직서 활약한 전문가 9명 표창.pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T06:19:41.564315+00:00"
+    },
+    {
+      "title": "\"여러분의 헌신으로 대한민국은 안전합니다\" '2026 안전동행 한마음' 행사 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792957",
+      "agency": "행정안전부",
+      "agencyCode": "mois",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "description": "- 국민의 생명과 안전을 지킨 재난안전 유공자 211점 포상 및 격려- 유공자와 함께 헌신해 온 가족에게도 감사의 마음 전해 행정안전부(장관 윤호중)는 12월 9일(수), 정부세종컨벤션센터에서 '2026 안전동행 한마음' 행사*를 개최했다. * (일시) 12.9.(수) 11:00 / (장소) 세종시 정부세종컨벤션센터 4층 대연회장 (참석) 재난안전 유공자, 가족, 수상기관 관계자 등 200여 명 이번 행사는 국민의 생명과 안전을 지키기 위해 각자의 자리에서 헌신해 온 유공자들의 노고를 격려하고 자긍심을 높이는 한편, 그 곁을 지켜 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606541&tblKey=GMN",
+          "filename": "261210 (15시) “여러분의 헌신으로 대한민국은 안전합니다” ‘2026 안전동행 한마음’ 행사 개최(안전문화교육과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606542&tblKey=GMN",
+          "filename": "261210 (15시) “여러분의 헌신으로 대한민국은 안전합니다” ‘2026 안전동행 한마음’ 행사 개최(안전문화교육과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T06:19:41.564315+00:00"
     },
     {
       "title": "\"철도 안전 사각지대 없앤다\" 긴급 시설 점검 근거 신설 및 음주 측정 방해 엄단",
