@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T10:04:46.379359+00:00",
-  "count": 2822,
+  "updated": "2026-12-09T10:19:46.205119+00:00",
+  "count": 2823,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -3138,6 +3138,27 @@
         }
       ],
       "_attAt": "2026-12-09T10:04:42.303636+00:00"
+    },
+    {
+      "title": "한울 6호기, 정기검사 중 임계 허용",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793014",
+      "agency": "원자력안전위원회",
+      "agencyCode": "nssc",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "description": "한울 6호기, 정기검사 중 임계 허용출력상승시험 등 후속검사로 안전성 최종 확인 원자력안전위원회(위원장 최원호, 이하 원안위)는 '26년 9월 30일부터 정기검사를 실시한 한울 6호기의 임계*를 '26년 12월 9일 허용하였다. * 원자로에서 핵분열 연쇄반응이 지속적으로 일어나, 이로 인해 생성되는 중성자와 소멸되는 중성자가 같아 중성자 수가 평형을 이루는 상태 원안위는 이번 정기검사에서 총 91개 항목 중 임계 전까지 수행해야 하는 81개 항목에 대한 검사를 실시한 결과, 향후 원자로 임계가 안전하게 이루어질 수 있음을 확인하였다",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606913&tblKey=GMN",
+          "filename": "261209_한울 6호기, 정기검사 중 임계 허용_보도자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606914&tblKey=GMN",
+          "filename": "261209_한울 6호기, 정기검사 중 임계허용_보도자료.pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T10:19:42.952938+00:00"
     },
     {
       "title": "\"철도 안전 사각지대 없앤다\" 긴급 시설 점검 근거 신설 및 음주 측정 방해 엄단",
