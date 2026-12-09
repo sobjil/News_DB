@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T23:06:33.928233+00:00",
-  "count": 2729,
+  "updated": "2026-12-09T23:21:16.382680+00:00",
+  "count": 2731,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -165,6 +165,48 @@
         }
       ],
       "_attAt": "2026-12-09T23:06:15.574318+00:00"
+    },
+    {
+      "title": "제7차 한미 핵협의그룹(NCG) 공동언론성명",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793054",
+      "agency": "국방부",
+      "agencyCode": "mnd",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "제7차 한미 핵협의그룹(NCG) 공동언론성명□ 대한민국과 미합중국은 제7차 한미 핵협의그룹(Nuclear Consultative Group, 이하 NCG)회의를 12월 7일에서 8일까지 (현지시간) 미국 전쟁부에서 개최하였습니다.□ 김홍철 대한민국 국방부 국방정책실장과 로버트 수퍼(Robert Soofer) 미합중국 전쟁부 핵억제·WMD대응정책 부차관보가 이번 회의를 공동 주관하였으며, 양국의 국방·외교·정보·군사 및 국가안보실 관계관들이 참석하였습니다.□ 양측 대표는 북한의 핵·미사일 능력이 고도화되는 등 변화하는 안보 환경 속에",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607080&tblKey=GMN",
+          "filename": "261210 [국방부 보도자료] 제7차 한미 핵협의그룹(NCG) 개최_게시.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607081&tblKey=GMN",
+          "filename": "261210 [국방부 보도자료] 제7차 한미 핵협의그룹(NCG) 개최_게시.pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T23:21:10.878811+00:00"
+    },
+    {
+      "title": "[보도참고] 식약처, 긴급도입 의료기기 안정 공급 체계 구축 등 「의료기기법 시행규칙」 개정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793053",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "[보도참고] 식약처, 긴급도입 의료기기 안정 공급 체계 구축 등 「의료기기법 시행규칙」 개정",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607071&tblKey=GMN",
+          "filename": "[26.12.10.(목) 보도참고자료] 식약처, 긴급도입 의료기기 안정 공급 체계 구축 등 ？의료기기법 시행규칙？ 개정.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607072&tblKey=GMN",
+          "filename": "[26.12.10.(목) 보도참고자료] 식약처, 긴급도입 의료기기 안정 공급 체계 구축 등 ？의료기기법 시행규칙？ 개정.pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T23:21:10.878811+00:00"
     },
     {
       "title": "\"디지털 건설기준으로, 설계·시공을 보다 효율적이고 안전하게\"",
