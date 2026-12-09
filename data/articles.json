@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T04:19:52.484960+00:00",
-  "count": 2760,
+  "updated": "2026-12-09T04:34:50.389095+00:00",
+  "count": 2763,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1750,6 +1750,69 @@
         }
       ],
       "_attAt": "2026-12-09T04:19:46.489118+00:00"
+    },
+    {
+      "title": "AI 제품, 현장 실증을 넘어 시장으로, 농식품부 장관, 신속상용화 기업 간담회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792930",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "description": "송미령 농림축산식품부(이하 '농식품부') 장관은 12월 9일(수) 오후, 서울 양재동에 위치한 스마트농업 기업 '퓨처커넥트'를 방문하여 인공지능(AI, 이하 'AI') 기술의 현장 적용 상황을 점검하고, 이어 인근에서 「농식품 분야 AI 응용제품 신속상용화 지원사업」에 참여하고 있는 주요 기업 10개사와 간담회를 개최하였다. 「농식품 분야 AI 응용제품 신속상용화 지원사업」은 올해 400억원, 내년 100억원으로 2년간 총 500억원(기업당 평균 20억원)을 지원하는 사업이다. 새로운 기술 개발이 아닌, 이미 확보된 AI 기술을 1",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606296&tblKey=GMN",
+          "filename": "(농산업혁신정책관-스마트농업정책과) AI 제품 현장 실증을 넘어 시장으로 농식품부 장관 신속상용화 기업 간담회 개최(12. 9. 13시 30분부터).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606297&tblKey=GMN",
+          "filename": "(농산업혁신정책관-스마트농업정책과) AI 제품 현장 실증을 넘어 시장으로 농식품부 장관 신속상용화 기업 간담회 개최(12. 9. 13시 30분부터).pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T04:34:42.728706+00:00"
+    },
+    {
+      "title": "농촌 구석구석 달려온 왕진버스, 함께 이룬 성과를 나누다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792929",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "description": "농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 9일(수) 오전 대전 ICC호텔에서 '2026년 농촌 왕진버스 성과공유회'를 개최하였다고 밝혔다. 이번 행사는 농촌 왕진버스 사업의 올해 추진 성과를 공유하고 농촌 주민의 건강 증진을 위해 힘써 온 관계 기관에 감사를 전하는 한편, 향후 사업 발전 방향을 논의하기 위해 마련되었다. 행사에는 농식품부, 농협, 지방정부, 의료기관 등 관계자 100여 명이 참석하였다. 올해 농촌 왕진버스는 운영 개소를 전년 대비 34% 확대하여 111개 시·군, 354개소를 찾아가 24.8만 명의",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606295&tblKey=GMN",
+          "filename": "(농촌정책국-농촌사회서비스과) 농촌 구석구석 달려온 왕진버스 함께 이룬 성과를 나누다(12. 9. 13시 30분부터).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606294&tblKey=GMN",
+          "filename": "(농촌정책국-농촌사회서비스과) 농촌 구석구석 달려온 왕진버스 함께 이룬 성과를 나누다(12. 9. 13시 30분부터).pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T04:34:42.728706+00:00"
+    },
+    {
+      "title": "(참고) 1,848번의 발걸음이 만든 변화, 서울 학교 건설현장 10개월째 중대재해 '제로'",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792928",
+      "agency": "고용노동부",
+      "agencyCode": "moel",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "description": "- 노동부 장관, 초등학교 개축공사 현장 불시점검… 추락 및 이례적 겨울철 폭우 대비 안전조치 확인- 내년에도 중대재해 감소세가 이어지도록 지역 특화 예방활동 확대 및 위험요인 개선에 총력김영훈 고용노동부 장관은 12월 9일(수) 서울 동대문구 소재 ○○초등학교 개축공사 현장을 사전 예고 없이 방문해 추락·낙하·붕괴·감전 등 주요 위험요인에 대한 안전조치와 동절기 한파 대비 노동자 보호조치 이행 여부를 집중 점검했다. 이번 점검은 서울지방고용노동청이 지역 특화 예방사업으로 관리하고 있는 학교 건설현장의 안전관리 실태를 직접 확인하고",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606288&tblKey=GMN",
+          "filename": "261209_보도참고_서울_학교_건설현장_불시점검.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606289&tblKey=GMN",
+          "filename": "261209_보도참고_서울_학교_건설현장_불시점검.pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T04:34:42.728706+00:00"
     },
     {
       "title": "\"철도 안전 사각지대 없앤다\" 긴급 시설 점검 근거 신설 및 음주 측정 방해 엄단",
