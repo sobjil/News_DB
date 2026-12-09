@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T09:49:49.808400+00:00",
-  "count": 2821,
+  "updated": "2026-12-09T10:04:46.379359+00:00",
+  "count": 2822,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1753,16 +1753,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606267&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606279&tblKey=GMN",
           "filename": "(국립종자원) ‘육종인력이 종자산업의 미래’ 국제종자생명교육센터 현장 맞춤형 육종인재 양성에 나서(12. 9. 13시부터).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606268&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606280&tblKey=GMN",
           "filename": "(국립종자원) ‘육종인력이 종자산업의 미래’ 국제종자생명교육센터 현장 맞춤형 육종인재 양성에 나서(12. 9. 13시부터).pdf"
         }
       ],
-      "_attAt": "2026-12-09T04:04:41.173773+00:00"
+      "_attAt": "2026-12-09T10:04:42.303636+00:00",
+      "_attRev": 1
     },
     {
       "title": "4시간 근무 시, 노동자가 요청하면 휴게시간 없이 바로 퇴근할 수 있습니다",
@@ -3116,6 +3117,27 @@
         }
       ],
       "_attAt": "2026-12-09T09:49:42.815777+00:00"
+    },
+    {
+      "title": "[보도자료] 한성숙 국무총리 주재 제1차 국가창업시대 전략위원회",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793013",
+      "agency": "국무조정실",
+      "agencyCode": "opm",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "description": "부처 역량 하나로 모아 '창업의 벽' 허문다국무총리 주재 「국가창업시대 전략위원회」 가동- 한 총리, \"일자리 패러다임 대전환기, 창업정책 범부처 역량 결집해야\"- '모두의 창업' 2만명으로 확대, '30년까지 창업초기펀드 3조원 규모 조성- '35년까지 딥테크 유니콘기업 50개 육성, '딥테크 창업 아카데미' 신설 등 추진□ 한성숙 국무총리는 지난 12월 7일 한국경제인협회 '더하기 창업' 행사 방문에 이어 12월 9일(수) 15시 서울 코엑스에서 '제1차 국가창업시대 전략위원회'(이하 '위원회')를 주재하였다. 제1차 국가창업시",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606906&tblKey=GMN",
+          "filename": "261209_한성숙 국무총리 주재 제1차 국가창업시대 전략위원회 보도자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606907&tblKey=GMN",
+          "filename": "261209_한성숙 국무총리 주재 제1차 국가창업시대 전략위원회 보도자료.pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T10:04:42.303636+00:00"
     },
     {
       "title": "\"철도 안전 사각지대 없앤다\" 긴급 시설 점검 근거 신설 및 음주 측정 방해 엄단",
