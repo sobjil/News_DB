@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-09T09:34:44.760121+00:00",
-  "count": 2819,
+  "updated": "2026-12-09T09:49:49.808400+00:00",
+  "count": 2821,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -103,8 +103,8 @@
           "filename": "담수식물 ‘대가래’에서 피부 미백 효능 확인(보도자료)(낙동강생물 12.9).pdf"
         }
       ],
-      "_attAt": "2026-12-09T03:34:40.749644+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-09T09:49:42.815777+00:00",
+      "_attRev": 2
     },
     {
       "title": "[관계부처 합동] 한국이 제시하는 글로벌 과학기술의 미래, ｢2026 K-S&T 글로벌 포럼｣ 개최",
@@ -1731,16 +1731,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606230&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606252&tblKey=GMN",
           "filename": "261209 [방사청 보도자료] 무기체계 통합체계지원(IPS) 업무 발전 토론회 개최.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198606229&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606251&tblKey=GMN",
           "filename": "261209 [방사청 보도자료] 무기체계 통합체계지원(IPS) 업무 발전 토론회 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-09T03:34:40.749644+00:00"
+      "_attAt": "2026-12-09T09:49:42.815777+00:00",
+      "_attRev": 1
     },
     {
       "title": "'육종인력이 종자산업의 미래' 국제종자생명교육센터 현장 맞춤형 육종인재 양성에 나서",
@@ -3063,6 +3064,58 @@
         }
       ],
       "_attAt": "2026-12-09T09:34:40.615656+00:00"
+    },
+    {
+      "title": "부처 역량 하나로 모아 '창업의 벽' 허문다 국무총리 주재 「국가창업시대 전략위원회」 가동",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793011",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "description": "부처 역량 하나로 모아 '창업의 벽' 허문다 국무총리 주재 「국가창업시대 전략위원회」 가동 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606891&tblKey=GMN",
+          "filename": "261209 즉시 (보도) 부처 역량 하나로 모아 ‘창업의 벽’ 허문다 국무총리 주재 「국가창업시대 전략위원회」 가동.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606892&tblKey=GMN",
+          "filename": "261209 즉시 (보도) 부처 역량 하나로 모아 ‘창업의 벽’ 허문다 국무총리 주재 「국가창업시대 전략위원회」 가동.pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T09:49:42.815777+00:00"
+    },
+    {
+      "title": "(보도참고) 딥테크 창업을 통해 7대 SEED를 대한민국의 미래 성장동력으로 키운다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793010",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-09T00:00:00+09:00",
+      "description": "(보도참고) 딥테크 창업을 통해 7대 SEED를 대한민국의 미래 성장동력으로 키운다 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606883&tblKey=GMN",
+          "filename": "261210 조간 (보도참고) 딥테크 창업을 통해 7대 SEED를 대한민국의 미래 성장동력으로 키운다.hwpx"
+        },
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606887&tblKey=GMN",
+          "filename": "(붙임) 7대 SEED 중심 딥테크 창업 활성화 방안.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606884&tblKey=GMN",
+          "filename": "261210 조간 (보도참고) 딥테크 창업을 통해 7대 SEED를 대한민국의 미래 성장동력으로 키운다.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198606888&tblKey=GMN",
+          "filename": "(붙임) 7대 SEED 중심 딥테크 창업 활성화 방안.pdf"
+        }
+      ],
+      "_attAt": "2026-12-09T09:49:42.815777+00:00"
     },
     {
       "title": "\"철도 안전 사각지대 없앤다\" 긴급 시설 점검 근거 신설 및 음주 측정 방해 엄단",
