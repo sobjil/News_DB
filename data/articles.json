@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T23:06:28.332094+00:00",
-  "count": 2756,
+  "updated": "2026-12-10T23:21:16.632089+00:00",
+  "count": 2759,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -120,6 +120,69 @@
         }
       ],
       "_attAt": "2026-12-10T22:21:09.916043+00:00"
+    },
+    {
+      "title": "국민과 정부 잇는 소통 창구, '2026 대한민국 정책기자단' 활동 마무리",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793283",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "국민과 정부 잇는 소통 창구, '2026 대한민국 정책기자단' 활동 마무리 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1211]문체부보도자료-'2026 대한민국 정책기자단 해단식 개최.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608167&tblKey=GMN",
+          "filename": "[1211]문체부보도자료-‘2026 대한민국 정책기자단 해단식 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608166&tblKey=GMN",
+          "filename": "[1211]문체부보도자료-‘2026 대한민국 정책기자단 해단식 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T23:21:10.635182+00:00"
+    },
+    {
+      "title": "'인제 하추리산촌마을'과 '상주 함창명주마을', 2026년 유엔관광기구 '최우수 관광 마을'로 선정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793282",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "'인제 하추리산촌마을'과 '상주 함창명주마을', 2026년 유엔관광기구 '최우수 관광 마을'로 선정 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1211]문체부보도자료-2026년 유엔관광기구 최우수 관광 마을 선정.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608164&tblKey=GMN",
+          "filename": "[1211]문체부보도자료-2026년 유엔관광기구 최우수 관광 마을 선정.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608163&tblKey=GMN",
+          "filename": "[1211]문체부보도자료-2026년 유엔관광기구 최우수 관광 마을 선정.pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T23:21:10.635182+00:00"
+    },
+    {
+      "title": "식약처, 비·무알코올 표시 제품 알코올 함량 및 표시·광고 점검결과 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793281",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "식약처, 비·무알코올 표시 제품 알코올 함량 및 표시·광고 점검결과 발표",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608161&tblKey=GMN",
+          "filename": "[26.12.11.(금) 보도자료] 식약처, 비·무알코올 표시 제품 알코올 함량 및 표시·광고 점검결과 발표.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608162&tblKey=GMN",
+          "filename": "[26.12.11.(금) 보도자료] 식약처, 비·무알코올 표시 제품 알코올 함량 및 표시·광고 점검결과 발표.pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T23:21:10.635182+00:00"
     },
     {
       "title": "[12.10.목.석간] 희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
