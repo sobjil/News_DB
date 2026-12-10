@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T12:36:18.940668+00:00",
-  "count": 2866,
+  "updated": "2026-12-10T12:51:12.739846+00:00",
+  "count": 2867,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -3121,6 +3121,27 @@
         }
       ],
       "_attAt": "2026-12-10T09:36:10.513966+00:00"
+    },
+    {
+      "title": "과기정통부, LG 계열사* 대상 침해사고 조사 착수 * LG CNS, LG에너지솔루션, LG전자",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793276",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "과기정통부, LG 계열사* 대상 침해사고 조사 착수 * LG CNS, LG에너지솔루션, LG전자 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608100&tblKey=GMN",
+          "filename": "261210 즉시 (보도) 과기정통부, LG계열사 침해사고 대상 조사 착수.(수정).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608101&tblKey=GMN",
+          "filename": "261210 즉시 (보도) 과기정통부, LG계열사 침해사고 대상 조사 착수.(수정).pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T12:51:09.267907+00:00"
     },
     {
       "title": "\"디지털 건설기준으로, 설계·시공을 보다 효율적이고 안전하게\"",
