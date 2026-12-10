@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T03:06:18.441191+00:00",
-  "count": 2795,
+  "updated": "2026-12-10T03:21:28.046196+00:00",
+  "count": 2805,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -93,16 +93,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198607050&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607054&tblKey=GMN",
           "filename": "섬·연안 야생생물 기능성 소재은행 문연다… 항산화 등 효능별로 맞춤 분양(보도자료)(호남권생물 12.10).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198607051&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607055&tblKey=GMN",
           "filename": "섬·연안 야생생물 기능성 소재은행 문연다… 항산화 등 효능별로 맞춤 분양(보도자료)(호남권생물 12.10).pdf"
         }
       ],
-      "_attAt": "2026-12-09T21:19:42.788711+00:00"
+      "_attAt": "2026-12-10T03:21:08.829155+00:00",
+      "_attRev": 1
     },
     {
       "title": "해외의 우리 국민도, 국내 외국인도 119 인터넷 신고 외국어·채팅상담 지원",
@@ -1493,6 +1494,201 @@
         }
       ],
       "_attAt": "2026-12-10T03:06:13.365390+00:00"
+    },
+    {
+      "title": "경기 안성 방역지역 내 돼지농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793145",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "구제역 중앙사고수습본부(본부장 송미령 농림축산식품부장관, 이하 '중수본')는 12월 10일(목) 경기 안성 소재 돼지농장 2호(동일 소유자)에 대한 예찰검사에서 구제역이 추가 확인됨에 따라, 농림축산식품부 김정욱 식량정책실장 주재로 관계기관·지방정부 등이 참여하는 중수본 회의를 개최하여 구제역 발생 상황과 방역 대책을 점검하고, 방역관리를 강화한다고 밝혔다. 1. 발생 상황 중수본은 이번 발생농장(2호)은 지난번 경기 안성 발생 1건(확진일 : 12월 1일) 관련 방역지역(3km) 내에 위치하여 이동제한 등 관리 중인 돼지농장으로 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607391&tblKey=GMN",
+          "filename": "(방역정책국-구제역방역과) 경기 안성 방역지역 내 돼지농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화(12. 10. 배포 시).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607390&tblKey=GMN",
+          "filename": "(방역정책국-구제역방역과) 경기 안성 방역지역 내 돼지농장 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화(12. 10. 배포 시).pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T03:21:08.829155+00:00"
+    },
+    {
+      "title": "인공지능·융합교육의 결실을 나눈다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793134",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "인공지능·융합교육의 결실을 나눈다",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607369&tblKey=GMN",
+          "filename": "[교육부 12-11(금) 조간보도자료] 인공지능 융합교육의 결실을 나눈다.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-10T03:21:08.829155+00:00"
+    },
+    {
+      "title": "2026년 방과후 돌봄·교육 시상식 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793133",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "2026년 방과후 돌봄·교육 시상식 개최",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607368&tblKey=GMN",
+          "filename": "[교육부 12-11(금) 조간보도자료] 2026년 방과후 돌봄 교육 시상식 개최.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-10T03:21:08.829155+00:00"
+    },
+    {
+      "title": "교육부, 「영유아 사교육 관련 매체 제작.송출 지침」 마련",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793132",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "교육부, 「영유아 사교육 관련 매체 제작.송출 지침」 마련",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607367&tblKey=GMN",
+          "filename": "[교육부 12-11(금) 조간보도자료] 교육부 영유아 사교육 관련 미디어 제작 송출 가이드라인 마련.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-10T03:21:08.829155+00:00"
+    },
+    {
+      "title": "지역사회와 함께 만든 어린이 안전, 올해를 빛낸 우수사례는?",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793142",
+      "agency": "행정안전부",
+      "agencyCode": "mois",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "- 12월 10일 '제16회 어린이 안전대상' 시상식 개최, 부천시 대통령상 등 총 9점 시상- 통학로 안전 확보부터 돌봄 공백 해소까지, 지역사회와 어린이가 함께 만든 성과 행정안전부(장관 윤호중)는 12월 10일(목) 오전 10시 30분 서울특별시 중구 은행회관에서 '제16회 어린이 안전대상' 시상식을 개최했다. '어린이 안전대상'은 어린이 안전에 대한 지역사회의 관심을 높이고 우수한 정책과 활동 사례를 발굴하기 위해 2011년부터 운영하고 있는 상으로, 올해로 16회를 맞이했다. 특히, 올해는 어린이의 생활 주변 위험과 돌봄 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607385&tblKey=GMN",
+          "filename": "261211 (조간) 지역사회와 함께 만든 어린이 안전 올해를 빛낸 우수사례는(안전개선과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607384&tblKey=GMN",
+          "filename": "261211 (조간) 지역사회와 함께 만든 어린이 안전 올해를 빛낸 우수사례는(안전개선과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T03:21:08.829155+00:00"
+    },
+    {
+      "title": "주민이 만든 지역의 변화, 전국 주민자치 우수사례 경연의 장 열린다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793140",
+      "agency": "행정안전부",
+      "agencyCode": "mois",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "- 12월 11일(금) 청주 오스코서 '2026년 주민자치 우수사례 공모전' 최종심사·시상식 개최- 국민 온라인 투표 심사 첫 도입… 5,527명 참여해 체감 성과 직접 평가- 188건의 접수 사례 중 20건의 우수사례 선정, 특별교부세 총 20억 원 지원 행정안전부(장관 윤호중)는 12월 11일(금) 오후 1시, 청주 오송컨벤션센터(오스코)에서 '2026년 대한민국 지방시대 엑스포'와 연계하여 「2026년 주민자치 우수사례 공모전 최종 사례발표심사 및 시상식」을 개최한다고 밝혔다. 이번 행사에는 주민자치회 위원, 지방공무원, 심사",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607380&tblKey=GMN",
+          "filename": "261211 (조간) 주민이 만든 지역의 변화 전국 주민자치 우수사례 경연의 장 열린다(주민자치혁신과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607381&tblKey=GMN",
+          "filename": "261211 (조간) 주민이 만든 지역의 변화 전국 주민자치 우수사례 경연의 장 열린다(주민자치혁신과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T03:21:08.829155+00:00"
+    },
+    {
+      "title": "취업·자격증 준비에 필요한 '군 경력증명서', 청년의 사회진출 서류를 정부24에서 한 번에!",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793138",
+      "agency": "행정안전부",
+      "agencyCode": "mois",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "- 행안부·국방부 협업으로 '군 경력증명서' 8종 연계, 제대군인 등 이용 편의 향상 - 군 경력증명서, 정부24에서 취업·복학·자격증 준비 서류와 함께 한 번에 발급 - 향후 '정부24 AI 국민비서'를 활용해 취업 등 발급용도별 일괄발급 가능 행정안전부(장관 윤호중)와 국방부(장관 강신철)는 현역 군인 및 전역 장병(군무원 포함)이 개별 시스템이나 민원 창구를 따로 찾지 않고도 육군·해군·공군·해병대 등 전군(全軍)의 군 경력증명서를 쉽고 빠르게 발급받을 수 있도록 12월 11일(금)부터 '정부24(www.gov.kr)'를 통해",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607376&tblKey=GMN",
+          "filename": "261211 (조간) 취업·자격증 준비에 필요한 ‘군 경력증명서’ 청년의 사회진출 서류를 정부24에서 한 번에!(통합포털정책과)(관계부처합동).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607377&tblKey=GMN",
+          "filename": "261211 (조간) 취업·자격증 준비에 필요한 ‘군 경력증명서’ 청년의 사회진출 서류를 정부24에서 한 번에!(통합포털정책과)(관계부처합동).pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T03:21:08.829155+00:00"
+    },
+    {
+      "title": "현장 문제를 인공지능(AI)으로 푸는 'AI챔피언 고급과정 인증자' 43명 탄생",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793136",
+      "agency": "행정안전부",
+      "agencyCode": "mois",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "- 행정안전부, 12월 10일(목) 「2026년 AI챔피언 고급과정 인증식」 개최- 고급과정 160시간 마친 43명 인증, 성적 우수자 4명 장관상- 12개 팀 현장 과제 구현·기존 AI챔피언 자동화 성과 공유 및 'AI 거점리더' 역할 기대 행정안전부(장관 윤호중)는 12월 10일(목) 서울 종로 유진인재개발원에서 「2026년 AI챔피언 고급과정 인증식」을 열고, 고급과정을 마친 43명에게 AI챔피언 고급과정 인증서를 수여한다고 밝혔다. 4.7 대 1 경쟁 뚫고 160시간… 현장형 인재로 성장 'AI챔피언 고급과정(블랙)'은 AI",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607372&tblKey=GMN",
+          "filename": "261211 (조간) 현장 문제를 인공지능(AI)으로 푸는 ‘AI챔피언 고급과정 인증자’ 43명 탄생(공공인공지능혁신과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607373&tblKey=GMN",
+          "filename": "261211 (조간) 현장 문제를 인공지능(AI)으로 푸는 ‘AI챔피언 고급과정 인증자’ 43명 탄생(공공인공지능혁신과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T03:21:08.829155+00:00"
+    },
+    {
+      "title": "장래인구추계: 2025~2075년",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793131",
+      "agency": "국가데이터처",
+      "agencyCode": "mods",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "□ (총인구) 2025년 5,182만명에서 2030년 5,194만명 수준으로 증가한 후 감소하여 2046년 4,975만명, 2075년 3,691만명(1978년 수준)에 이를 전□ (인구성장률) 2030년까지 연평균 0.05% 수준이며, 이후 감소하여 2075년 –1.18% 수준으로 전망□ (자연증가) 자연증가(출생아수-사망자수) 규모는 2025년 –8만명에서 2040년–28만명, 2075년 –52만명 수준으로 전망 □ (연령구조) 2025년과 2075년의 연령별 인구 구성비를 보면, 15~64세 생산연령인구는 감소(69.4%→46.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607366&tblKey=GMN",
+          "filename": "장래인구추계(2025_2075년)보도자료_최종.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607365&tblKey=GMN",
+          "filename": "장래인구추계(2025_2075년)보도자료_최종.pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T03:21:08.829155+00:00"
+    },
+    {
+      "title": "취업·자격증 준비에 필요한'군 경력증명서', 정부24에서 한 번에!",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793144",
+      "agency": "국방부",
+      "agencyCode": "mnd",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "□ 행정안전부와 국방부는 현역 군인 및 전역 장병(군무원 포함)이 개별 시스템이나 민원 창구를 따로 찾지 않고도 육군·해군·공군·해병대 등 전군(全軍)의 군 경력증명서를 쉽고 빠르게 발급받을 수 있도록 12월 11일(금)부터 '정부24(plus.gov.kr)'를 통해 관련 서비스를 통합 제공한다고 밝혔습니다.□ 그동안 군 경력증명서는 발급 절차의 복잡성과 처리 지연 등 발급받는 과정에서 큰 불편함이 발생되어 국방부에서는 지난 9월 1일부터 '국방증명서 발급시스템'과 '장병e음'을 통해 온라인 발급 서비스를 우선 시작한 바 있습니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607388&tblKey=GMN",
+          "filename": "261210 [행안부 국방부 공동] 정부24 군 경력증명서 발급_제공 - 게시.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607389&tblKey=GMN",
+          "filename": "261210 [행안부 국방부 공동] 정부24 군 경력증명서 발급_제공 - 게시.pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T03:21:08.829155+00:00"
     },
     {
       "title": "\"디지털 건설기준으로, 설계·시공을 보다 효율적이고 안전하게\"",
@@ -4496,8 +4692,8 @@
           "filename": "261210 조간 (보도) 정보보호산업이 만드는 모두가 안전한 AX 시대 2026 정보보호 산업인의 밤 기념행사 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-09T21:19:42.788711+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-10T03:21:08.829155+00:00",
+      "_attRev": 3
     },
     {
       "title": "[보도자료] 한성숙 국무총리 주재 AI 행정혁신 우수공직자 격려 오찬 간담회",
