@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T05:06:17.587408+00:00",
-  "count": 2819,
+  "updated": "2026-12-10T05:21:17.862981+00:00",
+  "count": 2823,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -159,16 +159,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198607064&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607073&tblKey=GMN",
           "filename": "[26-1041](공동보도자료) 2028년 제4차 유엔해양총회 국제사회와 함께 준비 본격화.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198607065&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607074&tblKey=GMN",
           "filename": "[26-1041](공동보도자료) 2028년 제4차 유엔해양총회 국제사회와 함께 준비 본격화.pdf"
         }
       ],
-      "_attAt": "2026-12-09T23:06:15.574318+00:00"
+      "_attAt": "2026-12-10T05:21:08.637044+00:00",
+      "_attRev": 1
     },
     {
       "title": "제7차 한미 핵협의그룹(NCG) 공동언론성명",
@@ -1990,6 +1991,90 @@
         }
       ],
       "_attAt": "2026-12-10T05:06:11.510818+00:00"
+    },
+    {
+      "title": "(한국교육과정평가원) 2027학년도 대학수학능력시험 채점 결과",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793174",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "(한국교육과정평가원) 2027학년도 대학수학능력시험 채점 결과",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607514&tblKey=GMN",
+          "filename": "[교육부 12-11(금) 조간보도자료](한국교육과정평가원) 2027학년도 대학수학능력시험 채점 결과.hwpx"
+        },
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607515&tblKey=GMN",
+          "filename": "[별첨1] 2027학년도 수능 응시자 현황.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-10T05:21:08.637044+00:00"
+    },
+    {
+      "title": "'품질 인증으로 사회서비스 질 높인다!' 제공기관 29개소에 품질인증 부여",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793171",
+      "agency": "보건복지부",
+      "agencyCode": "mw",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "'품질 인증으로 사회서비스 질 높인다!' 제공기관 29개소에 품질인증 부여-보건복지부 중앙사회서비스원, 「2026년 사회서비스 품질인증 현판수여식」 개최 -- 2026년 사회서비스 품질인증기관 총 29개소 선정, 전년 대비 8개소 증가 -- 국제표준화기구가 제시한 품질 기준 충족 ISO 인증기관 누적 7개소, 올해 4개 추가 인증 - 보건복지부(장관 정은경)와 중앙사회서비스원(원장 강혜규)은 12월 10일(목) 오후 2시에 LW컨벤션 그랜드볼룸(서울 중구 소재)에서 '2026년 사회서비스 품질인증 현판수여식'을 개최하고, 양질의 서",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607506&tblKey=GMN",
+          "filename": "[12.10.목 행사 시작(14시) 이후] ‘품질 인증으로 사회서비스 질 높인다!’ 제공기관 29개소에 품질인증 부여.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607507&tblKey=GMN",
+          "filename": "[12.10.목 행사 시작(14시) 이후] ‘품질 인증으로 사회서비스 질 높인다!’ 제공기관 29개소에 품질인증 부여.pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T05:21:08.637044+00:00"
+    },
+    {
+      "title": "개인정보위, 현장 전문가와 함께 긴급 기술지원체계 본격 가동",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793173",
+      "agency": "개인정보보호위원회",
+      "agencyCode": "pipc",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "개인정보위, 현장 전문가와 함께 긴급 기술지원체계 본격 가동- 긴급 점검에 기술적 어려움을 겪는 기업·기관 대상...12월 11일부터 운영- 송경희 위원장, 참여 기관과 협의회 개최하고 전문가 기술지원 방안 등 논의개인정보보호위원회(위원장 송경희, 이하 '개인정보위')의 '유출 긴급대응 및 점검지원 체계 가동'* 후속 조치로, 개인정보 보호에 기술적 어려움을 겪는 기업·기관을 돕기 위하여, 관련 협회·단체와 보안기업이 함께 하는 긴급 기술지원 체계가 본격 가동된다. * \"개인정보위, 유출 긴급대응 및 점검지원 체계 가동\"('26.1",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607512&tblKey=GMN",
+          "filename": "[261210 14시보도] 개인정보위, 현장 전문가와 함께 긴급 기술지원체계 본격 가동(신기술개인정보과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607513&tblKey=GMN",
+          "filename": "[261210 14시보도] 개인정보위, 현장 전문가와 함께 긴급 기술지원체계 본격 가동(신기술개인정보과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T05:21:08.637044+00:00"
+    },
+    {
+      "title": "정부, K-푸드 수출 가로막는 비관세장벽 해소에 나선다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793175",
+      "agency": "지식재산처",
+      "agencyCode": "moip",
+      "pubDate": "2026-12-10T00:00:00+09:00",
+      "description": "정부, K-푸드 수출 가로막는 비관세장벽 해소에 나선다 - 규제 선도·협력·지원·해소의 4대 전략(K-푸드 PASS)으로 대응 - 김 제품 CODEX 세계규격 등재, 이슬람 5개국 할랄인증기관 인정 등 추진 식품의약품안전처(처장 오유경)는 농림축산식품부(장관 송미령), 산업통상부(장관 김정관), 해양수산부(장관 황종우), 지식재산처(처장 김용선), 관세청(청장 이종욱) 등 관계부처와 합동으로 「K-푸드 비관세장벽 대응 전략」을 마련하고, 12월 10일 국무총리 주재 국가정책조정회의에서 논의했다고 밝혔다. 이번 전략은 정부가 지난해 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607521&tblKey=GMN",
+          "filename": "417 [지식재산처] 정부, K-푸드 수출 가로막는 비관세장벽 해소에 나선다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198607522&tblKey=GMN",
+          "filename": "417 [지식재산처] 정부, K-푸드 수출 가로막는 비관세장벽 해소에 나선다.pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T05:21:08.637044+00:00"
     },
     {
       "title": "\"디지털 건설기준으로, 설계·시공을 보다 효율적이고 안전하게\"",
