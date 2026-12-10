@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T15:36:15.413112+00:00",
-  "count": 2753,
+  "updated": "2026-12-10T15:51:14.886785+00:00",
+  "count": 2754,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,27 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "국가무형유산 '경주교동법주' 최경 보유자 별세",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793277",
+      "agency": "국가유산청",
+      "agencyCode": "khs",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "국가무형유산 '경주교동법주' 최경(1944년생) 보유자가 병환으로 12월 10일 별세하였다. □ 생년월일: 1944. 10. 27. □ 빈 소: 계명대학교 경주동산병원 장례식장 VIP실 (054-774-0288) □ 발 인: 2026. 12. 12.(목) 07:00 ※ 장지: 내남 명계 선영 □ 유 족: 서정애(배우자), 최홍석(아들), 최석윤(딸), 이두열(사위) □ 주요경력 ㅇ 2026 부산 유네스코 세계유산위원회 '경주교동법주' 만찬주 선정 ㅇ 2025 경주 APEC 정상회의 '경주교동법주' 공식 만찬주 선정 ㅇ 2006 국가",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608155&tblKey=GMN",
+          "filename": "1210 국가무형유산 ‘경주교동법주’ 최경 보유자 별세(본문).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608154&tblKey=GMN",
+          "filename": "1210 국가무형유산 ‘경주교동법주’ 최경 보유자 별세(붙임).pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T15:51:10.889635+00:00"
+    },
     {
       "title": "[12.10.목.석간] 희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793048",
