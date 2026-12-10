@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-10T23:36:21.740238+00:00",
-  "count": 2759,
+  "updated": "2026-12-10T23:51:17.015698+00:00",
+  "count": 2763,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -183,6 +183,90 @@
         }
       ],
       "_attAt": "2026-12-10T23:21:10.635182+00:00"
+    },
+    {
+      "title": "국민권익위원회 인사",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793287",
+      "agency": "국민권익위원회",
+      "agencyCode": "acrc",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "국민권익위원회 인사고위공무원 전보('26.12.11.) □ 고위공무원 전보(가급) ▲상임위원 민성심",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608177&tblKey=GMN",
+          "filename": "(261208)국민권익위원회 인사(고위공무원 전보).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608178&tblKey=GMN",
+          "filename": "(261208)국민권익위원회 인사(고위공무원 전보).pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T23:51:10.401268+00:00"
+    },
+    {
+      "title": "\"현금 납부 이외에 계좌이체도 가능해야\"… 사립대학 증명서 발급 수수료 납부 방식 '개선'",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793286",
+      "agency": "국민권익위원회",
+      "agencyCode": "acrc",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "\"현금 납부 이외에 계좌이체도 가능해야\"…사립대학 증명서 발급 수수료 납부 방식 '개선' - 국민권익위, '청년 생활밀착형 불편 사항 제도개선' 방안 권고- 정부24 연계 사립대학 증명서 발급 수수료를 계좌이체 납부도 가능하게 개선 - '온통청년', '청년인재DB' 신청기한·선정 결과 알림서비스 제공 □ 앞으로 정부24를 통해 사립대학 증명서 발급을 신청한 민원인이 교부기관을 방문할 때 발급 수수료를 현금뿐 아니라 계좌이체로도 납부할 수 있도록 개선된다. 또한, '온통청년*', '청년인재DB**' 이용이 더욱 편리하도록 알림서비스도",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608174&tblKey=GMN",
+          "filename": "(261211) 현금 납부 이외에 계좌이체도 가능해야 사립대학 증명서 발급 수수료 납부 방식 개선(최종).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608175&tblKey=GMN",
+          "filename": "(261211) 현금 납부 이외에 계좌이체도 가능해야 사립대학 증명서 발급 수수료 납부 방식 개선(최종).pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T23:51:10.401268+00:00"
+    },
+    {
+      "title": "\"청년의 열정이 정책의 결실로\", 국민권익위, 제3기 2030청년자문단 마무리",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793285",
+      "agency": "국민권익위원회",
+      "agencyCode": "acrc",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "\"청년의 열정이 정책의 결실로\",국민권익위, 제3기 2030청년자문단 마무리 - 국민권익위, 제3기 2030청년자문단 최종활동보고회 개최…우수 단원 표창 및 소통을 통한 청년의 정책 참여 성과 공유 □ 국민권익위원회(위원장 정일연, 이하 국민권익위)는 오늘(11일) 제3기 2030청년자문단 최종활동보고회를 개최한다고 밝혔다. 이번 보고회는 지난 1년간 청년의 시각에서 정책 제안을 이어온 자문단의 여정을 마무리하고, 위원장과 청년들이 그간의 성과를 공유하기 위해 마련됐다. □ 올해 2030청년자문단은 청년인구 감소 지역 등으로 활동 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608171&tblKey=GMN",
+          "filename": "(261211) 청년의 열정이 정책의 결실로 국민권익위 제3기 2030청년자문단 마무리.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608172&tblKey=GMN",
+          "filename": "(261211) 청년의 열정이 정책의 결실로 국민권익위 제3기 2030청년자문단 마무리.pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T23:51:10.401268+00:00"
+    },
+    {
+      "title": "\"군 복무기간, 명확히 표시돼야\"…고충민원 처리 계기로 병적증명서 관련 규정도 개정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793284",
+      "agency": "국민권익위원회",
+      "agencyCode": "acrc",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "\"군 복무기간, 명확히 표시돼야\"…고충민원 처리 계기로 병적증명서 관련 규정도 개정 - 국민권익위, 병적증명서에 군 복무기간 산입사실 명시하도록 의견표명 - 병무청, 병적증명서 발급 규정 개정으로 '군 복무기간 산입' 명시 근거 마련- 취업 경력 확인 시 복무기간 오인 및 증명 불편 해소 기대 □ 군간부후보생 시절 받은 군사훈련이 군 복무기간에 포함됐는데도 병적증명서에는 그 사실이 분명히 나타나지 않아 불편을 겪던 청년의 민원이 제도개선으로 이어졌다. 국민권익위원회(위원장 정일연, 이하 국민권익위)가 학군사관후보생이었던 ㄱ씨의 고충",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608168&tblKey=GMN",
+          "filename": "(261211) 군 복무기간 명확히 표시돼야 고충민원 처리 계기로 병적증명서 관련 규정도 개정(최종).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608169&tblKey=GMN",
+          "filename": "(261211) 군 복무기간 명확히 표시돼야 고충민원 처리 계기로 병적증명서 관련 규정도 개정(최종).pdf"
+        }
+      ],
+      "_attAt": "2026-12-10T23:51:10.401268+00:00"
     },
     {
       "title": "[12.10.목.석간] 희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
