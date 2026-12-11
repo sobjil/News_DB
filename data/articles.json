@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T04:51:12.326480+00:00",
-  "count": 2832,
+  "updated": "2026-12-11T05:06:18.574397+00:00",
+  "count": 2833,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1718,6 +1718,27 @@
         }
       ],
       "_attAt": "2026-12-11T04:51:08.629397+00:00"
+    },
+    {
+      "title": "조달청 시설공사 주간('26.12.14.~'26.12.18.)입찰 동향",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793390",
+      "agency": "조달청",
+      "agencyCode": "pps",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "조달청 시설공사 주간('26.12.14.~'26.12.18.)입찰 동향 -'노들섬 하늘예술정원 조성공사' 등 총 61건, 4,753억 원 상당 입찰 예정조달청은 다음 주('26.12.14.~'26.12.18.)에 총 61건, 4,753억 원 상당의 공사입찰을 집행할 예정이다.다음 주 입찰공사 중 서울특별시 도시기반시설본부 수요 '노들섬 하늘예술정원 조성공사(추정가격 1,989억 원, 공사기간 1,218일)'은 서울특별시 용산구 양녕로 445, 446 일대에 철골구조, 클러스터 상부 건축물(2,259㎡) 및 사무동(488㎡) 증축, ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608581&tblKey=GMN",
+          "filename": "261211_(보도자료)_시설공사 주간입찰동향.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608580&tblKey=GMN",
+          "filename": "261211_(보도자료)_시설공사 주간입찰동향.pdf"
+        }
+      ],
+      "_attAt": "2026-12-11T05:06:15.145801+00:00"
     },
     {
       "title": "[12.10.목.석간] 희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
