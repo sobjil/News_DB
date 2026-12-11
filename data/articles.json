@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T08:06:10.870142+00:00",
-  "count": 2856,
+  "updated": "2026-12-11T08:21:33.688347+00:00",
+  "count": 2863,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -962,16 +962,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198608351&tblKey=GMN",
-          "filename": "261211 석간 (보도) 2026년, 500만이 참여한 「전국민 AI 경진대회」 「전국민 AI 페스티벌」로 대미를 장식하다.hwpx"
+          "url": "https://www.korea.kr/common/download.do?fileId=198608397&tblKey=GMN",
+          "filename": "261211 석간 (보도) 2026년 500만이 참여한 「전국민 AI 경진대회」 「전국민 AI 페스티벌」로 대미를 장식하다.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198608352&tblKey=GMN",
-          "filename": "261211 석간 (보도) 2026년, 500만이 참여한 「전국민 AI 경진대회」 「전국민 AI 페스티벌」로 대미를 장식하다.pdf"
+          "url": "https://www.korea.kr/common/download.do?fileId=198608398&tblKey=GMN",
+          "filename": "261211 석간 (보도) 2026년 500만이 참여한 「전국민 AI 경진대회」 「전국민 AI 페스티벌」로 대미를 장식하다.pdf"
         }
       ],
-      "_attAt": "2026-12-11T02:06:19.585997+00:00"
+      "_attAt": "2026-12-11T08:21:11.823263+00:00",
+      "_attRev": 1
     },
     {
       "title": "인플루엔자 주간 입원환자 7년 만에 '최다', 어르신·어린이 등 고위험군 예방접종 시급(12.11.금)",
@@ -992,7 +993,8 @@
           "filename": "[12.11.보도참고자료] 인플루엔자 주간 입원환자 7년 만에 ‘최다’, 어르신·어린이 등 고위험군 예방접종 시급.pdf"
         }
       ],
-      "_attAt": "2026-12-11T02:06:19.585997+00:00"
+      "_attAt": "2026-12-11T08:21:11.823263+00:00",
+      "_attRev": 1
     },
     {
       "title": "북부지방산림청, 임업직불금 받을 기회 더 넓어진다",
@@ -1004,16 +1006,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198608369&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608391&tblKey=GMN",
           "filename": "(북부지방산림청) 북부지방산림청, 임업직불금 받을 기회 더 넓어진다.hwpx"
         },
         {
           "ext": "hwp",
-          "url": "https://www.korea.kr/common/download.do?fileId=198608368&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608390&tblKey=GMN",
           "filename": "(북부지방산림청) 북부지방산림청, 임업직불금 받을 기회 더 넓어진다.hwp"
         }
       ],
-      "_attAt": "2026-12-11T02:06:19.585997+00:00"
+      "_attAt": "2026-12-11T08:21:11.823263+00:00",
+      "_attRev": 1
     },
     {
       "title": "[보도자료] 정부혁신 국민제안 창구 개설",
@@ -1034,7 +1037,8 @@
           "filename": "261211 정부혁신 국민제안 창구 개설(최종).pdf"
         }
       ],
-      "_attAt": "2026-12-11T02:21:09.587298+00:00"
+      "_attAt": "2026-12-11T08:21:11.823263+00:00",
+      "_attRev": 1
     },
     {
       "title": "제11차 확대간부회의 개최",
@@ -1055,7 +1059,8 @@
           "filename": "261211 (보도자료) 제11차 확대간부회의 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-11T02:21:09.587298+00:00"
+      "_attAt": "2026-12-11T08:21:11.823263+00:00",
+      "_attRev": 1
     },
     {
       "title": "송미령 농림축산식품부 장관, 제주 우박 피해상황 점검 및 농가 위로",
@@ -2279,6 +2284,172 @@
         }
       ],
       "_attAt": "2026-12-11T07:51:11.980160+00:00"
+    },
+    {
+      "title": "농림축산식품부, 2027년 공동영농 확산지원 사업대상자 공모",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793431",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "농림축산식품부(장관 송미령, 이하 '농식품부')는 2026년 12월 11일부터 2027년 공동영농 확산지원 사업대상자 공모를 시작한다. * 공고기간: 2026. 12. 11.(금) ~ 2027. 1. 4.(월) 접수(지방정부에 신청서 제출)기간: 2026. 12. 31.(목) ~ 2027. 1. 14.(목) '공동영농'은 농업법인이 임대·출자 등을 통해 농지를 집적하고, 농가는 법인 단위 전문경영에 참여하여 소득을 극대화하는 농업 경영 방식이다. 이를 통해 법인과 참여 농업인 모두 안정적인 소득 창출이 가능한 모델이다. 농식품부는 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608833&tblKey=GMN",
+          "filename": "(식량정책관-식량산업과) 농림축산식품부 2027년 공동영농 확산지원 사업대상자 공모(12. 11. 배포 시).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608832&tblKey=GMN",
+          "filename": "(식량정책관-식량산업과) 농림축산식품부 2027년 공동영농 확산지원 사업대상자 공모(12. 11. 배포 시).pdf"
+        }
+      ],
+      "_attAt": "2026-12-11T08:21:11.823263+00:00"
+    },
+    {
+      "title": "산림청장, 겨울철 화목보일러 안전 사용 당부",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793425",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "산림청장, 겨울철 화목보일러 안전 사용 당부- 산림인접지역 화목보일러 사용 가구 방문해 사용 실태 점검 - 산림청(청장 박은식)은 충청북도 청주시의 산림과 인접한 마을에서 화목보일러를 사용하는 가구를 찾아 겨울철 산불예방을 위한 안전관리 실태를 점검했다고 11일 밝혔다. 이번 점검은 정부가 추진하는 '내 삶을 지키는 정부, 국민안전 플러스' 안전대책의 일환이다. '국민안전 플러스'는 국민이 일상에서 안심하고 생활할 수 있도록 각 부처가 직접 현장을 찾아 위험요인을 살피고, 확인된 문제는 신속히 개선하기 위한 현장 점검 사업이다. 박",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608802&tblKey=GMN",
+          "filename": "(261211)보도자료-산림인접지역 화목보일러 사용 가구 점검.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608804&tblKey=GMN",
+          "filename": "(261211)보도자료-산림인접지역 화목보일러 사용 가구 점검.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608803&tblKey=GMN",
+          "filename": "(261211)보도자료-산림인접지역 화목보일러 사용 가구 점검.hwp"
+        }
+      ],
+      "_attAt": "2026-12-11T08:21:11.823263+00:00"
+    },
+    {
+      "title": "농촌 일손 부족 문제, 현장에서 답을 찾다!",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793430",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "농림축산식품부(이하, '농식품부')는 12월 11일 정부세종컨벤션센터에서 「2026년 농촌인력중개센터 및 도농인력이음 우수사례 발표회」를 개최했고, 우수사례 총 13개소를 선정하고 시상했다고 밝혔다. 올해로 세 번째를 맞이하는 이번 행사에서 우수사례로 선정된 곳＊은 농가와 내국인 노동자를 무료 중개해주는 농촌인력중개센터(전국 189개소 운영 중) 5개소와 농협이 외국인 계절노동자를 직접 고용해 농가에 일(日) 단위로 인력을 지원하는 공공형 계절노동 운영농협('26년 130개소 운영 중) 5개소, 도시민에게 농작업 일자리와 농촌 체류",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608830&tblKey=GMN",
+          "filename": "(농업정책관-농업정책과) 농촌 일손 부족 문제 현장에서 답을 찾다!(12. 11. 17시부터).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608831&tblKey=GMN",
+          "filename": "(농업정책관-농업정책과) 농촌 일손 부족 문제 현장에서 답을 찾다!(12. 11. 17시부터).pdf"
+        }
+      ],
+      "_attAt": "2026-12-11T08:21:11.823263+00:00"
+    },
+    {
+      "title": "[보도자료] 한성숙 국무총리, 청소년 대상 마약 예방 캠페인",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793429",
+      "agency": "국무조정실",
+      "agencyCode": "opm",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "도전하는 청소년이 흔들림 없이 나아가도록, 마약 예방 캠페인 실시- 12월 11~13일 코엑스 ｢대학입학정보박람회｣에서 정부 합동 마약 예방 홍보관 운영- 마약 예방 뮤지컬·토크콘서트 등으로 마약류 위험성 알리고 건강한 대학생활 응원- 「마약범죄 전면전 범정부 전략회의」 후속 관계부처 합동워크숍 개최□ 정부는 대학 진학을 앞둔 청소년과 학부모를 직접 찾아가 마약류의 위험을 알리고, 스스로를 지킬 수 있는 예방·대응 역량을 높이기 위해 「2026 청소년 마약 예방 캠페인」을 실시한다고 11일 밝혔다.ㅇ 이번 캠페인은 지난 11월 30",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608828&tblKey=GMN",
+          "filename": "261211 청소년 대상 마약 예방 캠페인(최종).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608829&tblKey=GMN",
+          "filename": "261211 청소년 대상 마약 예방 캠페인(최종).pdf"
+        }
+      ],
+      "_attAt": "2026-12-11T08:21:11.823263+00:00"
+    },
+    {
+      "title": "산림청, 강원 산간지역 폭설 피해 선제적 예찰 나서",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793423",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "산림청, 강원 산간지역 폭설 피해 선제적 예찰 나서- 고성 진부령·향로봉·설악산 일대 항공예찰 추진···피해 사각지대 해소 - 산림청(청장 박은식)은 최근 강원 내륙·산간지역에 내린 눈으로 인한 산림피해와 산간마을 고립 등 주민 불편을 예방하기 위해 강원도 고성군 진부령과 향로봉, 설악산 일대에 헬기 예찰을 추진할 계획이라고 11일 밝혔다. 이번 예찰은 폭설로 고립된 주민이나 미신고 산림 피해를 선제적으로 파악하기 위한 것으로, 산림청은 헬기 예찰을 통해 확인한 피해 현황과 위험요소를 해당 지방정부에 신속히 제공하고, 필요한 경우 ",
+      "attachments": [],
+      "_attAt": "2026-12-11T08:21:11.823263+00:00"
+    },
+    {
+      "title": "도전하는 청소년이 흔들림 없이 나아가도록, 마약 예방 캠페인 실시",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793426",
+      "agency": "보건복지부",
+      "agencyCode": "mw",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "도전하는 청소년이 흔들림 없이 나아가도록, 마약 예방 캠페인 실시- 12월 11~13일 코엑스 대학입학정보박람회에서 정부 합동 마약 예방 홍보관 운영- 마약 예방 뮤지컬·토크콘서트 등으로 마약류 위험성 알리고 건강한 대학생활 응원- 「마약범죄 전면전 범정부 전략회의」 후속 관계부처 합동워크숍 개최 정부는 대학 진학을 앞둔 청소년과 학부모를 직접 찾아가 마약류의 위험을 알리고, 스스로를 지킬 수 있는 예방대응 역량을 높이기 위해 「2026 청소년 마약 예방 캠페인」을 실시한다고 11일 밝혔다. 이번 캠페인은 지난 11월 30일 이재명",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608805&tblKey=GMN",
+          "filename": "[보도참고자료] 도전하는 청소년이 흔들림 없이 나아가도록, 마약 예방 캠페인 실시.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608806&tblKey=GMN",
+          "filename": "[보도참고자료] 도전하는 청소년이 흔들림 없이 나아가도록, 마약 예방 캠페인 실시.pdf"
+        }
+      ],
+      "_attAt": "2026-12-11T08:21:11.823263+00:00"
+    },
+    {
+      "title": "[보도자료] 한성숙 국무총리 주재 청년정책 관계장관회의 겸 청년정책조정위원회",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793428",
+      "agency": "국무조정실",
+      "agencyCode": "opm",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "결혼 페널티, 청년적금, 학자금 제도 개선한다- 한 총리, 제4차 청년정책 관계장관회의 겸 제20차 청년정책조정위원회 주재- 신생아 특공 당첨된 가구도 추가 출산시 특공 기회 추가(비수도권의 비규제지역)- 5개 청년적금사업 개선 및 연계강화, 학자금 대출 상환기준소득 상향 등- 전국 고교를 찾아가는 사회 첫 출발 교육과 청년영향평가제도도 도입【관련 국정과제】 89. 청년의 정책참여 확대와 기본생활 지원으로 함께 만드는 미래□ 한성숙 국무총리는 12월 11일(금) 오후 정부서울청사에서 제4차 청년정책 관계장관회의 겸 제20차 청년정책",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608821&tblKey=GMN",
+          "filename": "261211_청년정책 관계장관회의 겸 청년정책조정위원회 보도자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608822&tblKey=GMN",
+          "filename": "261211_청년정책 관계장관회의 겸 청년정책조정위원회 보도자료.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608823&tblKey=GMN",
+          "filename": "(관계장관회의 겸 청조위 안건 제1호) 결혼 친화형 제도개선 방안.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608824&tblKey=GMN",
+          "filename": "(관계장관회의 겸 청조위 안건 제3호) 학자금 대출 제도개선 추진방안.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608825&tblKey=GMN",
+          "filename": "(관계장관회의 겸 청조위 안건 제4호) 청년정책 체감도평가 및 청년영향평가 추진계획.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608826&tblKey=GMN",
+          "filename": "(관계장관회의 겸 청조위 안건 제5호) 사회 첫 출발 교육 추진방안.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608827&tblKey=GMN",
+          "filename": "(관계장관회의 겸 청조위 안건 제6호) 청년정책조정위 전문위원회 정책제안.pdf"
+        }
+      ],
+      "_attAt": "2026-12-11T08:21:11.823263+00:00"
     },
     {
       "title": "[12.10.목.석간] 희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
