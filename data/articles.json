@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T08:21:33.688347+00:00",
-  "count": 2863,
+  "updated": "2026-12-11T08:36:16.989289+00:00",
+  "count": 2865,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1072,16 +1072,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198608401&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608616&tblKey=GMN",
           "filename": "(농촌소득에너지정책관-농업재해지원팀) 송미령 농림축산식품부 장관 제주 우박 피해상황 점검 및 농가 위로(12. 11. 11시 30분부터).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198608402&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608617&tblKey=GMN",
           "filename": "(농촌소득에너지정책관-농업재해지원팀) 송미령 농림축산식품부 장관 제주 우박 피해상황 점검 및 농가 위로(12. 11. 11시 30분부터).pdf"
         }
       ],
-      "_attAt": "2026-12-11T02:36:11.438783+00:00"
+      "_attAt": "2026-12-11T08:36:11.686225+00:00",
+      "_attRev": 1
     },
     {
       "title": "\"적극행정을 위한 공직자의 성과, 수상으로\"… '적극행정국민신청' 우수 유공 시상",
@@ -2450,6 +2451,58 @@
         }
       ],
       "_attAt": "2026-12-11T08:21:11.823263+00:00"
+    },
+    {
+      "title": "산림청, 과학적 산림토양 데이터로 취약지 선제 관리 나선다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793435",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "산림청, 과학적 산림토양 데이터로 취약지 선제 관리 나선다- '산림토양 산성화 모니터링' 결과 바탕으로 취약 권역 진단 및 후속 관리 추진 - 산림청(청장 박은식)은 기후변화와 대기오염으로부터 건강한 산림생태계를 보전하기 위해 산하기관인 한국임업진흥원과 추진한 '2026년 산림토양 산성화 모니터링' 결과를 바탕으로 과학적 토양 관리와 현장 대응을 본격화한다고 11일 밝혔다. 해당 사업은 2024년부터 3년째 추진 중인 사업으로 산림토양의 산성화 진행 정도와 대기오염물질 침적 현황을 장기적으로 모니터링해오고 있다. 조사는 전국 68개",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608878&tblKey=GMN",
+          "filename": "(261211)보도자료-산림청 산림토양 데이터로 취약지 선제관리 나선다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608879&tblKey=GMN",
+          "filename": "(261211)보도자료-산림청 산림토양 데이터로 취약지 선제관리 나선다.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608877&tblKey=GMN",
+          "filename": "(261211)보도자료-산림청 산림토양 데이터로 취약지 선제관리 나선다.hwp"
+        }
+      ],
+      "_attAt": "2026-12-11T08:36:11.686225+00:00"
+    },
+    {
+      "title": "시민 참여 기후위기 침엽수 보전 성과 한자리에",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793433",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "시민 참여 기후위기 침엽수 보전 성과 한자리에- '기후위기 침엽수종 보전 시민과학자 우수활동 발표대회' 개최 산림청(청장 박은식)은 10일 대전광역시 유성구 대전컨벤션센터에서 기후변화에 취약한 침엽수종 보전을 위해 활동 중인 시민과학자들의 현장 모니터링 성과를 공유하고자 '기후위기 침엽수종 보전을 위한 시민과학자 우수활동 발표대회'를 개최했다고 밝혔다. 이번 행사는 멸종위기 고산 침엽수종을 지키는 데 힘써 온 시민과학자들의 노고를 격려하고 활동 사례를 공유함으로써, 시민 참여형 보전활동을 활성화하기 위해 마련됐다. 대회에 참가한 시",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608870&tblKey=GMN",
+          "filename": "(261211)보도자료-시민 참여 침엽수 보전 성과 한자리에.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608871&tblKey=GMN",
+          "filename": "(261211)보도자료-시민 참여 침엽수 보전 성과 한자리에.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608869&tblKey=GMN",
+          "filename": "(261211)보도자료-시민 참여 침엽수 보전 성과 한자리에.hwp"
+        }
+      ],
+      "_attAt": "2026-12-11T08:36:11.686225+00:00"
     },
     {
       "title": "[12.10.목.석간] 희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
