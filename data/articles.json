@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T13:11:56.364860+00:00",
+  "updated": "2026-12-11T13:26:44.858288+00:00",
   "count": 2872,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
@@ -2226,16 +2226,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198608748&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608946&tblKey=GMN",
           "filename": "[26-1051](보도자료) 한-메콩 협력의 비전, 함께 구체화하고 현장의 성과로 잇다.hwpx"
         },
         {
-          "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198608749&tblKey=GMN",
-          "filename": "[26-1051](보도자료) 한-메콩 협력의 비전, 함께 구체화하고 현장의 성과로 잇다.hwpx"
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608947&tblKey=GMN",
+          "filename": "[26-1051](보도자료) 한-메콩 협력의 비전, 함께 구체화하고 현장의 성과로 잇다.pdf"
         }
       ],
-      "_attAt": "2026-12-11T07:21:08.946382+00:00"
+      "_attAt": "2026-12-11T13:26:42.484648+00:00",
+      "_attRev": 1
     },
     {
       "title": "(동정) 남재헌 해수부 차관 굴 생산 현장 찾아 생산·출하 동향 점검",
