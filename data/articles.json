@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T08:36:16.989289+00:00",
-  "count": 2865,
+  "updated": "2026-12-11T08:51:13.953553+00:00",
+  "count": 2867,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -2503,6 +2503,48 @@
         }
       ],
       "_attAt": "2026-12-11T08:36:11.686225+00:00"
+    },
+    {
+      "title": "[보도참고] 알레르기 유발물질 미표시 양념육 회수 조치",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793436",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "[보도참고] 알레르기 유발물질 미표시 양념육 회수 조치",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608915&tblKey=GMN",
+          "filename": "[26.12.11(금) 보도참고자료] 알레르기 유발물질 미표시 양념육 회수 조치.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608916&tblKey=GMN",
+          "filename": "[26.12.11(금) 보도참고자료] 알레르기 유발물질 미표시 양념육 회수 조치.pdf"
+        }
+      ],
+      "_attAt": "2026-12-11T08:51:09.686845+00:00"
+    },
+    {
+      "title": "글로벌 보호무역 파고, AEO로 넘었다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793437",
+      "agency": "관세청",
+      "agencyCode": "customs",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "글로벌 보호무역 파고, AEO로 넘었다- 공인기업 1곳당 연간 약 11억 경제적 혜택 - - 관세청, 「2026 AEO 기업의 날」 개최해 AEO 활용 성과 공유 ①한-미 AEO MRA로 미 해군 함정 MRO 연속 수주·대미수출 확대, ②중동 위기 속 원료·부품 적기 확보, ③수입 원가 절감으로 장바구니 물가 안정 기여 등 - AEO 공인기업 324개사, 지난해 총 3,538억 원 경제적 혜택 누려 관세청은 12월 11일(금) (사)한국AEO진흥협회와 함께 '2026 AEO 기업의 날'을 개최하고, 보호무역 확산과 지정학적 위기 속",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608919&tblKey=GMN",
+          "filename": "261211 글로벌 보호무역 파고, AEO로 넘었다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608920&tblKey=GMN",
+          "filename": "261211 글로벌 보호무역 파고, AEO로 넘었다.pdf"
+        }
+      ],
+      "_attAt": "2026-12-11T08:51:09.686845+00:00"
     },
     {
       "title": "[12.10.목.석간] 희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
