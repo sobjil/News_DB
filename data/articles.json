@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T10:41:59.074772+00:00",
-  "count": 2871,
+  "updated": "2026-12-11T10:56:47.454913+00:00",
+  "count": 2872,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1802,7 +1802,8 @@
           "filename": "261211_원안위, 「국가방사능감시센터」 출범 앞두고 현장 의견 청취_보도자료.pdf"
         }
       ],
-      "_attAt": "2026-12-11T04:51:08.629397+00:00"
+      "_attAt": "2026-12-11T10:56:42.135131+00:00",
+      "_attRev": 1
     },
     {
       "title": "조달청 시설공사 주간('26.12.14.~'26.12.18.)입찰 동향",
@@ -2661,6 +2662,27 @@
         }
       ],
       "_attAt": "2026-12-11T09:41:42.395262+00:00"
+    },
+    {
+      "title": "난민 보호를 위한 우리 인도적 지원에 내실을 더하다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793442",
+      "agency": "외교부",
+      "agencyCode": "mofa",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "외교부는 12.11.(금) 서울 외교부 청사에서 제5차 한-유엔난민기구(UN High Commissioner for Refugees, UNHCR) 정책협의회를 개최하였다. 이번 협의회에는 우리측 이규호 개발협력국장과 UNHCR측 안톤 레이스 가르시아(Anton Leis Gracia) 난민 사업 담당 사무차장보가 각각 수석대표로 참석하였다.※ UNHCR은 난민 보호를 위한 대표적인 국제기구로, 우리의 5대 중점 협력 기구 중 하나 이 국장은 제4차 무상분야 기본계획을 비롯해 우리 정책 방향을 소개하며, 글로벌 개발 수요 및 우리 강점",
+      "attachments": [
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608975&tblKey=GMN",
+          "filename": "[26-1052](보도자료) 난민 보호를 위한 우리 인도적 지원에 내실을 더하다.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608974&tblKey=GMN",
+          "filename": "[26-1052](보도자료) 난민 보호를 위한 우리 인도적 지원에 내실을 더하다.hwp"
+        }
+      ],
+      "_attAt": "2026-12-11T10:56:42.135131+00:00"
     },
     {
       "title": "[12.10.목.석간] 희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
