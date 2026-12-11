@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-11T03:51:14.743769+00:00",
-  "count": 2803,
+  "updated": "2026-12-11T04:06:16.741804+00:00",
+  "count": 2805,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -81,8 +81,8 @@
           "filename": "1210 국가무형유산 ‘경주교동법주’ 최경 보유자 별세(붙임).pdf"
         }
       ],
-      "_attAt": "2026-12-10T21:51:11.492887+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-11T04:06:10.857957+00:00",
+      "_attRev": 2
     },
     {
       "title": "'27년 문화선도산단 선정 합동 공모 추진",
@@ -1113,6 +1113,48 @@
         }
       ],
       "_attAt": "2026-12-11T03:21:10.434489+00:00"
+    },
+    {
+      "title": "겨울철 딸기 잎끝마름 증가 우려, 습도·뿌리 환경 관리 중요",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793339",
+      "agency": "농촌진흥청",
+      "agencyCode": "rda",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "농촌진흥청(청장 이승돈)은 겨울철 시설 딸기에서 새잎과 꽃받침 끝이 마르는 잎끝마름(팁번, tipburn) 발생이 늘 수 있다며, 시설 환경 관리에 각별하게 신경 써 줄 것을 당부했다. 잎끝마름(팁번)은 딸기 새잎과 꽃받침 끝이 갈색으로 마르는 생리장해다. 증상이 나타나면 잎이 오그라들고, 열매 모양과 상품성이 떨어진다. 심하면 잎 면적이 줄어 광합성이 떨어지고 수량까지 줄게 된다. 잎끝마름(팁번)은 칼슘이 어린 조직까지 충분히 전달되지 못할 때 주로 발생한다. 칼슘은 물과 함께 식물체 안으로 이동하는데, 잎의 수분 이동이 줄거나 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608442&tblKey=GMN",
+          "filename": "7-2_겨울철딸기잎끝마름증가우려습도뿌리환경관리중요(원예원).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608443&tblKey=GMN",
+          "filename": "7-2_겨울철딸기잎끝마름증가우려습도뿌리환경관리중요(원예원).pdf"
+        }
+      ],
+      "_attAt": "2026-12-11T04:06:10.857957+00:00"
+    },
+    {
+      "title": "농촌진흥청, 2027년 연구개발사업 신규과제 공모 및 사업 설명회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793337",
+      "agency": "농촌진흥청",
+      "agencyCode": "rda",
+      "pubDate": "2026-12-11T00:00:00+09:00",
+      "description": "농촌진흥청(청장 이승돈)은 AI 대전환과 기후 위기 등 급변하는 농업 환경에 선제적으로 대응하기 위해 '2027년도 농업과학기술 연구개발사업' 신규 과제 공모를 내년 1월 5일(화)까지 추진한다. 이번 공모와 관련, 연구자들의 이해를 돕고 참여를 독려하기 위해 12월 14일(월), 대전 KW컨벤션에서 공모 설명회를 개최한다. 공모 설명회에서 공모 사업별 세부 추진 방향과 범부처통합연구지원시스템(IRIS, www.iris.go.kr)을 통한 연구과제 접수 방법 등을 상세히 안내할 계획이다. 응모시 연구자가 어려워하는 부분이나 의문점을",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608438&tblKey=GMN",
+          "filename": "7-1_(수정)_2027년_농촌진흥청_공동연구사업_신규과제_공모.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198608439&tblKey=GMN",
+          "filename": "7-1_(수정)_2027년_농촌진흥청_공동연구사업_신규과제_공모.pdf"
+        }
+      ],
+      "_attAt": "2026-12-11T04:06:10.857957+00:00"
     },
     {
       "title": "[12.10.목.석간] 희귀질환자 의료비 부담 완화를 위해 의료비지원사업 신청 진입 문턱 낮춘다",
