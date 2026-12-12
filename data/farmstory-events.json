@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-11",
+  "updated": "2026-12-12",
   "retentionDays": 7,
-  "count": 140,
+  "count": 137,
   "events": [
     {
       "id": "156792437",
@@ -15,19 +15,6 @@
       "emoji": "📰",
       "flavor": "북극협력주간 행사가 부산에서 열린다는 소식이 들려오지만 우리 농장 일상에는 별다른 변화가 없네요.",
       "weight": 1
-    },
-    {
-      "id": "156792434",
-      "agency": "해양수산부",
-      "title": "참다랑어 더 잡을 수 있게 되었다. 대형 참다랑어 어획 쿼터 75.8% 추가 확보",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792434",
-      "pubDate": "2026-12-05T00:00:00+09:00",
-      "scope": "어업",
-      "kind": "시세악재",
-      "strength": "중",
-      "emoji": "🥀",
-      "flavor": "참다랑어 어획 쿼터가 대폭 늘어나서 바다에서 참치를 더 넉넉하게 잡을 수 있게 되었어요!",
-      "weight": 5
     },
     {
       "id": "156792471",
@@ -327,32 +314,6 @@
       "emoji": "📰",
       "flavor": "산불 예방 단속과 화목보일러 안전 점검 덕분에 우리 농장도 불씨 걱정 없이 안심하고 겨울을 준비해요!",
       "weight": 2
-    },
-    {
-      "id": "156792479",
-      "agency": "농림축산식품부",
-      "title": "농식품부 장관, '지역재원창출형*(산천어축제 수익)' 농어촌 기본소득 현장인 화천군 방문",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792479",
-      "pubDate": "2026-12-05T00:00:00+09:00",
-      "scope": "전체",
-      "kind": "지원금",
-      "strength": "중",
-      "emoji": "💰",
-      "flavor": "농어촌 기본소득 덕분에 마을 안에서 소비가 늘어나 우리 농가 소득도 한층 쏠쏠해졌어요!",
-      "weight": 5
-    },
-    {
-      "id": "156792476",
-      "agency": "농림축산식품부",
-      "title": "식량농업기구(FAO) 11월 세계식량가격지수 전월 대비 1.3% 하락",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156792476",
-      "pubDate": "2026-12-05T00:00:00+09:00",
-      "scope": "전체",
-      "kind": "시세악재",
-      "strength": "약",
-      "emoji": "🥀",
-      "flavor": "세계 식량 가격이 전반적으로 하락했다는 소식에 우리 농장 생산물의 가격 동향을 유심히 살피고 있어요.",
-      "weight": 5
     },
     {
       "id": "156792708",
