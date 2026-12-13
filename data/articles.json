@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T21:57:50.522057+00:00",
-  "count": 2624,
+  "updated": "2026-12-13T22:12:51.915732+00:00",
+  "count": 2625,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -82,6 +82,32 @@
         }
       ],
       "_attAt": "2026-12-13T21:04:42.941938+00:00"
+    },
+    {
+      "title": "국립대학법인 인천대학교 교수 임용 특혜 의혹에 대한 감사",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793506",
+      "agency": "감사원",
+      "agencyCode": "",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "국립대학법인 인천대학교 교수 임용 특혜 의혹에 대한 감사 자세한 내용은 첨부파일 확인해주세요.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609347&tblKey=GMN",
+          "filename": "(20261214)보도자료(국립대학법인 인천대학교 교수 임용 특혜 의혹에 대한 감사).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609348&tblKey=GMN",
+          "filename": "(20261214)보도자료(국립대학법인 인천대학교 교수 임용 특혜 의혹에 대한 감사).pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609346&tblKey=GMN",
+          "filename": "공개문 전문.pdf"
+        }
+      ],
+      "_attAt": "2026-12-13T22:12:48.984322+00:00"
     },
     {
       "title": "유네스코, 태릉 공공주택지구 세계유산영향평가(HIA) 결과에 긍정 검토의견 회신",
