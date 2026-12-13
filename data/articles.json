@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T00:56:44.457772+00:00",
-  "count": 2614,
+  "updated": "2026-12-13T01:11:46.633675+00:00",
+  "count": 2615,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -98,6 +98,27 @@
         }
       ],
       "_attAt": "2026-12-13T00:26:49.929227+00:00"
+    },
+    {
+      "title": "보훈부, 정부혁신 국민제안 창구 14일부터 누리집에서 운영",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793472",
+      "agency": "국가보훈부",
+      "agencyCode": "mpva",
+      "pubDate": "2026-12-13T00:00:00+09:00",
+      "description": "보훈부, 정부혁신 국민제안 창구 14일부터 누리집에서 운영",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609219&tblKey=GMN",
+          "filename": "261213 보도자료(보훈부, 정부혁신 국민제안 창구 14일부터 누리집에서 운영)최종.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609218&tblKey=GMN",
+          "filename": "261213 보도자료(보훈부, 정부혁신 국민제안 창구 14일부터 누리집에서 운영)최종.pdf"
+        }
+      ],
+      "_attAt": "2026-12-13T01:11:43.234704+00:00"
     },
     {
       "title": "스마트 해양치안 시대 연다...해경청, 인공지능 전환(AX) 성과공유회 개최",
