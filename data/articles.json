@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T20:49:46.906532+00:00",
-  "count": 2623,
+  "updated": "2026-12-13T21:04:46.461454+00:00",
+  "count": 2624,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,27 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "더 안전한 배달, 더 편리한 택배를 위해 국민과 종사자의 목소리를 듣는다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793505",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "더 안전한 배달, 더 편리한 택배를 위해 국민과 종사자의 목소리를 듣는다 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609344&tblKey=GMN",
+          "filename": "261214(석간) 더 안전한 배달, 더 편리한 택배를 위해 국민과 종사자의 목소리를 듣는다(생활물류정책팀).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609345&tblKey=GMN",
+          "filename": "261214(석간) 더 안전한 배달, 더 편리한 택배를 위해 국민과 종사자의 목소리를 듣는다(생활물류정책팀).pdf"
+        }
+      ],
+      "_attAt": "2026-12-13T21:04:42.941938+00:00"
+    },
     {
       "title": "유네스코, 태릉 공공주택지구 세계유산영향평가(HIA) 결과에 긍정 검토의견 회신",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793470",
