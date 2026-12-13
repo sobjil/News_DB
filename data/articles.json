@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T23:12:53.571939+00:00",
-  "count": 2627,
+  "updated": "2026-12-13T23:27:55.249447+00:00",
+  "count": 2629,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -150,6 +150,48 @@
         }
       ],
       "_attAt": "2026-12-13T23:12:49.006802+00:00"
+    },
+    {
+      "title": "대한민국, 유엔관광기구 공식 회의 15년 만에 유치·개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793510",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "대한민국, 유엔관광기구 공식 회의 15년 만에 유치·개최 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1214]문체부보도자료-제20차 유엔관광기구 아태지역 중견공무원 관광정책 연수 등 개최.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609358&tblKey=GMN",
+          "filename": "[1214]문체부보도자료-제20차 유엔관광기구 아태지역 중견공무원 관광정책 연수 등 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609357&tblKey=GMN",
+          "filename": "[1214]문체부보도자료-제20차 유엔관광기구 아태지역 중견공무원 관광정책 연수 등 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-12-13T23:27:48.950869+00:00"
+    },
+    {
+      "title": "인공지능 시대에 달라질 2027년 문화와 경제, 미래 전망한다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793509",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "인공지능 시대에 달라질 2027년 문화와 경제, 미래 전망한다 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1214]문체부보도자료-2027 전망대회 개최.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609356&tblKey=GMN",
+          "filename": "[1214]문체부보도자료-2027 전망대회 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609355&tblKey=GMN",
+          "filename": "[1214]문체부보도자료-2027 전망대회 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-12-13T23:27:48.950869+00:00"
     },
     {
       "title": "유네스코, 태릉 공공주택지구 세계유산영향평가(HIA) 결과에 긍정 검토의견 회신",
@@ -385,8 +427,8 @@
           "filename": "2_보도자료_제4차_글로벌_투자자_협의체_개최_최종.pdf"
         }
       ],
-      "_attAt": "2026-12-13T17:19:42.487830+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-13T23:27:48.950869+00:00",
+      "_attRev": 3
     },
     {
       "title": "아이들이 존중받는 보육환경 조성에 앞장선 근로복지공단 정읍어린이집 모용희 원장, 대통령 표창 수상",
