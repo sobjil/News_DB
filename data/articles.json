@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T04:49:49.329375+00:00",
-  "count": 2622,
+  "updated": "2026-12-13T05:04:45.190170+00:00",
+  "count": 2623,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -266,6 +266,27 @@
         }
       ],
       "_attAt": "2026-12-13T03:23:45.308898+00:00"
+    },
+    {
+      "title": "선진시장 수준의 주식투자 환경 조성 추진 - 제4차 글로벌 핵심 투자자 협의체 개최 -",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793481",
+      "agency": "재정경제부",
+      "agencyCode": "moef",
+      "pubDate": "2026-12-13T00:00:00+09:00",
+      "description": "제4차 글로벌 핵심투자자 협의체 개최 보도자료입니다.문의. 재정경제부 국제금융국 국제금융과 홍석찬 (044-215-4714)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609268&tblKey=GMN",
+          "filename": "2_보도자료_제4차_글로벌_투자자_협의체_개최_최종.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609269&tblKey=GMN",
+          "filename": "2_보도자료_제4차_글로벌_투자자_협의체_개최_최종.pdf"
+        }
+      ],
+      "_attAt": "2026-12-13T05:04:41.282971+00:00"
     },
     {
       "title": "스마트 해양치안 시대 연다...해경청, 인공지능 전환(AX) 성과공유회 개최",
