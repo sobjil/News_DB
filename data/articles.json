@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T23:27:55.249447+00:00",
-  "count": 2629,
+  "updated": "2026-12-13T23:42:52.310076+00:00",
+  "count": 2630,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -192,6 +192,27 @@
         }
       ],
       "_attAt": "2026-12-13T23:27:48.950869+00:00"
+    },
+    {
+      "title": "감염병 위험 관리, 인공지능으로 더 똑똑하게 가상 모형으로 더 안전하게!",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793511",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "- 류제명 제2차관, 인공지능·가상 모형 기반 감염병 관리시스템 실증 현장 방문 -- 인공지능으로 공기 중 바이러스와 환자 위험도를 분석하고 가상 모형으로 병실 공조를 최적 설계 -- 실험실의 기술을 현장에 적용 … 국민 체감 인공지능 전환 가속화 -",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609359&tblKey=GMN",
+          "filename": "261214 석간 (보도) 감염병 위험 관리, AI로 더 똑똑하게 디지털트윈으로 더 안전하게!(수정).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609360&tblKey=GMN",
+          "filename": "261214 석간 (보도) 감염병 위험 관리, AI로 더 똑똑하게 디지털트윈으로 더 안전하게!(수정).pdf"
+        }
+      ],
+      "_attAt": "2026-12-13T23:42:48.048950+00:00"
     },
     {
       "title": "유네스코, 태릉 공공주택지구 세계유산영향평가(HIA) 결과에 긍정 검토의견 회신",
