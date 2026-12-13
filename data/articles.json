@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T07:19:51.410457+00:00",
+  "updated": "2026-12-13T07:34:52.117606+00:00",
   "count": 2623,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
@@ -133,16 +133,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198609221&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609225&tblKey=GMN",
           "filename": "261211 (보도자료) 재정경제부 학계와 KSP 혁신 논의.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198609220&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609224&tblKey=GMN",
           "filename": "261211 (보도자료) 재정경제부 학계와 KSP 혁신 논의.pdf"
         }
       ],
-      "_attAt": "2026-12-13T01:26:42.450754+00:00"
+      "_attAt": "2026-12-13T07:34:50.387870+00:00",
+      "_attRev": 1
     },
     {
       "title": "'27년 개관할 국립도시건축박물관, 서울에서 미리 만난다",
