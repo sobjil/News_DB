@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-13T01:11:46.633675+00:00",
-  "count": 2615,
+  "updated": "2026-12-13T01:26:45.398416+00:00",
+  "count": 2616,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -119,6 +119,27 @@
         }
       ],
       "_attAt": "2026-12-13T01:11:43.234704+00:00"
+    },
+    {
+      "title": "지식공유로 여는 경제협력의 길... 재정경제부, 학계와 KSP 혁신 논의",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793473",
+      "agency": "재정경제부",
+      "agencyCode": "moef",
+      "pubDate": "2026-12-13T00:00:00+09:00",
+      "description": "재정경제부는 12월 11일(금) 서울대학교 국제대학원에서 열린 「2026 한국개발정책학회 동계정책포럼」과 12월 12일(토) 한국외국어대학교에서 열린 「2026 국제개발협력학회 동계학술대회」에 연이어 참여하였다.* 자세한 내용은 첨부자료를 참고하여 주시기 바랍니다.문의. 재정경제부 개발금융국 개발정책협력과 최인철 (044-215-8761)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609221&tblKey=GMN",
+          "filename": "261211 (보도자료) 재정경제부 학계와 KSP 혁신 논의.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609220&tblKey=GMN",
+          "filename": "261211 (보도자료) 재정경제부 학계와 KSP 혁신 논의.pdf"
+        }
+      ],
+      "_attAt": "2026-12-13T01:26:42.450754+00:00"
     },
     {
       "title": "스마트 해양치안 시대 연다...해경청, 인공지능 전환(AX) 성과공유회 개최",
