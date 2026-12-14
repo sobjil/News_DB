@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T03:19:55.705925+00:00",
-  "count": 2704,
+  "updated": "2026-12-14T03:34:44.246192+00:00",
+  "count": 2705,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1699,6 +1699,32 @@
         }
       ],
       "_attAt": "2026-12-14T03:19:42.919157+00:00"
+    },
+    {
+      "title": "새해부터 하숙비, 놀이방 이용료도 현금영수증 꼭 챙기세요.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793627",
+      "agency": "국세청",
+      "agencyCode": "nts",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "새해부터 하숙비, 놀이방 이용료도 현금영수증 꼭 챙기세요. 관련 보도자료 내용입니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609816&tblKey=GMN",
+          "filename": "261214 새해부터 하숙비, 놀이방 이용료도 현금영수증 꼭 챙기세요.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609818&tblKey=GMN",
+          "filename": "261214 새해부터 하숙비, 놀이방 이용료도 현금영수증 꼭 챙기세요.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609817&tblKey=GMN",
+          "filename": "261214 새해부터 하숙비, 놀이방 이용료도 현금영수증 꼭 챙기세요.hwp"
+        }
+      ],
+      "_attAt": "2026-12-14T03:34:40.500844+00:00"
     },
     {
       "title": "유네스코, 태릉 공공주택지구 세계유산영향평가(HIA) 결과에 긍정 검토의견 회신",
