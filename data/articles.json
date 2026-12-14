@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T02:34:44.315468+00:00",
-  "count": 2693,
+  "updated": "2026-12-14T02:49:44.969716+00:00",
+  "count": 2694,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1467,6 +1467,27 @@
         }
       ],
       "_attAt": "2026-12-14T02:34:40.520881+00:00"
+    },
+    {
+      "title": "2026년 11월 정보통신산업(ICT) 수출입 동향",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793615",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "- 정보통신산업 수출 778.9억 달러, 무역수지 550.3억 달러 흑자로 역대 최고 실적 기록 - - 반도체 수출이 사상 최초 우리나라 전체 수출의 절반 이상(51.8%) 차지 -",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609735&tblKey=GMN",
+          "filename": "261215 조간 (보도) 2026년 11월 정보통신산업 수출입 동향.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609736&tblKey=GMN",
+          "filename": "261215 조간 (보도) 2026년 11월 정보통신산업 수출입 동향.pdf"
+        }
+      ],
+      "_attAt": "2026-12-14T02:49:41.073195+00:00"
     },
     {
       "title": "유네스코, 태릉 공공주택지구 세계유산영향평가(HIA) 결과에 긍정 검토의견 회신",
