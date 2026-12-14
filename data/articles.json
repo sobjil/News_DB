@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T01:34:43.413749+00:00",
-  "count": 2685,
+  "updated": "2026-12-14T01:49:43.923075+00:00",
+  "count": 2686,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1299,6 +1299,27 @@
         }
       ],
       "_attAt": "2026-12-14T01:19:40.944303+00:00"
+    },
+    {
+      "title": "\"민-관이 함께 긴급대응으로 위기 헤쳐 나가자\", 개인정보위원장 - 플랫폼 최고경영자(CEO) 만나",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793603",
+      "agency": "개인정보보호위원회",
+      "agencyCode": "pipc",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "- 9월 통신 3사 최고경영자 간담회 개최에 이어 2차로 플랫폼 최고경영자 간담회 개최…주요 플랫폼 5개社 대표 한자리에- ▲ 유출 위협에 대응한 사전예방 체계 전환 ▲ 중소 연동 사업자 보호 제고 ▲ 인공지능(AI) 환경에서 개인정보 처리 등 개인정보 분야 과제 논의 개인정보보호위원회(위원장 송경희, 이하 '개인정보위')는 12월 14일(월) 오전 8시 서울 중구 한국프레스센터에서 플랫폼 분야 주요 기업 최고경영자(CEO)와 정책 소통 간담회를 개최하고, 지능화·고도화되는 사이버 위협에 대응하기 위한 긴급대응 현황과 사전예방 보호",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609641&tblKey=GMN",
+          "filename": "[261214 10시반보도] 개보위원장-플랫폼 CEO 만나(개인정보보호정책과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609640&tblKey=GMN",
+          "filename": "[261214 10시반보도] 개보위원장-플랫폼 CEO 만나(개인정보보호정책과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-14T01:49:40.617921+00:00"
     },
     {
       "title": "유네스코, 태릉 공공주택지구 세계유산영향평가(HIA) 결과에 긍정 검토의견 회신",
