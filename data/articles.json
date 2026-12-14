@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T05:04:47.961364+00:00",
-  "count": 2726,
+  "updated": "2026-12-14T05:19:53.502755+00:00",
+  "count": 2731,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -130,7 +130,8 @@
           "filename": "[26-1053](보도자료) 대국민 열린 외교 플랫폼 홍보를 위한 대학생 기자단, 열정적 여정에 마침표.pdf"
         }
       ],
-      "_attAt": "2026-12-13T23:12:49.006802+00:00"
+      "_attAt": "2026-12-14T05:19:41.924013+00:00",
+      "_attRev": 1
     },
     {
       "title": "[보도참고] 식약처, AI 활용 의약품 개발 돕는 가이드라인 제정",
@@ -151,7 +152,8 @@
           "filename": "[26.12.14.(월) 보도참고자료] 식약처, AI 활용 의약품 개발 돕는 가이드라인 제정.pdf"
         }
       ],
-      "_attAt": "2026-12-13T23:12:49.006802+00:00"
+      "_attAt": "2026-12-14T05:19:41.924013+00:00",
+      "_attRev": 1
     },
     {
       "title": "대한민국, 유엔관광기구 공식 회의 15년 만에 유치·개최",
@@ -2156,6 +2158,116 @@
         }
       ],
       "_attAt": "2026-12-14T05:04:42.520449+00:00"
+    },
+    {
+      "title": "신청 없이 바로 돕는 '그냥드림' 1년, 복지 사각지대 1만 명 발굴",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793653",
+      "agency": "보건복지부",
+      "agencyCode": "mw",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "신청 없이 바로 돕는 '그냥드림' 1년, 복지 사각지대 1만 명 발굴- 보건복지부, 그냥드림 도입 1주년 기념 성과공유회 개최 -- 특별교부세 대상 지방정부 100곳 시상, 후원기업 감사패 수여 및 우수 그냥드림 사업장 운영 사례 공유 - 보건복지부(장관 정은경)는 생계가 어려운 국민에게 별도의 신청이나 소득 확인 절차 없이 먹거리와 생필품을 지원하는 그냥드림 사업이 시행 1주년을 맞아 총 404,809명에게 먹거리를 지원하고, 이 중 86,767명이 복지상담을 받아 9,458명이 기초생활보장, 차상위, 긴급복지 등 필요한 서비스로",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609985&tblKey=GMN",
+          "filename": "[12.14.월 행사 시작(14시) 이후] 신청 없이 바로 돕는 ‘그냥드림’ 1년, 복지 사각지대 1만 명 발굴.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609986&tblKey=GMN",
+          "filename": "[12.14.월 행사 시작(14시) 이후] 신청 없이 바로 돕는 ‘그냥드림’ 1년, 복지 사각지대 1만 명 발굴.pdf"
+        }
+      ],
+      "_attAt": "2026-12-14T05:19:41.924013+00:00"
+    },
+    {
+      "title": "법무부 2026년 「사회통합자문위원회」 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793652",
+      "agency": "법무부",
+      "agencyCode": "moj",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "법무부 2026년 「사회통합자문위원회」 개최- 사회통합교육 의무화 방안 논의 -법무부(장관 이용철)는 2026. 12. 14.(월) 정부과천청사 법무부 대회의실에서 2026년「사회통합자문위원회」를 개최하였습니다.[※ 상세내용 첨부파일 참조]",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609982&tblKey=GMN",
+          "filename": "(보도자료) 법무부 2026년 「사회통합자문위원회」 개최 (배포즉시보도).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609981&tblKey=GMN",
+          "filename": "(보도자료) 법무부 2026년 「사회통합자문위원회」 개최 (배포즉시보도).pdf"
+        }
+      ],
+      "_attAt": "2026-12-14T05:19:41.924013+00:00"
+    },
+    {
+      "title": "온라인 개인정보 불법유통 대응에 앞장, 6개월간의 대학생 모니터링단 활동 마무리",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793656",
+      "agency": "개인정보보호위원회",
+      "agencyCode": "pipc",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "- '2026년 개인정보 불법유통 대응 대학생 모니터링단' 해단식(12.14.) 개최 - 온라인상 개인정보 불법유통 탐지와 주요 디지털 플랫폼의 개인정보 침해 요인, 취약점 선제 점검을 통해 예방 중심의 안전한 디지털 환경 조성에 기여 개인정보보호위원회(위원장 송경희, 이하 '개인정보위')와 한국인터넷진흥원(원장 이상중, 이하 '인터넷진흥원')은 12월 14일(월) 은행회관 국제회의실에서 '2026년 개인정보 불법유통 대응 대학생 모니터링단(이하 '모니터링단')' 해단식을 개최하였다. 지난 7월 발대식을 시작으로 약 6개월간 활동을",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609993&tblKey=GMN",
+          "filename": "[261214 14시보도] 온라인 개인정보 불법유통 대학생 모니터링단 해단식(조사2과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609992&tblKey=GMN",
+          "filename": "[261214 14시보도] 온라인 개인정보 불법유통 대학생 모니터링단 해단식(조사2과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-14T05:19:41.924013+00:00"
+    },
+    {
+      "title": "새내기 공무원 적응 도운 선배 공무원 6명 표창",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793655",
+      "agency": "인사혁신처",
+      "agencyCode": "mpm",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "신규 공무원들이 안정적으로 공직 생활을 시작할 수 있도록 도움을 준 국토교통부 박웅한 주무관 등 6명이 '공직 적응 상담 활동(멘토링 프로그램)' 우수 상담가(멘토)로 선정됐다. 인사혁신처(처장 최동석)는 14일 세종역량평가센터에서 '2026년 범부처 공직 적응 상담 활동 우수 상담가 시상식'을 개최했다고 밝혔다. 올해 우수 상담가로는 ▲국토부 박웅한 주무관 ▲문화체육관광부 엄혜진 ▲산업통상부 고대우 주무관 ▲문체부 문지우 주무관 ▲지식재산처 구자훈 주무관 ▲인사처 김경민 주무관이 선정됐다. 우수 상담가는 33개 부처, 21개 직렬",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609991&tblKey=GMN",
+          "filename": "261214 (인재정책과) 새내기 공무원 적응 도운 선배 공무원 6명 표창.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609990&tblKey=GMN",
+          "filename": "261214 (인재정책과) 새내기 공무원 적응 도운 선배 공무원 6명 표창.pdf"
+        }
+      ],
+      "_attAt": "2026-12-14T05:19:41.924013+00:00"
+    },
+    {
+      "title": "기상청 인사발령(4급 승진)",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793654",
+      "agency": "기상청",
+      "agencyCode": "kma",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "기상청 인사발령(4급 승진) 관련 내용입니다. 자세한 사항은 붙임파일 (20261214_기상청인사발령(4급 승진).hwpx)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609987&tblKey=GMN",
+          "filename": "20261214_기상청인사발령(4급 승진).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609989&tblKey=GMN",
+          "filename": "20261214_기상청인사발령(4급 승진).pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609988&tblKey=GMN",
+          "filename": "20261214_기상청인사발령(4급 승진).hwp"
+        }
+      ],
+      "_attAt": "2026-12-14T05:19:41.924013+00:00"
     },
     {
       "title": "유네스코, 태릉 공공주택지구 세계유산영향평가(HIA) 결과에 긍정 검토의견 회신",
