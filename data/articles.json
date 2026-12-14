@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T21:07:49.223344+00:00",
-  "count": 2732,
+  "updated": "2026-12-14T21:22:50.878342+00:00",
+  "count": 2735,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,59 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793739",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-12-15T00:00:00+09:00",
+      "description": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610502&tblKey=GMN",
+          "filename": "[교육부 12-15(화) 석간보도자료] 2026 정부 초청 외국인 장학생 송년의 밤 개최.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-14T21:22:40.791352+00:00"
+    },
+    {
+      "title": "인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793738",
+      "agency": "교육부",
+      "agencyCode": "moe",
+      "pubDate": "2026-12-15T00:00:00+09:00",
+      "description": "인공지능(AI) 기술로 세상을 이롭게, 디지털새싹 문제해결 경진대회 성황리에 마쳐",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610501&tblKey=GMN",
+          "filename": "[교육부 12-15(화) 석간보도자료] 인공지능(AI) 기술로 세상을 이롭게 디지털새싹 문제해결 경진대회 성황리에 마쳐.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-14T21:22:40.791352+00:00"
+    },
+    {
+      "title": "화학물질안전원-한국생명공학연구원, 연구실 화학안전 강화위해 손잡는다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793737",
+      "agency": "기후에너지환경부",
+      "agencyCode": "mcee",
+      "pubDate": "2026-12-15T00:00:00+09:00",
+      "description": "▷ 반도체 연구실 화학사고 예방을 위한 전문기관 간 협력체계 구축▷ 화학안전관리 강화로 안전한 연구환경 조성기후에너지환경부 소속 화학물질안전원(원장 박봉균)은 한국생명공학연구원(원장 권석윤)과 12월 15일 한국생명공학연구원(대전 유성구 소재)에서 반도체 연구실의 화학안전 관리 강화를 위한 업무협약을 체결한다고 밝혔다.이번 업무협약은 다양한 유해화학물질을 취급하는 반도체 연구실에서 화학사고가 발생할 경우 연구 활동 종사자뿐만 아니라 인근 주민과 주변 환경까지 피해가 확대될 우려가 있기 때문에 전문기관 간 협력체계를 구축하기 위해 마",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610499&tblKey=GMN",
+          "filename": "화학물질안전원-한국생명공학연구원 연구실 화학안전 강화위해 손잡는다(보도자료)(안전원 12.15).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610500&tblKey=GMN",
+          "filename": "화학물질안전원-한국생명공학연구원 연구실 화학안전 강화위해 손잡는다(보도자료)(안전원 12.15).pdf"
+        }
+      ],
+      "_attAt": "2026-12-14T21:22:40.791352+00:00"
+    },
     {
       "title": "더 안전한 배달, 더 편리한 택배를 위해 국민과 종사자의 목소리를 듣는다",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793505",
@@ -1576,8 +1629,8 @@
           "filename": "261215 조간 (보도) ’26년 12월 ‘대한민국 엔지니어상’ 수상자 선정.pdf"
         }
       ],
-      "_attAt": "2026-12-14T15:18:43.870930+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-14T21:22:40.791352+00:00",
+      "_attRev": 3
     },
     {
       "title": "[12.15.화.조간] 심근경색, 뇌졸중 발생 전년대비 감소, 뇌졸중 치명률은 증가",
@@ -1603,8 +1656,8 @@
           "filename": "[별첨] 2024 심뇌혈관질환 발생통계 보고서.pdf"
         }
       ],
-      "_attAt": "2026-12-14T15:18:43.870930+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-14T21:22:40.791352+00:00",
+      "_attRev": 3
     },
     {
       "title": "마이스터건설㈜, 하도급대금 미지급행위 제재",
@@ -1625,8 +1678,8 @@
           "filename": "261215(조간) 마이스터건설(주)의 하도급법 위반행위 제재.pdf"
         }
       ],
-      "_attAt": "2026-12-14T15:18:43.870930+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-14T21:22:40.791352+00:00",
+      "_attRev": 3
     },
     {
       "title": "학생이 만드는 안전한 학교, 함께 실천하는 디지털 성폭력 예방",
