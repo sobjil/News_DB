@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T08:44:47.729108+00:00",
-  "count": 2755,
+  "updated": "2026-12-14T08:59:52.746983+00:00",
+  "count": 2756,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1545,16 +1545,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198609735&tblKey=GMN",
-          "filename": "261215 조간 (보도) 2026년 11월 정보통신산업 수출입 동향.hwpx"
+          "url": "https://www.korea.kr/common/download.do?fileId=198609790&tblKey=GMN",
+          "filename": "261215 조간 (보도) 2026년 11월 정보통신산업 수출입 동향(최종).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198609736&tblKey=GMN",
-          "filename": "261215 조간 (보도) 2026년 11월 정보통신산업 수출입 동향.pdf"
+          "url": "https://www.korea.kr/common/download.do?fileId=198609791&tblKey=GMN",
+          "filename": "261215 조간 (보도) 2026년 11월 정보통신산업 수출입 동향(최종).pdf"
         }
       ],
-      "_attAt": "2026-12-14T02:49:41.073195+00:00"
+      "_attAt": "2026-12-14T08:59:48.783563+00:00",
+      "_attRev": 1
     },
     {
       "title": "'26년 12월 '대한민국 엔지니어 상' 수상자 선정",
@@ -2809,6 +2810,22 @@
         }
       ],
       "_attAt": "2026-12-14T08:44:39.631439+00:00"
+    },
+    {
+      "title": "이두희 국방부차관, 스페인 국방장관 접견",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793691",
+      "agency": "국방부",
+      "agencyCode": "mnd",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "□ 이두희 국방부차관은 12월 14일(월) 오후 서울 국방부에서 로블레스 페르난데스(ROBLES Fernández) 스페인 국방장관을 접견하였습니다.□ 이두희 차관은 '전략적 동반자 관계'인 양국이 군사교육·훈련 교류 등 다양한 국방 분야에서 협력을 지속해오고 있는 점을 높이 평가하였습니다.□ 양국은 중동정세, 북한의 핵·미사일 능력 고도화 등이 국제사회에 중대한 위협이 되고 있음에 공감하고, 국제사회 평화를 위한 노력을 지속해 나가기로 하였습니다.□ 로블레스 장관은 우리 측의 따뜻한 환대에 감사를 표하고, 이번 면담을 계기로 양국",
+      "attachments": [
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610283&tblKey=GMN",
+          "filename": "261214 [국방부 보도자료] 이두희 국방부차관 스페인 국방장관 접견(게시).pdf"
+        }
+      ],
+      "_attAt": "2026-12-14T08:59:48.783563+00:00"
     },
     {
       "title": "유네스코, 태릉 공공주택지구 세계유산영향평가(HIA) 결과에 긍정 검토의견 회신",
