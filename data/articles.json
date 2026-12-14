@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T05:19:53.502755+00:00",
+  "updated": "2026-12-14T05:34:46.363302+00:00",
   "count": 2731,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
@@ -165,16 +165,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198609358&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609364&tblKey=GMN",
           "filename": "[1214]문체부보도자료-제20차 유엔관광기구 아태지역 중견공무원 관광정책 연수 등 개최.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198609357&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198609363&tblKey=GMN",
           "filename": "[1214]문체부보도자료-제20차 유엔관광기구 아태지역 중견공무원 관광정책 연수 등 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-13T23:27:48.950869+00:00"
+      "_attAt": "2026-12-14T05:34:42.679498+00:00",
+      "_attRev": 1
     },
     {
       "title": "인공지능 시대에 달라질 2027년 문화와 경제, 미래 전망한다",
@@ -195,7 +196,8 @@
           "filename": "[1214]문체부보도자료-2027 전망대회 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-13T23:27:48.950869+00:00"
+      "_attAt": "2026-12-14T05:34:42.679498+00:00",
+      "_attRev": 1
     },
     {
       "title": "감염병 위험 관리, 인공지능으로 더 똑똑하게 가상 모형으로 더 안전하게!",
