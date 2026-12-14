@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-14T05:34:46.363302+00:00",
-  "count": 2731,
+  "updated": "2026-12-14T05:49:48.722299+00:00",
+  "count": 2734,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -218,7 +218,8 @@
           "filename": "261214 석간 (보도) 감염병 위험 관리, AI로 더 똑똑하게 디지털트윈으로 더 안전하게!(수정).pdf"
         }
       ],
-      "_attAt": "2026-12-13T23:42:48.048950+00:00"
+      "_attAt": "2026-12-14T05:49:42.061757+00:00",
+      "_attRev": 1
     },
     {
       "title": "국립수목원-포천시, 지역명 식물 활용한 식물거버넌스 구축",
@@ -2270,6 +2271,69 @@
         }
       ],
       "_attAt": "2026-12-14T05:19:41.924013+00:00"
+    },
+    {
+      "title": "신재생에너지 이용 '냉난방 에너지 절감', '생산성 향상' 꾀한다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793660",
+      "agency": "농촌진흥청",
+      "agencyCode": "rda",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "농촌진흥청(청장 이승돈)은 태양광으로 전기와 열을 동시에 생산하는 태양광·열(PVT, Photovoltaic Thermal) 패널과 공기열 히트펌프를 결합해 딸기 부분 냉난방 기술을 개발했다. 태양광·열 패널은 같은 면적의 일반 태양광 패널만큼 전기를 생산하면서 전기 생산량의 2.5배에 이르는 열을 함께 얻을 수 있어 활용이 늘어나고 있다. 공기열 히트펌프는 바깥 기온이 영하 5도 이하로 떨어지면 공급할 수 있는 열량이 부족해진다. 이번에 개발한 기술은 태양광·열 패널에서 생산하는 태양열로 부족한 공급 열량을 해결한다. 냉방 할 때",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610021&tblKey=GMN",
+          "filename": "14-2_신재생에너지이용냉난방에너지절감생산성향상꾀한다(농과원_경남도원).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610022&tblKey=GMN",
+          "filename": "14-2_신재생에너지이용냉난방에너지절감생산성향상꾀한다(농과원_경남도원).pdf"
+        }
+      ],
+      "_attAt": "2026-12-14T05:49:42.061757+00:00"
+    },
+    {
+      "title": "농촌진흥청, '농작업안전관리자' 확충…촘촘한 안전망 구축한다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793658",
+      "agency": "농촌진흥청",
+      "agencyCode": "rda",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "농촌진흥청(청장 이승돈)은 안전한 영농 환경을 조성하고 농작업 재해를 예방하기 위해 2027년 '농작업안전관리자'를 대폭 확충한다. 아울러 농작업 안전 컨설팅 지원 대상 농가를 늘리는 등 현장 밀착형 국가 안전관리 체계 구축에 박차를 가한다. 특히 농작업 안전재해예방 지원체계 구축 사업 규모를 2026년 44개소에서 2027년 156개소로 확대한다. 이에 따라 농작업안전관리자를 2026년(88명) 대비 2배 이상 늘린 약 200명을 배치할 계획이다. 또한, 안전 컨설팅 지원 대상 농가를 올해(5,072 농가)의 2.6배인 1만 3,",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610017&tblKey=GMN",
+          "filename": "14-1_농촌진흥청농작업안전관리자확충해촘촘한안전망구축한다(지원국).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610018&tblKey=GMN",
+          "filename": "14-1_농촌진흥청농작업안전관리자확충해촘촘한안전망구축한다(지원국).pdf"
+        }
+      ],
+      "_attAt": "2026-12-14T05:49:42.061757+00:00"
+    },
+    {
+      "title": "공공보건의료 한 해 돌아보며, 우수 성과 공유 및 발전 방향 모색",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793657",
+      "agency": "보건복지부",
+      "agencyCode": "mw",
+      "pubDate": "2026-12-14T00:00:00+09:00",
+      "description": "공공보건의료 한 해 돌아보며, 우수 성과 공유 및 발전 방향 모색- 2026년 공공보건의료 성과보고회 개최(12.14.) -- 공공보건의료 기본계획 안내, 우수사례 발표 및 유공자 포상 실시 - 보건복지부(장관 정은경)와 국립중앙의료원(원장 서길준)은 12월 14일(월) 오후 2시, 코엑스 4층 컨퍼런스룸(서울 강남구 소재)에서 「2026년 공공보건의료 성과보고회」를 개최*하였다. * 보건복지부와 국립중앙의료원 유튜브를 통해 실시간 송출 이번 성과보고회는 보건복지부가 주최하고 국립중앙의료원이 주관하는 행사로, 최근 수립된 '제3차 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610008&tblKey=GMN",
+          "filename": "[보도참고자료] 공공보건의료 한 해 돌아보며, 우수 성과 공유 및 발전 방향 모색.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610009&tblKey=GMN",
+          "filename": "[보도참고자료] 공공보건의료 한 해 돌아보며, 우수 성과 공유 및 발전 방향 모색.pdf"
+        }
+      ],
+      "_attAt": "2026-12-14T05:49:42.061757+00:00"
     },
     {
       "title": "유네스코, 태릉 공공주택지구 세계유산영향평가(HIA) 결과에 긍정 검토의견 회신",
