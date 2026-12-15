@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T03:23:06.853997+00:00",
-  "count": 2797,
+  "updated": "2026-12-15T03:37:44.412308+00:00",
+  "count": 2798,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1368,6 +1368,27 @@
         }
       ],
       "_attAt": "2026-12-15T03:22:42.568778+00:00"
+    },
+    {
+      "title": "식약처, 담배 유해성 관리방안 전문가국민과 소통",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793815",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-15T00:00:00+09:00",
+      "description": "식약처, 담배 유해성 관리방안 전문가국민과 소통",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610844&tblKey=GMN",
+          "filename": "[26.12.15.(화) 보도자료] 식약처, 담배 유해성 관리방안 전문가국민과 소통.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610845&tblKey=GMN",
+          "filename": "[26.12.15.(화) 보도자료] 식약처, 담배 유해성 관리방안 전문가국민과 소통.pdf"
+        }
+      ],
+      "_attAt": "2026-12-15T03:37:40.645881+00:00"
     },
     {
       "title": "더 안전한 배달, 더 편리한 택배를 위해 국민과 종사자의 목소리를 듣는다",
