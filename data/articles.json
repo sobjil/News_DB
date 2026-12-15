@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T09:55:44.907299+00:00",
-  "count": 2863,
+  "updated": "2026-12-15T10:10:52.486869+00:00",
+  "count": 2864,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1457,16 +1457,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198610868&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611014&tblKey=GMN",
           "filename": "(식품산업정책관-국가식품클러스터추진단) 국가식품클러스터 우수 제품 이제 고속도로 휴게소에서 만난다(12. 15. 13시부터).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198610869&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611015&tblKey=GMN",
           "filename": "(식품산업정책관-국가식품클러스터추진단) 국가식품클러스터 우수 제품 이제 고속도로 휴게소에서 만난다(12. 15. 13시부터).pdf"
         }
       ],
-      "_attAt": "2026-12-15T04:07:42.196462+00:00"
+      "_attAt": "2026-12-15T10:10:43.969887+00:00",
+      "_attRev": 1
     },
     {
       "title": "산림청, 사이버보안 및 개인정보보호 역량강화 나서",
@@ -2809,6 +2810,27 @@
         }
       ],
       "_attAt": "2026-12-15T09:13:55.746895+00:00"
+    },
+    {
+      "title": "K-바이오 상생협력 위해 대·중견·중소기업 원팀으로 뭉친다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793902",
+      "agency": "중소벤처기업부",
+      "agencyCode": "mss",
+      "pubDate": "2026-12-15T00:00:00+09:00",
+      "description": "게시글 저장 후, 정상적으중소벤처기업부(장관 이소영, 이하 중기부)는 12월 15일(화) 인천 송도 쉐라톤호텔에서 인천경제자유구역청(이하 인천경제청), 동반성장위원회(이하 동반위), 연세대학교, 바이오 기업 및 투자기관 등과 함께 '제약바이오 대·중견·중소벤처기업 상생협력을 위한 공동선언식'을 개최했다고 밝혔다. 이번 행사는 지난 10월 29일 국가정책조정회의에서 발표한「K-제약바이오 프론티어기업 육성 방안」의 후속 조치로 마련됐다. 대·중견기업이 보유한 연구개발·임상·생산 인프라와 기술 수요를 유망 바이오 벤처·스타트업의 혁신 역",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611281&tblKey=GMN",
+          "filename": "261215_보도자료_K-바이오_상생협력_위해_대중견_중소기업_원팀으로_뭉친다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611282&tblKey=GMN",
+          "filename": "261215_보도자료_K-바이오_상생협력_위해_대중견_중소기업_원팀으로_뭉친다.pdf"
+        }
+      ],
+      "_attAt": "2026-12-15T10:10:43.969887+00:00"
     },
     {
       "title": "더 안전한 배달, 더 편리한 택배를 위해 국민과 종사자의 목소리를 듣는다",
