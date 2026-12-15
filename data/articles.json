@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T23:00:02.787340+00:00",
-  "count": 2747,
+  "updated": "2026-12-15T23:14:58.341308+00:00",
+  "count": 2750,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -124,6 +124,74 @@
         }
       ],
       "_attAt": "2026-12-15T22:14:49.375957+00:00"
+    },
+    {
+      "title": "[보도참고] 식약처, K-푸드 수출 지원을 위한 '미국 식품첨가물 신청 가이드' 배포",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793938",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-16T00:00:00+09:00",
+      "description": "[보도참고] 식약처, K-푸드 수출 지원을 위한 '미국 식품첨가물 신청 가이드' 배포",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611427&tblKey=GMN",
+          "filename": "[26.12.16.(수) 보도참고자료] 식약처, K-푸드 수출 지원을 위한 &amp;apos;미국 식품첨가물 신청 가이드&amp;apos; 배포.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611428&tblKey=GMN",
+          "filename": "[26.12.16.(수) 보도참고자료] 식약처, K-푸드 수출 지원을 위한 &amp;apos;미국 식품첨가물 신청 가이드&amp;apos; 배포.pdf"
+        }
+      ],
+      "_attAt": "2026-12-15T23:14:47.374816+00:00"
+    },
+    {
+      "title": "식품안전담보사업, 중소 K-푸드 수출 경쟁력 높였다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793937",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-16T00:00:00+09:00",
+      "description": "식품안전담보사업, 중소 K-푸드 수출 경쟁력 높였다",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611425&tblKey=GMN",
+          "filename": "[26.12.16.(수) 보도자료] 식품안전담보사업, 중소 K-푸드 수출 경쟁력 높였다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611426&tblKey=GMN",
+          "filename": "[26.12.16.(수) 보도자료] 식품안전담보사업, 중소 K-푸드 수출 경쟁력 높였다.pdf"
+        }
+      ],
+      "_attAt": "2026-12-15T23:14:47.374816+00:00"
+    },
+    {
+      "title": "2026년 11월 고용동향",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793939",
+      "agency": "국가데이터처",
+      "agencyCode": "mods",
+      "pubDate": "2026-12-16T00:00:00+09:00",
+      "description": "[2026년 11월 고용동향]▣ 15~64세 고용률(OECD 비교기준)은 70.5%로 전년동월대비 0.3%p 상승▣ 실업률은 2.0%로 전년동월대비 0.2%p 하락 ○ 실업자는 607천명으로 전년동월대비 5만4천명(-8.1%) 감소 ○ 청년층 실업률은 4.8%로 전년동월대비 0.7%p 하락 ○ 계절조정 실업률은 2.6%로 전월대비 0.1%p 상승▣ 2026년 11월 취업자는 29,139천명으로 전년동월대비 9만 4천명(0.3%) 증가** 자세한 내용은 첨부파일을 참고하시기 바랍니다 ** (ssec2611(통합): 보도자료 본문 및 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611430&tblKey=GMN",
+          "filename": "ssec2611.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611429&tblKey=GMN",
+          "filename": "ssec2611(통합).pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611431&tblKey=GMN",
+          "filename": "ssec2611(통계표).pdf"
+        }
+      ],
+      "_attAt": "2026-12-15T23:14:47.374816+00:00"
     },
     {
       "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
@@ -1924,8 +1992,8 @@
           "filename": "(보도자료) 법무부·상장협·한국예탁원, 「2026 시범 주주총회」 공동개최 (배포즉시보도).pdf"
         }
       ],
-      "_attAt": "2026-12-15T17:14:41.769049+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-15T23:14:47.374816+00:00",
+      "_attRev": 3
     },
     {
       "title": "보건복지부, AI로 행정 혁신 이끈다, '2026 보건복지부 제1회 AI 해커톤 경진대회' 개최",
@@ -1946,8 +2014,8 @@
           "filename": "[보도참고자료] 보건복지부, AI로 행정 혁신 이끈다, ‘2026 보건복지부 제1회 AI 해커톤 경진대회’ 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-15T17:14:41.769049+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-15T23:14:47.374816+00:00",
+      "_attRev": 3
     },
     {
       "title": "차명 법인으로 수의계약 체결, 불법 이익을 취득한 지방공직자 등 59명 검거",
