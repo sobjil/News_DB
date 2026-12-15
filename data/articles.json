@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T23:14:58.341308+00:00",
-  "count": 2750,
+  "updated": "2026-12-15T23:29:51.650121+00:00",
+  "count": 2751,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -192,6 +192,27 @@
         }
       ],
       "_attAt": "2026-12-15T23:14:47.374816+00:00"
+    },
+    {
+      "title": "[보도참고] 식약처, 규제정보를 한 곳에서! 혁신제품 사전상담 통합포털(With-U HUB) 시범운영",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793940",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-16T00:00:00+09:00",
+      "description": "[보도참고] 식약처, 규제정보를 한 곳에서! 혁신제품 사전상담 통합포털(With-U HUB) 시범운영",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611433&tblKey=GMN",
+          "filename": "[26.12.16.(수) 보도참고자료] 식약처, 규제정보를 한 곳에서! 혁신제품 사전상담 통합포털(With-U HUB) 시범운영.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611434&tblKey=GMN",
+          "filename": "[26.12.16.(수) 보도참고자료] 식약처, 규제정보를 한 곳에서! 혁신제품 사전상담 통합포털(With-U HUB) 시범운영.pdf"
+        }
+      ],
+      "_attAt": "2026-12-15T23:29:44.443768+00:00"
     },
     {
       "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
@@ -2036,8 +2057,8 @@
           "filename": "261216(조간용) 수의계약 체결 불법 이익 취득 지방공직자 등 검거(반부패공공범죄).pdf"
         }
       ],
-      "_attAt": "2026-12-15T17:29:41.935983+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-15T23:29:44.443768+00:00",
+      "_attRev": 3
     },
     {
       "title": "기후부, 산업계 녹색전환 가속화 위해 현장 목소리 듣는다",
@@ -2058,8 +2079,8 @@
           "filename": "기후부 산업계 녹색전환 가속화 위해 현장 목소리 듣는다(보도자료)(탈탄소녹색 12.15).pdf"
         }
       ],
-      "_attAt": "2026-12-15T17:29:41.935983+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-15T23:29:44.443768+00:00",
+      "_attRev": 3
     },
     {
       "title": "공공부문의 입찰담합 근절을 위한 제26회 관계기관 협의회 개최",
