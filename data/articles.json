@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T08:44:08.670063+00:00",
-  "count": 2859,
+  "updated": "2026-12-15T08:59:00.405281+00:00",
+  "count": 2860,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -2710,6 +2710,27 @@
         }
       ],
       "_attAt": "2026-12-15T08:44:04.162443+00:00"
+    },
+    {
+      "title": "인공지능 기반 지역의료 대응 시스템 개발로 의료 수요 예측 및 재난 대비 강화",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793897",
+      "agency": "보건복지부",
+      "agencyCode": "mw",
+      "pubDate": "2026-12-15T00:00:00+09:00",
+      "description": "인공지능 기반 지역의료 대응 시스템 개발로 의료 수요 예측 및 재난 대비 강화- 2026년 보건의료데이터 정책심의위원회 개최-- AI 기본의료 전략 공유 및 보건의료데이터 정책 운영체계 강화 논의 - 보건복지부(장관 정은경)는 12월 15일(화) 15시 서울스퀘어에서 이형훈 보건복지부 제2차관 주재로 「2026년 보건의료데이터 정책심의위원회」를 개최하였다. 이번 위원회에서는 ①보건의료데이터 정책심의위원회 운영 계획 ②인공지능(AI) 기본의료 전략 ③AI 기반 지역의료 수요예측 및 재난대응 시스템 개발(R&D)에 대해 보고하고 논의하",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611245&tblKey=GMN",
+          "filename": "[12.15.화 위원회 종료(별도 안내) 이후] 인공지능 기반 지역의료 대응 시스템 개발로 의료 수요 예측 및 재난 대비 강화.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611246&tblKey=GMN",
+          "filename": "[12.15.화 위원회 종료(별도 안내) 이후] 인공지능 기반 지역의료 대응 시스템 개발로 의료 수요 예측 및 재난 대비 강화.pdf"
+        }
+      ],
+      "_attAt": "2026-12-15T08:58:57.485786+00:00"
     },
     {
       "title": "더 안전한 배달, 더 편리한 택배를 위해 국민과 종사자의 목소리를 듣는다",
