@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T20:59:49.534046+00:00",
-  "count": 2744,
+  "updated": "2026-12-15T21:14:55.677341+00:00",
+  "count": 2745,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,27 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "행정안전부 장관, 서울 서대문구 주택 화재 관련 긴급 지시",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793934",
+      "agency": "행정안전부",
+      "agencyCode": "mois",
+      "pubDate": "2026-12-16T00:00:00+09:00",
+      "description": "- 가용 인력 및 장비를 총동원하여 인명구조와 화재진압에 총력- 추가 인명피해 예방 및 소방대원 안전확보, 현장 주변 통제에 만전 한준호 행정안전부 장관은 오늘(12.16., 03:29경) 서울 서대문구에서 발생한 주택 화재와 관련하여, ○ 소방청, 경찰청, 서울시, 서대문구 등 관련기관은 가용인력과 장비를 총 동원하여 인명구조와 화재진압에 총력을 다해 줄 것 ○ 추가 인명피해가 발생하지 않도록 하고, 신속한 대피와 화재진압 과정에서 소방대원 안전사고가 발생하지 않도록 최선을 다해 줄 것 ○ 또한 경찰에서는 화재 현장 주변 통제에 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611411&tblKey=GMN",
+          "filename": "261216 (즉시) 행정안전부 장관 서울 서대문구 주택 화재 관련 긴급 지시(국토산업재난대응과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611412&tblKey=GMN",
+          "filename": "261216 (즉시) 행정안전부 장관 서울 서대문구 주택 화재 관련 긴급 지시(국토산업재난대응과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-15T21:14:44.643355+00:00"
+    },
     {
       "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793739",
@@ -2806,8 +2827,8 @@
           "filename": "[12.15.화 위원회 종료(별도 안내) 이후] 인공지능 기반 지역의료 대응 시스템 개발로 의료 수요 예측 및 재난 대비 강화.pdf"
         }
       ],
-      "_attAt": "2026-12-15T15:10:49.586968+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-15T21:14:44.643355+00:00",
+      "_attRev": 2
     },
     {
       "title": "한준호 신임 행정안전부 장관, 취임 첫날 겨울철 재난안전 현장 점검",
