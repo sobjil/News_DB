@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-15T05:07:51.603271+00:00",
-  "count": 2818,
+  "updated": "2026-12-15T05:23:00.804198+00:00",
+  "count": 2820,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -189,16 +189,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198610518&tblKey=GMN",
-          "filename": "[1215]문체부보도자료-2027 인스부르크 동계데플림픽 대한민국 선수단 결단식 개최.hwpx"
+          "url": "https://www.korea.kr/common/download.do?fileId=198610731&tblKey=GMN",
+          "filename": "[1215]문체부보도자료-2027 인스브루크 동계데플림픽 대한민국 선수단 결단식 개최.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198610517&tblKey=GMN",
-          "filename": "[1215]문체부보도자료-2027 인스부르크 동계데플림픽 대한민국 선수단 결단식 개최.pdf"
+          "url": "https://www.korea.kr/common/download.do?fileId=198610730&tblKey=GMN",
+          "filename": "[1215]문체부보도자료-2027 인스브루크 동계데플림픽 대한민국 선수단 결단식 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-14T23:22:48.834691+00:00"
+      "_attAt": "2026-12-15T05:22:52.694692+00:00",
+      "_attRev": 1
     },
     {
       "title": "외신이 보도한 '케이-컬처', 보는 한류에서 먹고, 사고, 여행하고, 공부하는 한류로 변모",
@@ -224,7 +225,8 @@
           "filename": "[1215]문체부 보도자료-2022~2026 케이-컬처 외신보도 분석 결과 발표.pdf"
         }
       ],
-      "_attAt": "2026-12-14T23:22:48.834691+00:00"
+      "_attAt": "2026-12-15T05:22:52.694692+00:00",
+      "_attRev": 1
     },
     {
       "title": "\"어르신들의 생활 고충, 현장에서 상담\"… '맞춤형 달리는 국민신문고', 청도군으로",
@@ -1811,6 +1813,48 @@
         }
       ],
       "_attAt": "2026-12-15T05:07:41.836989+00:00"
+    },
+    {
+      "title": "차명 법인으로 수의계약 체결, 불법 이익을 취득한 지방공직자 등 59명 검거",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793842",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-15T00:00:00+09:00",
+      "description": "차명 법인으로 수의계약 체결, 불법 이익을 취득한 지방공직자 등 59명 검거 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610980&tblKey=GMN",
+          "filename": "261216(조간용) 수의계약 체결 불법 이익 취득 지방공직자 등 검거(반부패공공범죄).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610979&tblKey=GMN",
+          "filename": "261216(조간용) 수의계약 체결 불법 이익 취득 지방공직자 등 검거(반부패공공범죄).pdf"
+        }
+      ],
+      "_attAt": "2026-12-15T05:22:52.694692+00:00"
+    },
+    {
+      "title": "기후부, 산업계 녹색전환 가속화 위해 현장 목소리 듣는다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793841",
+      "agency": "기후에너지환경부",
+      "agencyCode": "mcee",
+      "pubDate": "2026-12-15T00:00:00+09:00",
+      "description": "▷ 기후부-대한상공회의소, 2026년 하반기 기업 기후·에너지·환경정책협의회 개최기후에너지환경부(장관 김성환)와 대한상공회의소(회장 최태원)는 12월 15일 오후 대한상공회의소(서울 중구 소재)에서 '2026년 하반기 기업 기후·에너지·환경정책협의회'를 개최하고, 산업계의 탈탄소 애로사항과 정책 지원과제를 함께 논의한다.'기업 기후·에너지·환경정책협의회'는 정부와 기업 간 원활한 소통과 협력을 도모하고 기업 관련 기후·에너지·환경 분야 불합리한 규제 및 애로사항을 발굴하고 개선하기 위해 1998년부터 28년째 운영되고 있는 소통 창",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610977&tblKey=GMN",
+          "filename": "기후부 산업계 녹색전환 가속화 위해 현장 목소리 듣는다(보도자료)(탈탄소녹색 12.15).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198610978&tblKey=GMN",
+          "filename": "기후부 산업계 녹색전환 가속화 위해 현장 목소리 듣는다(보도자료)(탈탄소녹색 12.15).pdf"
+        }
+      ],
+      "_attAt": "2026-12-15T05:22:52.694692+00:00"
     },
     {
       "title": "더 안전한 배달, 더 편리한 택배를 위해 국민과 종사자의 목소리를 듣는다",
