@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T07:24:11.242429+00:00",
-  "count": 2868,
+  "updated": "2026-12-16T07:38:49.001463+00:00",
+  "count": 2869,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1081,7 +1081,8 @@
           "filename": "261216 석간 (보도) 대한민국의 기술 주권을 이끌 국가전략기술, 민·관이 함께 미래를 그리다(1).pdf"
         }
       ],
-      "_attAt": "2026-12-16T01:37:42.936127+00:00"
+      "_attAt": "2026-12-16T07:38:43.550093+00:00",
+      "_attRev": 1
     },
     {
       "title": "지식재산 분쟁, 예방부터 피해구제까지 정부지원 강화",
@@ -1093,16 +1094,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198611639&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611811&tblKey=GMN",
           "filename": "428 [지식재산처] 지식재산 분쟁, 예방부터 피해구제까지 정부지원 강화.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198611640&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611812&tblKey=GMN",
           "filename": "428 [지식재산처] 지식재산 분쟁, 예방부터 피해구제까지 정부지원 강화.pdf"
         }
       ],
-      "_attAt": "2026-12-16T01:37:42.936127+00:00"
+      "_attAt": "2026-12-16T07:38:43.550093+00:00",
+      "_attRev": 1
     },
     {
       "title": "전력반도체분야 강한 특허 창출을 위한 소통의 장 마련",
@@ -2709,6 +2711,27 @@
         }
       ],
       "_attAt": "2026-12-16T07:23:48.549117+00:00"
+    },
+    {
+      "title": "경찰청, 2026년 으뜸 협력단체 시상식 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794090",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-16T00:00:00+09:00",
+      "description": "경찰청, 2026년 으뜸 협력단체 시상식 개최 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198612073&tblKey=GMN",
+          "filename": "261216(1500) 경찰청, 2026년 으뜸 협력단체 시상식 개최(교통안전).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198612072&tblKey=GMN",
+          "filename": "261216(1500) 경찰청, 2026년 으뜸 협력단체 시상식 개최(교통안전).pdf"
+        }
+      ],
+      "_attAt": "2026-12-16T07:38:43.550093+00:00"
     },
     {
       "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
