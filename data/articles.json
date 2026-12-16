@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T21:09:06.493921+00:00",
-  "count": 2785,
+  "updated": "2026-12-16T21:23:45.880232+00:00",
+  "count": 2786,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -82,6 +82,27 @@
         }
       ],
       "_attAt": "2026-12-16T21:08:48.468874+00:00"
+    },
+    {
+      "title": "파도가 밀려오면 모래 속으로 '쏙'… 제주 바닷가서 두더지게 국내 첫 발견",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794157",
+      "agency": "기후에너지환경부",
+      "agencyCode": "mcee",
+      "pubDate": "2026-12-17T00:00:00+09:00",
+      "description": "▷ 열대·아열대 연안에 분포하는 갑각류… 국내 생물다양성 정보 새롭게 확보기후에너지환경부 소속 국립생물자원관(관장 유호)은 제주도 서귀포시 바닷가에서 국내에 기록된 적이 없는 두더지게(가칭)를 처음 발견했다고 밝혔다.국립생물자원관 연구진은 올해 7월 '아열대성 동물의 한반도 유입 현황 조사' 과정에서 제주도 서귀포시 안덕면 해안에서 해당 미기록종을 채집했으며, 이후 외부 형태적 특징과 유전자 분석을 통해 두더지게임을 확인했다.두더지게(Hippa truncatifrons, 히파 트룬카티프론스)는 열대 및 아열대 바닷가에 사는 갑각류로",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198612446&tblKey=GMN",
+          "filename": "파도가 밀려오면 모래 속으로 ‘쏙’… 제주 바닷가서 두더지게 국내 첫 발견(보도자료)(자원관 12.17).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198612447&tblKey=GMN",
+          "filename": "파도가 밀려오면 모래 속으로 ‘쏙’… 제주 바닷가서 두더지게 국내 첫 발견(보도자료)(자원관 12.17).pdf"
+        }
+      ],
+      "_attAt": "2026-12-16T21:23:42.324387+00:00"
     },
     {
       "title": "행정안전부 장관, 서울 서대문구 주택 화재 관련 긴급 지시",
