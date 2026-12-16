@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T00:37:49.372968+00:00",
-  "count": 2768,
+  "updated": "2026-12-16T00:52:55.300224+00:00",
+  "count": 2772,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -575,6 +575,85 @@
         }
       ],
       "_attAt": "2026-12-16T00:37:41.977864+00:00"
+    },
+    {
+      "title": "북부지방산림청, 트리플래닛과 공동산림사업 성과보고회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793965",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-12-16T00:00:00+09:00",
+      "description": "북부지방산림청, 트리플래닛과 공동산림사업 성과보고회 개최- 기후위기 대응을 위한 속성 활엽수 조림 1년차 성과 공유 및 국유림 확대 방안 논의 - 북부지방산림청(청장 송준호)은 12월 15일 트리플래닛과 함께 '속성 경제 활엽수 기반 공동산림사업 성과보고회'를 개최했다고 밝혔다. 이번 보고회는 경기도 화성시 국유림에서 공동산림사업으로 추진한 속성 활엽수 조림 1년 차 성과를 공유하고, 향후 사업의 발전 방향을 모색하기 위해 마련됐다. 앞서 북부지방산림청은 기후위기 대응을 위해 올해 6월 산림기술 혁신 선도기업 트리플래닛과 함께 화성",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611508&tblKey=GMN",
+          "filename": "(북부지방산림청) 북부지방산림청, 트리플래닛과 공동산림사업 성과보고회 개최.hwpx"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611507&tblKey=GMN",
+          "filename": "(북부지방산림청) 북부지방산림청, 트리플래닛과 공동산림사업 성과보고회 개최.hwp"
+        }
+      ],
+      "_attAt": "2026-12-16T00:52:42.791657+00:00"
+    },
+    {
+      "title": "국방부장관, 존 햄리 美 CSIS 명예소장 접견",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793961",
+      "agency": "국방부",
+      "agencyCode": "mnd",
+      "pubDate": "2026-12-16T00:00:00+09:00",
+      "description": "국방부장관, 존 햄리 美 CSIS 명예소장 접견□ 강신철 국방부장관은 현지시각 12월 14일(월) 오후 미국 워싱턴에서 존 햄리(John J. Hamre) 美 CSIS 명예소장을 접견하고, 주요 동맹 현안에 대해 의견을 교환하였습니다.□ 강신철 장관은 한미동맹이 그간의 발전을 바탕으로 새롭게 도약할 필요성을 강조하고, 안정적인 동맹정책 추진을 위해 美 조야에서 동맹에 대한 지지가 더욱 확고해질 수 있도록 노력해주기를 당부하였습니다.□ 강신철 장관과 존 햄리 명예소장은 전작권 전환, 핵추진잠수함 건조, 조선·MRO 협력 등 주요 동맹",
+      "attachments": [
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611488&tblKey=GMN",
+          "filename": "261216_[국방부 보도자료] 국방부장관 존 햄리 美 CSIS 명예소장 접견_게시.pdf"
+        }
+      ],
+      "_attAt": "2026-12-16T00:52:42.791657+00:00"
+    },
+    {
+      "title": "[참고] 한-이집트 항공 운수권 확대, 직항 재개 기반 마련",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793963",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-16T00:00:00+09:00",
+      "description": "[참고] 한-이집트 항공 운수권 확대, 직항 재개 기반 마련 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611492&tblKey=GMN",
+          "filename": "261216(참고) 한-이집트 항공 운수권 확대, 직항 재개 기반 마련(국제항공과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611493&tblKey=GMN",
+          "filename": "261216(참고) 한-이집트 항공 운수권 확대, 직항 재개 기반 마련(국제항공과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-16T00:52:42.791657+00:00"
+    },
+    {
+      "title": "국제입찰 대상금액 변경 고시",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156793962",
+      "agency": "재정경제부",
+      "agencyCode": "moef",
+      "pubDate": "2026-12-16T00:00:00+09:00",
+      "description": "재정경제부는 공공계약에서의 국제입찰 대상금액을 변경고시하였습니다. 이는 세계무역기구(WTO) 정부조달협정 등에 따라 국제입찰 대상이 되는 금액기준의 원화환산액을 변경고시한 것으로, '27년부터 '28년까지 공공계약 입찰시 적용될 예정입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다. 문의. 재정경제부 조달계약정책관 계약정책과 최지원 (044-215-5213)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611491&tblKey=GMN",
+          "filename": "[보도자료] 국제입찰 대상금액 변경 고시.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611490&tblKey=GMN",
+          "filename": "[보도자료] 국제입찰 대상금액 변경 고시.pdf"
+        }
+      ],
+      "_attAt": "2026-12-16T00:52:42.791657+00:00"
     },
     {
       "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
@@ -2759,8 +2838,8 @@
           "filename": "(농산업혁신정책관-농산업수출진흥과) 위기 속 빛난 K-농기자재…수출시장 개척으로 성과 거둔 우수기업 시상(12. 15. 15시 30분부터).pdf"
         }
       ],
-      "_attAt": "2026-12-15T18:44:48.067041+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-16T00:52:42.791657+00:00",
+      "_attRev": 3
     },
     {
       "title": "우리 가게, 얼마나 스마트할까? 중기부, 소상공인 맞춤형 디지털 수준진단 서비스 개시",
@@ -2781,8 +2860,8 @@
           "filename": "261215_보도자료_우리가게,_얼마나_스마트할까_디지털_수준진_단서비스_개시.pdf"
         }
       ],
-      "_attAt": "2026-12-15T18:44:48.067041+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-16T00:52:42.791657+00:00",
+      "_attRev": 3
     },
     {
       "title": "외교안보 4개 국책연구기관 한자리에... 국가안보전략의 좌표와 과제 공동 제시",
@@ -2808,8 +2887,8 @@
           "filename": "외교안보 4개 국책연구기관 학술회의_웹자보.pdf"
         }
       ],
-      "_attAt": "2026-12-15T18:44:48.067041+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-16T00:52:42.791657+00:00",
+      "_attRev": 3
     },
     {
       "title": "잠든 공유재산 깨워 예산 아끼고 주민 시설 늘렸다... 우수 지방정부 35곳 시상",
