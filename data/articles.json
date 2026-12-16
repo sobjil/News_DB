@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-16T04:38:58.299871+00:00",
-  "count": 2833,
+  "updated": "2026-12-16T04:53:48.232657+00:00",
+  "count": 2834,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1938,6 +1938,27 @@
         }
       ],
       "_attAt": "2026-12-16T04:38:50.280779+00:00"
+    },
+    {
+      "title": "[차관동정] 정의경 제2차관, \"모빌리티 상용화 골든타임... 민관 원팀으로 국민 체감 성과 앞당긴다\"",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794037",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-16T00:00:00+09:00",
+      "description": "[차관동정] 정의경 제2차관, \"모빌리티 상용화 골든타임... 민관 원팀으로 국민 체감 성과 앞당긴다\" 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611837&tblKey=GMN",
+          "filename": "261216(동정) 정의경 2차관, 모빌리티 상용화 골든타임 민관 원팀으로 국민 체감 성과 앞당긴다(모빌리티총괄과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198611838&tblKey=GMN",
+          "filename": "261216(동정) 정의경 2차관, 모빌리티 상용화 골든타임 민관 원팀으로 국민 체감 성과 앞당긴다(모빌리티총괄과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-16T04:53:43.431039+00:00"
     },
     {
       "title": "2026 정부 초청 외국인 장학생 송년의 밤 개최",
@@ -4793,8 +4814,8 @@
           "filename": "261215_보도자료_중기부_장관,_스타트업_업계_주최_청년창업가_타운홀_미팅_참석.pdf"
         }
       ],
-      "_attAt": "2026-12-15T22:44:44.553033+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-16T04:53:43.431039+00:00",
+      "_attRev": 3
     },
     {
       "title": "더 안전한 배달, 더 편리한 택배를 위해 국민과 종사자의 목소리를 듣는다",
