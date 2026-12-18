@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T00:38:06.394258+00:00",
-  "count": 2844,
+  "updated": "2026-12-18T00:53:03.854028+00:00",
+  "count": 2846,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -754,6 +754,58 @@
         }
       ],
       "_attAt": "2026-12-18T00:37:55.828820+00:00"
+    },
+    {
+      "title": "AI 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794409",
+      "agency": "개인정보보호위원회",
+      "agencyCode": "pipc",
+      "pubDate": "2026-12-18T00:00:00+09:00",
+      "description": "AI 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환 - 관계부처 합동 「선제적·회복력 중심 사이버보안·개인정보보호 종합대책」 발표- AI 공격에 AI로 대응, 정기점검에서 상시 위험관리로 전환- 해킹에도 대규모 개인정보 유출과 피해 확산을 막는 능동방어 체계 구축- 유출정보 불법 거래 차단부터 국민 피해 회복까지 원스톱 지원- 기관장·CEO와 소관부처의 책임 강화, 기업의 자발적 예방투자 촉진 우선, 공공기관과 민간기업이 스스로 불필요한 계정과 접근권한, 미사용 웹사이트·API 등 방치된 정보",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198613585&tblKey=GMN",
+          "filename": "(배포용) 사이버보안.개인정보보호 종합대책.hwpx"
+        },
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198613587&tblKey=GMN",
+          "filename": "[261218 9시30분보도] 국가 사이버보안·개인정보 보호체계를 상시 예방 능동 방어 중심으로 전환(관계부처합동).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198613586&tblKey=GMN",
+          "filename": "(배포용) 사이버보안.개인정보보호 종합대책.pdf"
+        }
+      ],
+      "_attAt": "2026-12-18T00:52:59.038905+00:00"
+    },
+    {
+      "title": "엘니뇨 정점에 한-페루 손잡았다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794408",
+      "agency": "기상청",
+      "agencyCode": "kma",
+      "pubDate": "2026-12-18T00:00:00+09:00",
+      "description": "엘니뇨 정점에 한-페루 손잡았다 관련 내용입니다. 자세한 사항은 붙임파일 (20261218_보도자료_엘니뇨 정점에 한-페루 손잡았다.hwpx)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198613582&tblKey=GMN",
+          "filename": "20261218_보도자료_엘니뇨 정점에 한-페루 손잡았다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198613584&tblKey=GMN",
+          "filename": "20261218_보도자료_엘니뇨 정점에 한-페루 손잡았다.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198613583&tblKey=GMN",
+          "filename": "20261218_보도자료_엘니뇨 정점에 한-페루 손잡았다.hwp"
+        }
+      ],
+      "_attAt": "2026-12-18T00:52:59.038905+00:00"
     },
     {
       "title": "누구나, 어디서나, 편안하게 이동하는 대한민국, 국민과 함께 만들어 갑니다",
