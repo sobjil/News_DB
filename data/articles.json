@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T04:45:07.565900+00:00",
-  "count": 2888,
+  "updated": "2026-12-18T04:59:51.045973+00:00",
+  "count": 2889,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1705,6 +1705,27 @@
         }
       ],
       "_attAt": "2026-12-18T04:44:47.725769+00:00"
+    },
+    {
+      "title": "관세청 11월의 마약단속왕에 서이주 주무관 선정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794477",
+      "agency": "관세청",
+      "agencyCode": "customs",
+      "pubDate": "2026-12-18T00:00:00+09:00",
+      "description": "관세청 11월의 마약단속왕에 서이주 주무관 선정빅데이터 기반 위험정보 확장분석으로 총 5건, 7.4kg 상당의 마약밀수 차단 공항만과 내륙 물류거점을 연계한 마약밀수 2차 저지선 실효성 입증 관세청은 2026년 '11월의 마약단속왕'에 인천공항세관 서이주 주무관을 선정해 시상했다고 밝혔다. 이번달 마약단속왕으로 선정된 서이주 주무관은 국내·외 마약 적발사례 등을 다각도로 분석하여 새로운 반입 위험요소를 발굴하고, 이를 국제우편 2차 저지선의 우범화물 선별 및 검사에 적극 활용함으로써 마약류 총 5건, 약 7.4kg을 적발한 공로로 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198613984&tblKey=GMN",
+          "filename": "261218 관세청 11월의 마약단속왕에 서이주 주무관 선정.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198613985&tblKey=GMN",
+          "filename": "261218 관세청 11월의 마약단속왕에 서이주 주무관 선정.pdf"
+        }
+      ],
+      "_attAt": "2026-12-18T04:59:47.469214+00:00"
     },
     {
       "title": "누구나, 어디서나, 편안하게 이동하는 대한민국, 국민과 함께 만들어 갑니다",
