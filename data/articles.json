@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T06:44:52.279858+00:00",
-  "count": 2909,
+  "updated": "2026-12-18T07:00:04.450615+00:00",
+  "count": 2910,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -798,21 +798,22 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198613585&tblKey=GMN",
-          "filename": "(배포용) 사이버보안.개인정보보호 종합대책.hwpx"
+          "url": "https://www.korea.kr/common/download.do?fileId=198613788&tblKey=GMN",
+          "filename": "[261218 9시 30분 보도] AI 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환(관계부처합동).hwpx"
         },
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198613587&tblKey=GMN",
-          "filename": "[261218 9시30분보도] 국가 사이버보안·개인정보 보호체계를 상시 예방 능동 방어 중심으로 전환(관계부처합동).hwpx"
+          "url": "https://www.korea.kr/common/download.do?fileId=198613790&tblKey=GMN",
+          "filename": "사이버보안·개인정보보호 종합대책.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198613586&tblKey=GMN",
-          "filename": "(배포용) 사이버보안.개인정보보호 종합대책.pdf"
+          "url": "https://www.korea.kr/common/download.do?fileId=198613789&tblKey=GMN",
+          "filename": "[261218 9시 30분 보도] AI 시대에 맞춰 국가 사이버보안·개인정보 보호체계를 상시 예방, 능동 방어 중심으로 전환(관계부처합동).pdf"
         }
       ],
-      "_attAt": "2026-12-18T00:52:59.038905+00:00"
+      "_attAt": "2026-12-18T06:59:57.038640+00:00",
+      "_attRev": 1
     },
     {
       "title": "엘니뇨 정점에 한-페루 손잡았다",
@@ -824,21 +825,22 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198613582&tblKey=GMN",
-          "filename": "20261218_보도자료_엘니뇨 정점에 한-페루 손잡았다.hwpx"
+          "url": "https://www.korea.kr/common/download.do?fileId=198613701&tblKey=GMN",
+          "filename": "20261218_보도자료_엘니뇨 정점에 한-페루 손잡았다_.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198613584&tblKey=GMN",
-          "filename": "20261218_보도자료_엘니뇨 정점에 한-페루 손잡았다.pdf"
+          "url": "https://www.korea.kr/common/download.do?fileId=198613703&tblKey=GMN",
+          "filename": "20261218_보도자료_엘니뇨 정점에 한-페루 손잡았다_.pdf"
         },
         {
           "ext": "hwp",
-          "url": "https://www.korea.kr/common/download.do?fileId=198613583&tblKey=GMN",
-          "filename": "20261218_보도자료_엘니뇨 정점에 한-페루 손잡았다.hwp"
+          "url": "https://www.korea.kr/common/download.do?fileId=198613702&tblKey=GMN",
+          "filename": "20261218_보도자료_엘니뇨 정점에 한-페루 손잡았다_.hwp"
         }
       ],
-      "_attAt": "2026-12-18T00:52:59.038905+00:00"
+      "_attAt": "2026-12-18T06:59:57.038640+00:00",
+      "_attRev": 1
     },
     {
       "title": "보훈부, 2026년 히어로즈 패밀리 성과공유회 개최",
@@ -2171,6 +2173,27 @@
         }
       ],
       "_attAt": "2026-12-18T06:30:05.779446+00:00"
+    },
+    {
+      "title": "[차관동정] 정의경 제2차관, 주한 바레인 대사 면담",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794513",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-18T00:00:00+09:00",
+      "description": "[차관동정] 정의경 제2차관, 주한 바레인 대사 면담 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614158&tblKey=GMN",
+          "filename": "261218(동정) 정의경 제2차관 주한 바레인 대사 면담(해외건설지원과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614159&tblKey=GMN",
+          "filename": "261218(동정) 정의경 제2차관 주한 바레인 대사 면담(해외건설지원과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-18T06:59:57.038640+00:00"
     },
     {
       "title": "누구나, 어디서나, 편안하게 이동하는 대한민국, 국민과 함께 만들어 갑니다",
