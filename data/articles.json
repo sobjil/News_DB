@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T12:00:05.567579+00:00",
-  "count": 2936,
+  "updated": "2026-12-18T12:14:50.722006+00:00",
+  "count": 2937,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -2779,6 +2779,32 @@
         }
       ],
       "_attAt": "2026-12-18T09:29:46.323986+00:00"
+    },
+    {
+      "title": "제15차 한-국제원자력기구(IAEA) 고위급 정책협의회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794558",
+      "agency": "외교부",
+      "agencyCode": "mofa",
+      "pubDate": "2026-12-18T00:00:00+09:00",
+      "description": "최원석 외교부 국제기구·원자력국장은 12.18.(금) 오스트리아 비엔나 국제원자력기구(IAEA) 본부에서 마시모 아파로(Massimo Aparo) IAEA 안전조치 사무차장과 제15차 한-IAEA 고위급 정책협의회(ROK-IAEA High-level Policy Consultation)를 개최하였다. 한-IAEA 고위급 정책협의회는 IAEA의 핵심 업무 영역인 안전조치 관련 주요 현안을 점검하고, 양측 간 협력 확대 방안을 모색하기 위해 2013년부터 매년 개최되어 온 고위급 소통 채널이다. ※ 안전조치(Safeguards) : 원",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614448&tblKey=GMN",
+          "filename": "[26-1069](보도자료) 제15차 한-국제원자력기구(IAEA) 고위급 정책협의회 개최 결과.hwpx"
+        },
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614453&tblKey=GMN",
+          "filename": "(보도자료 첨부) 국제원자력기구(IAEA) 약황(2026.12).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614449&tblKey=GMN",
+          "filename": "[26-1069](보도자료) 제15차 한-국제원자력기구(IAEA) 고위급 정책협의회 개최 결과.pdf"
+        }
+      ],
+      "_attAt": "2026-12-18T12:14:47.253184+00:00"
     },
     {
       "title": "누구나, 어디서나, 편안하게 이동하는 대한민국, 국민과 함께 만들어 갑니다",
