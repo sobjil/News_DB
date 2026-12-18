@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-18T08:00:10.778907+00:00",
-  "count": 2926,
+  "updated": "2026-12-18T08:14:51.625435+00:00",
+  "count": 2928,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -2502,7 +2502,7 @@
       "_attAt": "2026-12-18T07:44:47.544259+00:00"
     },
     {
-      "title": "난민정책, 현장의 목소리를 듣다.",
+      "title": "법무부, 주한 아세안 대사단과 인적교류 협력 강화",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794532",
       "agency": "법무부",
       "agencyCode": "moj",
@@ -2531,6 +2531,43 @@
         }
       ],
       "_attAt": "2026-12-18T08:00:06.419859+00:00"
+    },
+    {
+      "title": "[참고] 위례과천선·CTX 민자철도사업 추진 본격화",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794535",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-18T00:00:00+09:00",
+      "description": "[참고] 위례과천선·CTX 민자철도사업 추진 본격화 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614270&tblKey=GMN",
+          "filename": "261218(참고) 위례과천선_CTX 민자철도사업 추진 본격화(철도투자개발과 등).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614271&tblKey=GMN",
+          "filename": "261218(참고) 위례과천선_CTX 민자철도사업 추진 본격화(철도투자개발과 등).pdf"
+        }
+      ],
+      "_attAt": "2026-12-18T08:14:47.361839+00:00"
+    },
+    {
+      "title": "(참고자료)한일 간 자원안보·공급망 강화 협력 본격화",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794536",
+      "agency": "산업통상부",
+      "agencyCode": "motir",
+      "pubDate": "2026-12-18T00:00:00+09:00",
+      "description": "한일 간 자원안보·공급망 강화 협력 본격화- 김정관 장관, 日 경제산업성 대신과 올해 세 번째 한일 산업통상 장관회의- 산업통상부 - 日 경제산업성 간 「LNG 수급 MoC(협력각서)」 체결 산업통상부(이하 산업부) 김정관 장관은 12. 18(금) 도쿄에서 아카자와 료세이 일본 경제산업성(이하 경산성) 대신(장관)과 한일 산업통상 장관회의를 개최하였다. 이는 올해 세 번째 개최되는 산업부·경산성 간 장관회의*로, 지난 한·일 정상 간 셔틀외교(5.19, 안동) 합의 사항의 후속 조치를 점검하고 향후 협력 방안을 논의하였다. * (1",
+      "attachments": [
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614272&tblKey=GMN",
+          "filename": "(참고자료, 18일(금) 15시엠바고)동북아통상과, 한일간 자원안보 공급망 강화 협력 본격화.pdf"
+        }
+      ],
+      "_attAt": "2026-12-18T08:14:47.361839+00:00"
     },
     {
       "title": "누구나, 어디서나, 편안하게 이동하는 대한민국, 국민과 함께 만들어 갑니다",
