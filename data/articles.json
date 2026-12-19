@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-19T05:44:46.289599+00:00",
-  "count": 2822,
+  "updated": "2026-12-19T05:59:50.441725+00:00",
+  "count": 2823,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -83,6 +83,27 @@
       ],
       "_attAt": "2026-12-19T05:00:05.784213+00:00",
       "_attRev": 1
+    },
+    {
+      "title": "행정안전부 장관, 대전 대덕구 숙박시설 화재 관련 긴급 지시",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794572",
+      "agency": "행정안전부",
+      "agencyCode": "mois",
+      "pubDate": "2026-12-19T00:00:00+09:00",
+      "description": "- 추가 인명피해 수색 및 피해자 지원에 만전한준호 행정안전부 장관은 오늘(12.19., 08:28경) 대전 대덕구에서 발생한 숙박시설 화재와 관련하여 아래와 같이 긴급 지시했다, ○ 소방청, 경찰청, 대전시, 대덕구 등 관련기관은 가용인력과 장비를 총 동원하여 추가 인명수색 및 피해자 지원에 최선을 다해줄 것 ○ 추가 인명수색 과정에서 소방대원 안전사고가 발생하지 않도록 만전을 기할 것 ○ 지방정부는 경찰, 소방 등 관계기관과 긴밀히 협조하여 현장 주변을 철저히 통제하고, 주민들의 안전 확보에 만전을 기할 것 *담당자: 보건사회재",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614593&tblKey=GMN",
+          "filename": "261219 (즉시) 행정안전부 장관 대전 대덕구 숙박시설 화재 관련 긴급 지시(보건사회재난대응과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614592&tblKey=GMN",
+          "filename": "261219 (즉시) 행정안전부 장관 대전 대덕구 숙박시설 화재 관련 긴급 지시(보건사회재난대응과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-19T05:59:46.960279+00:00"
     },
     {
       "title": "가덕도신공항 내년 본공사 착공 준비, 관계기관 협력체계 강화한다",
