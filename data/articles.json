@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T20:50:49.036931+00:00",
-  "count": 2737,
+  "updated": "2026-12-20T21:05:48.580051+00:00",
+  "count": 2738,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,27 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "공간정보산업, 데이터·SW 날개 달고 '내실 성장'",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794616",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "공간정보산업, 데이터·SW 날개 달고 '내실 성장' 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614966&tblKey=GMN",
+          "filename": "261221(석간) 공간정보산업 데이터·SW 날개 달고 ‘내실 성장’(공간정보진흥과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614967&tblKey=GMN",
+          "filename": "261221(석간) 공간정보산업 데이터·SW 날개 달고 ‘내실 성장’(공간정보진흥과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-20T21:05:45.283796+00:00"
+    },
     {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794575",
