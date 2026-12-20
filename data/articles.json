@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T22:50:48.237019+00:00",
-  "count": 2739,
+  "updated": "2026-12-20T23:05:48.866616+00:00",
+  "count": 2740,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -103,6 +103,27 @@
         }
       ],
       "_attAt": "2026-12-20T21:20:46.273657+00:00"
+    },
+    {
+      "title": "중기부 직원들, 자율주행체험(FSD) 이어 AI안경 직접 써 본다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794618",
+      "agency": "중소벤처기업부",
+      "agencyCode": "mss",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "중소벤처기업부(장관 이소영, 이하 중기부)는 지난 11월 자율주행자동차 (FSD)체험에 이어 12월에는 인공지능(이하 AI) 안경을 두 번째 혁신기술 체험 주제로 선정하고, 직원들이 직접 착용해 보는 프로그램을 운영한다고 밝혔다. 이번 체험은 벤처·스타트업 육성 정책을 담당하는 직원들이 빠르게 변화하는 기술을 직접 경험해 보자는 이소영 장관의 제안으로 시작되었으며, 직원들이 사용자의 관점에서 혁신기술의 쓰임새와 한계를 살펴볼 수 있도록 마련되었다. 「AI 안경 체험교육」개요 · 기 간 : 2026. 12. 21.(월) ~ 2027.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614976&tblKey=GMN",
+          "filename": "261220_보도자료_중기부_직원들__자율주행체험(FSD)_이어_AI_안경_직접_써_본다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614977&tblKey=GMN",
+          "filename": "261220_보도자료_중기부_직원들__자율주행체험(FSD)_이어_AI_안경_직접_써_본다.pdf"
+        }
+      ],
+      "_attAt": "2026-12-20T23:05:45.430070+00:00"
     },
     {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
