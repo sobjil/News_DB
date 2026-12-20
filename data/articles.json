@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T23:05:48.866616+00:00",
-  "count": 2740,
+  "updated": "2026-12-20T23:20:52.079324+00:00",
+  "count": 2741,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -124,6 +124,27 @@
         }
       ],
       "_attAt": "2026-12-20T23:05:45.430070+00:00"
+    },
+    {
+      "title": "\"광화문 공간, 여러분의 생각을 듣고 싶습니다\"",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794619",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "\"광화문 공간, 여러분의 생각을 듣고 싶습니다\" 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1221]문체부보도자료-광화문 공간에 대한 국민 의견 수렴.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614979&tblKey=GMN",
+          "filename": "[1221]문체부보도자료-광화문 공간에 대한 국민 의견 수렴.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614978&tblKey=GMN",
+          "filename": "[1221]문체부보도자료-광화문 공간에 대한 국민 의견 수렴.pdf"
+        }
+      ],
+      "_attAt": "2026-12-20T23:20:48.404769+00:00"
     },
     {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
