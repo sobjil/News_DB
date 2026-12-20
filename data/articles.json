@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-20T00:59:47.602053+00:00",
-  "count": 2730,
+  "updated": "2026-12-20T01:14:49.966846+00:00",
+  "count": 2731,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,27 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794575",
+      "agency": "국가보훈부",
+      "agencyCode": "mpva",
+      "pubDate": "2026-12-20T00:00:00+09:00",
+      "description": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614786&tblKey=GMN",
+          "filename": "261220 보도자료(2026 유엔참전국 글로벌 아카데미 성과발표회 대운초 최우수상 수상)최종.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614787&tblKey=GMN",
+          "filename": "261220 보도자료(2026 유엔참전국 글로벌 아카데미 성과발표회 대운초 최우수상 수상)최종.pdf"
+        }
+      ],
+      "_attAt": "2026-12-20T01:14:46.334266+00:00"
+    },
     {
       "title": "국방부, 일 국가안전보장전략 독도 영유권 기술 관련 항의",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794559",
