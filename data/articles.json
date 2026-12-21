@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T08:37:59.786391+00:00",
-  "count": 2851,
+  "updated": "2026-12-21T08:52:50.905918+00:00",
+  "count": 2852,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1314,16 +1314,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615224&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615252&tblKey=GMN",
           "filename": "[보도자료]국립수목원 ‘우리의 정원식물’ 12월은 겨울 정원에 맺힌 검은 진주 ‘섬쥐똥나무’.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615225&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615253&tblKey=GMN",
           "filename": "[보도자료]국립수목원 ‘우리의 정원식물’ 12월은 겨울 정원에 맺힌 검은 진주 ‘섬쥐똥나무’.pdf"
         }
       ],
-      "_attAt": "2026-12-21T02:50:44.973727+00:00"
+      "_attAt": "2026-12-21T08:52:45.627210+00:00",
+      "_attRev": 1
     },
     {
       "title": "해약환급금 미지급 선불식 할부거래업자 제재",
@@ -2347,6 +2348,22 @@
         }
       ],
       "_attAt": "2026-12-21T08:37:48.773401+00:00"
+    },
+    {
+      "title": "중부지방산림청, 소나무재선충병 방제 현장점검",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794776",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "중부지방산림청(청장 도재영)은 충청권 소나무재선충병 피해 확산을 차단하고 방제사업의 적기 추진을 위해 21일 충북 진천군 초평면 용정리 산21-4번지 일원에서 방제사업장 현장점검을 실시했다고 밝혔다. 중부지방산림청은 감염목의 방제효과 제고를 위해 단목벌채가 아닌 소구역모두베기를 적용하고, 예방나무주사 등 선제적 방제를 통해 피해 확산을 차단하는 데 방제 역량을 집중하고 있다. 이날 도재영 청장은 충주국유림관리소 관계자들과 함께 방제사업 추진상황, 방제작업의 적정성 및 사업장 안전관리 실태 등을 점검하고, 철저한 현장관리와 연내 사업",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615596&tblKey=GMN",
+          "filename": "(보도자료) 261221 중부지방산림청, 소나무재선충병 방제 현장점검.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-21T08:52:45.627210+00:00"
     },
     {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
