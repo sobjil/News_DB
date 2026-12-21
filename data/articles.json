@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T22:07:46.799950+00:00",
-  "count": 2811,
+  "updated": "2026-12-21T22:22:48.653210+00:00",
+  "count": 2812,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -156,6 +156,27 @@
         }
       ],
       "_attAt": "2026-12-21T21:22:58.495706+00:00"
+    },
+    {
+      "title": "[보도참고] 개인용혈당측정시스템 부적합 제품 회수",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794819",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-22T00:00:00+09:00",
+      "description": "[보도참고] 개인용혈당측정시스템 부적합 제품 회수",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615799&tblKey=GMN",
+          "filename": "[26.12.21.(월) 보도참고자료] 개인용혈당측정시스템 부적합 제품 회수.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615800&tblKey=GMN",
+          "filename": "[26.12.21.(월) 보도참고자료] 개인용혈당측정시스템 부적합 제품 회수.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T22:22:44.598394+00:00"
     },
     {
       "title": "공간정보산업, 데이터·SW 날개 달고 '내실 성장'",
