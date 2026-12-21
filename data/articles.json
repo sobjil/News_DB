@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T02:50:48.806317+00:00",
-  "count": 2802,
+  "updated": "2026-12-21T03:05:53.575697+00:00",
+  "count": 2805,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -81,7 +81,8 @@
           "filename": "261221(석간) 공간정보산업 데이터·SW 날개 달고 ‘내실 성장’(공간정보진흥과).pdf"
         }
       ],
-      "_attAt": "2026-12-20T21:05:45.283796+00:00"
+      "_attAt": "2026-12-21T03:05:46.416516+00:00",
+      "_attRev": 1
     },
     {
       "title": "버려지는 플라스틱을 고품질 원료로… 순환경제 규제특례 참여기업 모집",
@@ -1257,6 +1258,69 @@
         }
       ],
       "_attAt": "2026-12-21T02:50:44.973727+00:00"
+    },
+    {
+      "title": "해약환급금 미지급 선불식 할부거래업자 제재",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794699",
+      "agency": "공정거래위원회",
+      "agencyCode": "ftc",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "해약환급금 미지급 선불식 할부거래업자 제재- ㈜조흥에 대해 시정명령 및 과태료 부과 결정 -공정거래위원회(위원장 주병기, 이하 '공정위')는 소비자들에게 해약 환급금을 미지급하여 할부거래에 관한 법률(이하 '법')을 위반한 상조업체 ㈜조흥에게 해약환급금 및 지연배상금 지급명령, 행위금지명령과 함께 과태료 5백만 원을 부과하기로 결정하였다. ㈜조흥은 2025. 1. 7. ⁓ 3. 26. 기간동안 선불식 할부거래 계약 해제를 요청받은 3건에 대하여 해약환급금 총 2,744천원을 미지급하였다. 소비자 등으로부터 계약 해제 요청을 받은 선",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615258&tblKey=GMN",
+          "filename": "261222(조간) 해약환급금 미지급 선불식 할부거래업자 제재.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615259&tblKey=GMN",
+          "filename": "261222(조간) 해약환급금 미지급 선불식 할부거래업자 제재.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T03:05:46.416516+00:00"
+    },
+    {
+      "title": "완도군 기관정기감사",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794701",
+      "agency": "감사원",
+      "agencyCode": "",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "완도군 기관정기감사 자세한 내용은 첨부파일 확인해주세요.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615263&tblKey=GMN",
+          "filename": "(20261221)보도자료(완도군 정기감사).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615262&tblKey=GMN",
+          "filename": "(20261221)보도자료(완도군 정기감사).pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615261&tblKey=GMN",
+          "filename": "공개문 전문.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T03:05:46.416516+00:00"
+    },
+    {
+      "title": "[보도자료] 국가교육위원회, 교육정책 학생·청소년 참여패널 모집",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794700",
+      "agency": "국가교육위원회",
+      "agencyCode": "",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "□ 국가교육위원회(위원장 차정인)는 학생·청소년의 다양한 목소리를 교육정책 논의 과정에 담기 위해 '교육정책 학생·청소년 참여패널'을 모집한다. 선정된 패널은 2027년 1월부터 2028년 2월까지 교육정책 관련 의견수렴 활동을 진행하게 된다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615260&tblKey=GMN",
+          "filename": "[국교위 12-21(월) 보도자료] 교육정책 학생청소년 참여 패널 모집.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-21T03:05:46.416516+00:00"
     },
     {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
