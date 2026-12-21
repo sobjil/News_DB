@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T13:38:07.846163+00:00",
+  "updated": "2026-12-21T13:52:54.959549+00:00",
   "count": 2854,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
@@ -1010,8 +1010,8 @@
           "filename": "[12.21.월 행사 시작(10시 30분) 이후] 발달장애인 지원 10년의 여정, 함께 만든 권리가 보통의 삶 향한 변화로.pdf"
         }
       ],
-      "_attAt": "2026-12-21T07:52:45.625170+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-21T13:52:47.825105+00:00",
+      "_attRev": 2
     },
     {
       "title": "선박을 운항하거나 바다낚시 할 때에는 '2027년 조류표'를 참고하세요",
@@ -2269,7 +2269,8 @@
           "filename": "261221 새만금개발청 2026 새만금 AI 데이 개최.hwp"
         }
       ],
-      "_attAt": "2026-12-21T07:52:45.625170+00:00"
+      "_attAt": "2026-12-21T13:52:47.825105+00:00",
+      "_attRev": 1
     },
     {
       "title": "문성요 청장, 새만금 지역기업 참여 확대 본격 추진",
@@ -2295,7 +2296,8 @@
           "filename": "261221 동정자료 문성요 청장 새만금 지역기업 참여 확대 본격 추진.hwp"
         }
       ],
-      "_attAt": "2026-12-21T07:52:45.625170+00:00"
+      "_attAt": "2026-12-21T13:52:47.825105+00:00",
+      "_attRev": 1
     },
     {
       "title": "「기획예산처-경제・인문사회연구회 공동세미나」개최",
@@ -2304,8 +2306,25 @@
       "agencyCode": "mpb",
       "pubDate": "2026-12-21T00:00:00+09:00",
       "description": "기획예산처와 경제・인문사회연구회는 12월 21일 '대한민국 2045, 새로운 시대를 향한 대화'를 주제로 공동세미나를 개최하였습니다.자세한 내용은 첨부파일을 확인하시기 바랍니다.",
-      "attachments": [],
-      "_attAt": "2026-12-21T07:52:45.625170+00:00"
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615610&tblKey=GMN",
+          "filename": "(보도자료) 261221 기획예산처-경제인문사회연구회 공동세미나 개최(최종).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615611&tblKey=GMN",
+          "filename": "(보도자료) 261221 기획예산처-경제인문사회연구회 공동세미나 개최(최종).pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615612&tblKey=GMN",
+          "filename": "(발제자료) 261221 기획처-경인사연 공동세미나(배포).pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T13:52:47.825105+00:00",
+      "_attRev": 1
     },
     {
       "title": "과장급 인사발령(2026.12.21.자)",
@@ -2317,16 +2336,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615514&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615530&tblKey=GMN",
           "filename": "261221 (통일부 보도자료) 과장급 인사발령(2026.12.21.자).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615515&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615531&tblKey=GMN",
           "filename": "261221 (통일부 보도자료) 과장급 인사발령(2026.12.21.자).pdf"
         }
       ],
-      "_attAt": "2026-12-21T07:52:45.625170+00:00"
+      "_attAt": "2026-12-21T13:52:47.825105+00:00",
+      "_attRev": 1
     },
     {
       "title": "중앙·지방·교육 재정정보를 한눈에,「모두의 재정」 개통",
