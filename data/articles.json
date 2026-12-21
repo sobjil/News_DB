@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T02:05:55.295360+00:00",
-  "count": 2794,
+  "updated": "2026-12-21T02:21:04.467166+00:00",
+  "count": 2796,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1090,6 +1090,58 @@
         }
       ],
       "_attAt": "2026-12-21T02:05:46.161657+00:00"
+    },
+    {
+      "title": "「2026 엘니뇨 백서」 발간",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794685",
+      "agency": "기상청",
+      "agencyCode": "kma",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "「2026 엘니뇨 백서」 발간 관련 내용입니다. 자세한 사항은 붙임파일 (20261221_보도자료_「2026 엘니뇨 백서」 발간_최종.hwpx)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615183&tblKey=GMN",
+          "filename": "20261221_보도자료_「2026 엘니뇨 백서」 발간_최종.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615185&tblKey=GMN",
+          "filename": "20261221_보도자료_「2026 엘니뇨 백서」 발간_최종.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615184&tblKey=GMN",
+          "filename": "20261221_보도자료_「2026 엘니뇨 백서」 발간_최종.hwp"
+        }
+      ],
+      "_attAt": "2026-12-21T02:21:00.453044+00:00"
+    },
+    {
+      "title": "기상관측장비 '드롭존데' 국산화 개발 성공!",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794684",
+      "agency": "기상청",
+      "agencyCode": "kma",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "기상관측장비 '드롭존데' 국산화 개발 성공! 관련 내용입니다. 자세한 사항은 붙임파일 (20261221_보도자료_기상관측장비 '드롭존데' 국산화 개발 성공!.hwpx)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615180&tblKey=GMN",
+          "filename": "20261221_보도자료_기상관측장비 ‘드롭존데’ 국산화 개발 성공!.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615182&tblKey=GMN",
+          "filename": "20261221_보도자료_기상관측장비 ‘드롭존데’ 국산화 개발 성공!.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615181&tblKey=GMN",
+          "filename": "20261221_보도자료_기상관측장비 ‘드롭존데’ 국산화 개발 성공!.hwp"
+        }
+      ],
+      "_attAt": "2026-12-21T02:21:00.453044+00:00"
     },
     {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
