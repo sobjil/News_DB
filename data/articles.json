@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T05:17:51.779011+00:00",
-  "count": 2824,
+  "updated": "2026-12-21T05:32:50.984413+00:00",
+  "count": 2826,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -147,7 +147,8 @@
           "filename": "[1221]문체부보도자료-광화문 공간에 대한 국민 의견 수렴.pdf"
         }
       ],
-      "_attAt": "2026-12-20T23:20:48.404769+00:00"
+      "_attAt": "2026-12-21T05:32:44.924812+00:00",
+      "_attRev": 1
     },
     {
       "title": "K-방산 혁신의 도약은 계속된다",
@@ -1717,6 +1718,48 @@
         }
       ],
       "_attAt": "2026-12-21T05:17:43.968657+00:00"
+    },
+    {
+      "title": "실종수사 개선대책 시행 결과, 신속발견율 5.7%p 상승",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794736",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "실종수사 개선대책 시행 결과, 신속발견율 5.7%p 상승 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615406&tblKey=GMN",
+          "filename": "261222(조간용) 실종수사 개선대책 시행 결과, 신속발견율 5.7%p 상승(강력범죄).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615405&tblKey=GMN",
+          "filename": "261222(조간용) 실종수사 개선대책 시행 결과, 신속발견율 5.7%p 상승(강력범죄).pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T05:32:44.924812+00:00"
+    },
+    {
+      "title": "경찰청, 하반기 「청소년 중독성범죄 자진신고」 자진신고로 264명 발굴, 145명 전문기관 연계",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794735",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "경찰청, 하반기 「청소년 중독성범죄 자진신고」 자진신고로 264명 발굴, 145명 전문기관 연계 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615408&tblKey=GMN",
+          "filename": "261222(조간용) 하반기 청소년 중독성 범죄 자진신고 기간 운영 결과(청소년보호).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615407&tblKey=GMN",
+          "filename": "261222(조간용) 하반기 청소년 중독성 범죄 자진신고 기간 운영 결과(청소년보호).pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T05:32:44.924812+00:00"
     },
     {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
