@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T10:37:49.110616+00:00",
+  "updated": "2026-12-21T10:52:48.058937+00:00",
   "count": 2853,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
@@ -1695,26 +1695,27 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615355&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615367&tblKey=GMN",
           "filename": "261218 (보도자료) 기본사회위원회 제 2차 전체회의(최종).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615356&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615368&tblKey=GMN",
           "filename": "261218 (보도자료) 기본사회위원회 제 2차 전체회의(최종).pdf"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615357&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615369&tblKey=GMN",
           "filename": "기본사회 실현을 위한 추진 방향과 전략 (확정).pdf"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615358&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615370&tblKey=GMN",
           "filename": "기본사회 미래비전 및 정책제안서.pdf"
         }
       ],
-      "_attAt": "2026-12-21T04:47:47.141109+00:00"
+      "_attAt": "2026-12-21T10:52:45.827791+00:00",
+      "_attRev": 1
     },
     {
       "title": "국가연구소, 미래연구센터, 기초연구실 등 미래에 도전하는 기초 연구거점을 강화한다",
