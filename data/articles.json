@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T04:47:50.381919+00:00",
-  "count": 2820,
+  "updated": "2026-12-21T05:02:49.419087+00:00",
+  "count": 2821,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1632,6 +1632,27 @@
         }
       ],
       "_attAt": "2026-12-21T04:47:47.141109+00:00"
+    },
+    {
+      "title": "국가연구소, 미래연구센터, 기초연구실 등 미래에 도전하는 기초 연구거점을 강화한다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794729",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "- '27년 집단연구에 총 4,693억 원, 505개 과제(계속 363개, 신규 142개) 지원 -- 국가연구소 3개, 미래연구센터 19개, 기초연구실 120개 등 신규 선정 예정 -",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615385&tblKey=GMN",
+          "filename": "261222 조간 (보도) 국가연구소, 미래연구센터, 기초연구실 등 미래에 도전하는 기초 연구거점을 강화한다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615386&tblKey=GMN",
+          "filename": "261222 조간 (보도) 국가연구소, 미래연구센터, 기초연구실 등 미래에 도전하는 기초 연구거점을 강화한다.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T05:02:45.862495+00:00"
     },
     {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
