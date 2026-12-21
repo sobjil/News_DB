@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T05:47:55.732663+00:00",
-  "count": 2826,
+  "updated": "2026-12-21T06:02:52.503522+00:00",
+  "count": 2828,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -270,16 +270,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198614992&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614996&tblKey=GMN",
           "filename": "261218 [방사청 보도자료] 신형 차량형 화생방정찰차 전력화 완료.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198614993&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198614997&tblKey=GMN",
           "filename": "261218 [방사청 보도자료] 신형 차량형 화생방정찰차 전력화 완료.pdf"
         }
       ],
-      "_attAt": "2026-12-20T23:50:47.278748+00:00"
+      "_attAt": "2026-12-21T06:02:46.333265+00:00",
+      "_attRev": 1
     },
     {
       "title": "[국과연] 국방과학연구소가 개발한 '천검', 2026년 국가연구개발 최우수 성과로 선정",
@@ -1765,6 +1766,53 @@
         }
       ],
       "_attAt": "2026-12-21T05:32:44.924812+00:00"
+    },
+    {
+      "title": "제18차 소비자정책위원회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794739",
+      "agency": "공정거래위원회",
+      "agencyCode": "ftc",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "제18차 소비자정책위원회 개최- '27년 소비자정책 종합시행계획 및 소비자지향적 제도개선 과제 의결 -- 소비자 집단피해 대응 방안 및 소비자단체 정책제언에 대한 정책 방향 논의 - 소비자정책위원회(공동위원장: 국무총리, 문미란 한국소비자단체협의회장)는 12월 21일(월) 오후 서울 포스트타워에서 문미란 민간위원장 주재로 제18차 회의를 개최하고, '2027년도 소비자정책 종합시행계획' 등 4개 안건을 의결·논의하였다. * (의결안건) ① 2027년도 소비자정책 종합시행계획② 2026년 하반기 소비자지향적 제도개선 권고 (보고안건)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615432&tblKey=GMN",
+          "filename": "261221(참고) 제18차 소비자정책위원회 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615433&tblKey=GMN",
+          "filename": "261221(참고) 제18차 소비자정책위원회 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T06:02:46.333265+00:00"
+    },
+    {
+      "title": "해외 황제사택·비자금 조성으로 국부를 유출한역외탈세 혐의자 세무조사 착수",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794738",
+      "agency": "국세청",
+      "agencyCode": "nts",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "해외 황제사택·비자금 조성으로 국부를 유출한역외탈세 혐의자 세무조사 착수 관련 보도자료 내용입니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615429&tblKey=GMN",
+          "filename": "(261221)해외 황제사택 비자금 조성으로 국부를 유출한 역외탈세 혐의자 세무조사 착수.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615431&tblKey=GMN",
+          "filename": "(261221)해외 황제사택 비자금 조성으로 국부를 유출한 역외탈세 혐의자 세무조사 착수.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615430&tblKey=GMN",
+          "filename": "(261221)해외 황제사택 비자금 조성으로 국부를 유출한 역외탈세 혐의자 세무조사 착수.hwp"
+        }
+      ],
+      "_attAt": "2026-12-21T06:02:46.333265+00:00"
     },
     {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
