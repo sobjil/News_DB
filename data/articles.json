@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T22:22:48.653210+00:00",
-  "count": 2812,
+  "updated": "2026-12-21T22:37:48.493127+00:00",
+  "count": 2813,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -177,6 +177,27 @@
         }
       ],
       "_attAt": "2026-12-21T22:22:44.598394+00:00"
+    },
+    {
+      "title": "식약처, 사랑의 연탄 나눔 자원봉사 실시",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794820",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-22T00:00:00+09:00",
+      "description": "식약처, 사랑의 연탄 나눔 자원봉사 실시",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615801&tblKey=GMN",
+          "filename": "[26.12.21(월) 보도자료] 식약처, 사랑의 연탄 나눔 자원봉사 실시.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615802&tblKey=GMN",
+          "filename": "[26.12.21(월) 보도자료] 식약처, 사랑의 연탄 나눔 자원봉사 실시.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T22:37:44.578876+00:00"
     },
     {
       "title": "공간정보산업, 데이터·SW 날개 달고 '내실 성장'",
