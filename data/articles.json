@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T20:52:57.422178+00:00",
-  "count": 2806,
+  "updated": "2026-12-21T21:07:55.418965+00:00",
+  "count": 2808,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,48 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "항공안전을 위한 약속, 현장의 실천으로 이어갑니다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794815",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-22T00:00:00+09:00",
+      "description": "항공안전을 위한 약속, 현장의 실천으로 이어갑니다 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615787&tblKey=GMN",
+          "filename": "261222(석간) 항공안전을 위한 약속 현장의 실천으로 이어갑니다(항공안전정책과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615788&tblKey=GMN",
+          "filename": "261222(석간) 항공안전을 위한 약속 현장의 실천으로 이어갑니다(항공안전정책과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T21:07:46.793416+00:00"
+    },
+    {
+      "title": "[12.22.화.석간] 제4차 국가 감염병 위기대응 기술개발 추진전략(2027~2031) 수립",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794814",
+      "agency": "질병관리청",
+      "agencyCode": "kdca",
+      "pubDate": "2026-12-22T00:00:00+09:00",
+      "description": "제4차 국가 감염병 위기대응 기술개발 추진전략(2027~2031) 수립- '차세대 신속대응 백신·치료 기술주권 확보로 감염병 위기에서 안전한 사회 구현'을 비전으로 4대 추진전략 및 13대 중점과제 추진- 인공지능(AI) 기반 백신·치료제 신속개발과 기술주권 확보로 미래 팬데믹 대응체계 구축 - 원헬스 통합방역으로 확산억제 및 연구성과 신속 실용화를 위한 생태계 고도화 【관련 국정과제】 32. 의료AI·제약·바이오헬스 강국 실현질병관리청(청장 임승관)은 '국가과학기술자문회의 제10회 심의회의' 서면의결('26.12.15.)을 거쳐 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615785&tblKey=GMN",
+          "filename": "[12.22.화.석간] ｢제4차 국가 감염병 위기대응 기술개발 추진전략(2027~2031)｣ 수립.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615786&tblKey=GMN",
+          "filename": "[12.22.화.석간] ｢제4차 국가 감염병 위기대응 기술개발 추진전략(2027~2031)｣ 수립.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T21:07:46.793416+00:00"
+    },
     {
       "title": "공간정보산업, 데이터·SW 날개 달고 '내실 성장'",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794616",
@@ -1323,8 +1365,8 @@
           "filename": "[보도자료]국립수목원 ‘우리의 정원식물’ 12월은 겨울 정원에 맺힌 검은 진주 ‘섬쥐똥나무’.pdf"
         }
       ],
-      "_attAt": "2026-12-21T14:52:46.266692+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-21T21:07:46.793416+00:00",
+      "_attRev": 3
     },
     {
       "title": "해약환급금 미지급 선불식 할부거래업자 제재",
@@ -2428,8 +2470,8 @@
           "filename": "(보도자료) 261221 중부지방산림청, 소나무재선충병 방제 현장점검.hwpx"
         }
       ],
-      "_attAt": "2026-12-21T14:52:46.266692+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-21T21:07:46.793416+00:00",
+      "_attRev": 2
     },
     {
       "title": "「여성과 함께하는 평화 구상」 제2기 자문위원회 회의 개최",
