@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T05:02:49.419087+00:00",
-  "count": 2821,
+  "updated": "2026-12-21T05:17:51.779011+00:00",
+  "count": 2824,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -125,7 +125,8 @@
           "filename": "261220_보도자료_중기부_직원들__자율주행체험(FSD)_이어_AI_안경_직접_써_본다.pdf"
         }
       ],
-      "_attAt": "2026-12-20T23:05:45.430070+00:00"
+      "_attAt": "2026-12-21T05:17:43.968657+00:00",
+      "_attRev": 1
     },
     {
       "title": "\"광화문 공간, 여러분의 생각을 듣고 싶습니다\"",
@@ -1653,6 +1654,69 @@
         }
       ],
       "_attAt": "2026-12-21T05:02:45.862495+00:00"
+    },
+    {
+      "title": "[보도참고] 식약처, 중증 의약품 부작용 피해 환자 진료비 지급 확대",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794731",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "[보도참고] 식약처, 중증 의약품 부작용 피해 환자 진료비 지급 확대",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615391&tblKey=GMN",
+          "filename": "[26.12.21.(월) 보도참고자료] 식약처, 중증 의약품 부작용 피해 환자 진료비 지급 확대.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615392&tblKey=GMN",
+          "filename": "[26.12.21.(월) 보도참고자료] 식약처, 중증 의약품 부작용 피해 환자 진료비 지급 확대.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T05:17:43.968657+00:00"
+    },
+    {
+      "title": "법무부 ｢검찰인권존중미래위원회｣, ｢서해 공무원 피격 사건｣에 관한 권고",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794732",
+      "agency": "법무부",
+      "agencyCode": "moj",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "법무부 ｢검찰인권존중미래위원회｣,｢서해 공무원 피격 사건｣에 관한 권고법무부 ｢검찰인권존중미래위원회｣(위원장 : 장주영 변호사, 이하 '위원회'라 합니다)는 진상조사가 완료된 ｢서해 공무원 피격 사건｣과 관련하여 조사결과를 검토하고 유사사례의 재발방지 조치 등을 심의하였습니다. [※ 상세내용 첨부파일 참조]",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615394&tblKey=GMN",
+          "filename": "(보도자료) 법무부 「검찰인권존중미래위원회｣, ｢서해 공무원 피격 사건｣에 관한 권고 (배포즉시보도).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615393&tblKey=GMN",
+          "filename": "(보도자료) 법무부 「검찰인권존중미래위원회｣, ｢서해 공무원 피격 사건｣에 관한 권고 (배포즉시보도).pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T05:17:43.968657+00:00"
+    },
+    {
+      "title": "'27년 1기 신도시 특별정비구역 지정 가능물량 대폭 확대",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794730",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "'27년 1기 신도시 특별정비구역 지정 가능물량 대폭 확대 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615389&tblKey=GMN",
+          "filename": "261222(조간) 27년 1기신도시 특별정비구역 지정가능물량 대폭 확대(신도시정비지원과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615390&tblKey=GMN",
+          "filename": "261222(조간) 27년 1기신도시 특별정비구역 지정가능물량 대폭 확대(신도시정비지원과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T05:17:43.968657+00:00"
     },
     {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
