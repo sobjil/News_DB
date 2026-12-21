@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T06:02:52.503522+00:00",
-  "count": 2828,
+  "updated": "2026-12-21T06:17:52.719702+00:00",
+  "count": 2829,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1815,6 +1815,27 @@
       "_attAt": "2026-12-21T06:02:46.333265+00:00"
     },
     {
+      "title": "대테러부터 문화유산·해양수호까지...인터폴 추적망, 정부기관 6곳으로 넓힌다.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794740",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "대테러부터 문화유산·해양수호까지...인터폴 추적망, 정부기관 6곳으로 넓힌다. 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615446&tblKey=GMN",
+          "filename": "261221(1500) 인터폴 전산망 정부기관 MOU 체결(2차)(국제공조1).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615445&tblKey=GMN",
+          "filename": "261221(1500) 인터폴 전산망 정부기관 MOU 체결(2차)(국제공조1).pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T06:17:47.365024+00:00"
+    },
+    {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794575",
       "agency": "국가보훈부",
@@ -2130,16 +2151,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615000&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615074&tblKey=GMN",
           "filename": "제27차 3국 환경장관회의 폐막 실질적 협력으로 동북아 환경현안 공동대응(보도자료)(국제개발 12.20).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615001&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615075&tblKey=GMN",
           "filename": "제27차 3국 환경장관회의 폐막 실질적 협력으로 동북아 환경현안 공동대응(보도자료)(국제개발 12.20).pdf"
         }
       ],
-      "_attAt": "2026-12-21T00:05:50.657484+00:00"
+      "_attAt": "2026-12-21T06:17:47.365024+00:00",
+      "_attRev": 1
     },
     {
       "title": "2025년 농산물 유통비용률 47.8%,전년 대비 1.4%p 하락",
