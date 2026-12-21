@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T09:23:07.474237+00:00",
-  "count": 2852,
+  "updated": "2026-12-21T09:37:50.044138+00:00",
+  "count": 2853,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -103,8 +103,8 @@
           "filename": "버려지는 플라스틱을 고품질 원료로…순환경제 규제특례 참여기업 모집(보도자료)(자원순환 12.21).pdf"
         }
       ],
-      "_attAt": "2026-12-21T03:23:48.437597+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-21T09:37:45.347590+00:00",
+      "_attRev": 2
     },
     {
       "title": "중기부 직원들, 자율주행체험(FSD) 이어 AI안경 직접 써 본다",
@@ -2379,6 +2379,27 @@
         }
       ],
       "_attAt": "2026-12-21T08:52:45.627210+00:00"
+    },
+    {
+      "title": "「여성과 함께하는 평화 구상」 제2기 자문위원회 회의 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794777",
+      "agency": "외교부",
+      "agencyCode": "mofa",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "외교부는 12월 21일(월) 「여성과 함께하는 평화 구상(Action with Women and Peace Initiative)*」 자문위원회 회의를 개최하였다. 이번 회의는 올해 1월 제2기 자문위원회**가 출범한 뒤 개최되는 두 번째 회의이다.* 「여성과 함께하는 평화 구상」은 유엔 등 국제사회에서 다루고 있는 여성·평화·안보 (WPS) 논의 심화에 기여하기 위해 우리 정부가 2018년부터 추진 중인 구상 - 여성·평화·안보는 전쟁 등 분쟁 상황에서 여성을 보호하고, 평화 협상·구축 과정에서 여성의 참여를 확대하기 위한 방안을 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615643&tblKey=GMN",
+          "filename": "[26-1072](보도자료) 「여성과 함께하는 평화 구상」 제2기 자문위원회 회의 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615644&tblKey=GMN",
+          "filename": "[26-1072](보도자료) 「여성과 함께하는 평화 구상」 제2기 자문위원회 회의 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T09:37:45.347590+00:00"
     },
     {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
