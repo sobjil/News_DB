@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T04:17:45.916167+00:00",
-  "count": 2817,
+  "updated": "2026-12-21T04:32:58.657038+00:00",
+  "count": 2819,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1564,6 +1564,43 @@
         }
       ],
       "_attAt": "2026-12-21T03:20:45.110778+00:00"
+    },
+    {
+      "title": "공공부문 비정규직 집중감독 결과 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794724",
+      "agency": "고용노동부",
+      "agencyCode": "moel",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "– 상반기 지방정부 30개소 기획감독에 이어 全 공공부문 200개소로 감독대상 확대– 기간제 노동자 퇴직금 미지급, 복리후생·수당의 차별적 처우 등 노동관계법 위반 시정지시– 364일 계약, 사전심사제 운영 미흡 등 불합리한 고용관행 개선 권고고용노동부(장관 김영훈)는 공공부문 비정규직의 불합리한 고용관행과 차별적 처우를 개선하기 위해 8월 18일부터 10월 30일까지 실시한「공공부문 비정규직 근로조건 집중감독」결과를 발표했다.이번 감독은 상반기 지방정부 30개소 기획감독에 이어 공공기관, 지방공기업, 지방정부 출연·출자기관, 중앙",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615351&tblKey=GMN",
+          "filename": "261218_보도자료_공공부문_비정규직_감독결과.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615350&tblKey=GMN",
+          "filename": "261218_보도자료_공공부문_비정규직_감독결과.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T04:32:53.883063+00:00"
+    },
+    {
+      "title": "2026년 이민자체류실태및고용조사 결과",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794723",
+      "agency": "법무부",
+      "agencyCode": "moj",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "2026년 이민자체류실태및고용조사 결과[고용·보건·한국생활·주거 및 생활환경·자녀교육·한국어능력·체류사항·재외동포 및 영주·귀화허가자]□ 이민자체류실태및고용조사는 2017년부터 실시하고 있습니다. ○ 이민자는 외국인과 귀화허가자를 통칭하는 용어로 사용합니다. - 모집단은 2026. 5. 15. 기준, 만 15세 이상인 이민자 중 한국에 91일 이상 계속 거주한 상주인구입니다. [※ 상세내용 첨부파일 참조]",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615347&tblKey=GMN",
+          "filename": "(공동보도자료) 2026년 이민자체류실태및고용조사 결과 (배포즉시보도).hwpx"
+        }
+      ],
+      "_attAt": "2026-12-21T04:32:53.883063+00:00"
     },
     {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
