@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-21T00:21:25.091274+00:00",
-  "count": 2759,
+  "updated": "2026-12-21T00:35:59.471164+00:00",
+  "count": 2764,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -441,6 +441,69 @@
       "_attAt": "2026-12-21T00:21:09.063933+00:00"
     },
     {
+      "title": "통합위 「청년통통포럼」, 지역 청년과 함께 사회참여 확대 방안 모색",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794647",
+      "agency": "국민통합위원회",
+      "agencyCode": "k_cohesion",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615058&tblKey=GMN",
+          "filename": "261221_(보도자료)_청년통통포럼_지역_청년과_함께_사회참여_확대_방안_모색.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615059&tblKey=GMN",
+          "filename": "261221_(보도자료)_청년통통포럼_지역_청년과_함께_사회참여_확대_방안_모색.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T00:35:47.608369+00:00"
+    },
+    {
+      "title": "2026년 12월 1일 ~ 12월 20일 수출입 현황 [잠정치]",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794646",
+      "agency": "관세청",
+      "agencyCode": "customs",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "요 약 ◇ 관세청은 21일, 12월 1일~20일 기간의 수출입 현황 잠정치를 발표했다.◇ 동기간 수출은 789억 달러로 전년동기대비 83.5% 증가, 수입은 501억 달러로 27.8% 증가했으며, 무역수지는 288억 달러 흑자를 기록했다고 밝혔다. → 동기간(1~20일) 수출 역대최대 / 반도체(393억 달러) 수출 동기간 역대최대 1. 총 괄 ㅇ (12.1.∼12.20.) 수출 789억 달러, 수입 501억 달러로 전년동기대비 수출 83.5%(358.9억 달러↑) 증가, 수입 27.8%(108.9억 달러↑) 증가 12월(1일∼20",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615050&tblKey=GMN",
+          "filename": "261221 26년 12월 1일 - 12월 20일 수출입현황.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615051&tblKey=GMN",
+          "filename": "261221 26년 12월 1일 - 12월 20일 수출입현황.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T00:35:47.608369+00:00"
+    },
+    {
+      "title": "병무서비스 일시 중단, 필요한 민원은 미리 준비하세요",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794645",
+      "agency": "병무청",
+      "agencyCode": "mma",
+      "pubDate": "2026-12-21T00:00:00+09:00",
+      "description": "병무청(청장 홍소영)은 새로운 병무행정 디지털플랫폼 개통을 위한 데이터 전환 및 검증 작업으로 오는 12월 31일(목) 오후 6시부터 내년 1월 4일(월) 오전 9시까지 모든 병무서비스를 일시 중단한다고 밝혔다. 병무청은 국민의 병무서비스 이용 편의를 높이고 변화하는 디지털 환경에 대응하기 위해 병무행정시스템을 0년 만에 전면 개편하여 2027년 1월 4일 새로운 시스템으로 개통할 예정이다. 이번 서비스 중단은 기존 시스템의 데이터 이관과 신규 시스템의 정상 작동 여부를 검증하는 데 필요한 것으로, 민 불편을 최소화하고자 새해 첫날",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615048&tblKey=GMN",
+          "filename": "20261221(최종배포) 병무서비스 일시 중단, 필요한 민원은 미리 준비하세요.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615049&tblKey=GMN",
+          "filename": "20261221(최종배포) 병무서비스 일시 중단, 필요한 민원은 미리 준비하세요.pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T00:35:47.608369+00:00"
+    },
+    {
       "title": "2026 유엔참전국 글로벌 아카데미 성과발표회, 대운초 최우수상 수상",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794575",
       "agency": "국가보훈부",
@@ -808,6 +871,48 @@
         }
       ],
       "_attAt": "2026-12-21T00:21:09.063933+00:00"
+    },
+    {
+      "title": "역학농장에 대한 선제적인 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794649",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-20T00:00:00+09:00",
+      "description": "구제역 중앙사고수습본부(본부장 송미령 농림축산식품부장관, 이하 '중수본')는 12월 20일(일) 기존 충북 충주 소재 구제역 발생과 관련한 역학농장의 예찰 검사를 통해 돼지농장 1호에서 구제역이 추가 확인되어 방역관리를 강화한다고 밝혔다. 1. 발생 상황 이번 발생 돼지농장(경기 용인 소재, 돼지 5천여두 사육)은 지난 12월 18일 발생한 충북 충주 소재 돼지농장주(대표)가 소유한 위탁농장으로 돼지가 이동한 역학관계가 확인되어 선제적인 예찰 검사과정에서 구제역 양성축 110두를 확인하였다. ※ 26년 구제역 발생상황(총 26건) ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615062&tblKey=GMN",
+          "filename": "(방역정책국-구제역방역과) 역학농장에 대한 선제적인 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화(12. 20. 배포 시).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615063&tblKey=GMN",
+          "filename": "(방역정책국-구제역방역과) 역학농장에 대한 선제적인 예찰 검사에서 구제역이 추가 확인되어 방역관리 강화(12. 20. 배포 시).pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T00:35:47.608369+00:00"
+    },
+    {
+      "title": "동물병원 진료비 표준영수증으로 반려동물 보험 청구 한번에!",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794648",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-20T00:00:00+09:00",
+      "description": "농림축산식품부(장관 송미령, 이하 '농식품부')는 대한수의사회, 한국동물병원협회, 손해보험협회와 협력하여 동물병원 진료비에 대한 표준영수증 시범사업을 추진한다고 밝혔다. 시범사업에 참여하는 동물병원은 반려동물 보험 청구가 많은 전국 동물병원 50여개(연말까지 100여개소로 확대 예상)이며, '26년 12월 22일 부터 '27년 2월 21일 까지 시행 예정이다. 이번 시범사업은 반려동물 보호자의 보험금 청구 절차와 보험사의 손해사정 과정을 효율화하여, 반려동물 보험 활성화를 도모하고 소비자의 경제적 부담을 경감하기 위해 마련되었다. ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615060&tblKey=GMN",
+          "filename": "(동물복지정책관-반려산업동물의료과) 동물병원 진료비 표준영수증으로 반려동물 보험 청구 한번에!(12. 20. 11시부터).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615061&tblKey=GMN",
+          "filename": "(동물복지정책관-반려산업동물의료과) 동물병원 진료비 표준영수증으로 반려동물 보험 청구 한번에!(12. 20. 11시부터).pdf"
+        }
+      ],
+      "_attAt": "2026-12-21T00:35:47.608369+00:00"
     },
     {
       "title": "국방부, 일 국가안전보장전략 독도 영유권 기술 관련 항의",
