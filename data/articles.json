@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T08:08:19.061277+00:00",
-  "count": 2970,
+  "updated": "2026-12-22T08:22:53.751151+00:00",
+  "count": 2972,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -3582,6 +3582,48 @@
         }
       ],
       "_attAt": "2026-12-22T08:08:01.874758+00:00"
+    },
+    {
+      "title": "채권 발행기관 협의체 제5차 회의 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795020",
+      "agency": "재정경제부",
+      "agencyCode": "moef",
+      "pubDate": "2026-12-22T00:00:00+09:00",
+      "description": "재정경제부는 채권 발행기관 협의체 제5차 회의를 개최하였습니다. * 자세한 내용은 첨부파일을 참고해 주시기 바랍니다문의. 재정경제부 국고정책관 국채정책과 이지환 (044-215-5135)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616694&tblKey=GMN",
+          "filename": "261222 [보도자료] 채권 발행기관 협의체 제5차 회의 개최_4.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616695&tblKey=GMN",
+          "filename": "261222 [보도자료] 채권 발행기관 협의체 제5차 회의 개최_4.pdf"
+        }
+      ],
+      "_attAt": "2026-12-22T08:22:49.567376+00:00"
+    },
+    {
+      "title": "개인정보위, 가명정보 우수사례를 공유하고 공공데이터 활용의 실무 길잡이를 제시한다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795018",
+      "agency": "개인정보보호위원회",
+      "agencyCode": "pipc",
+      "pubDate": "2026-12-22T00:00:00+09:00",
+      "description": "개인정보위, 가명정보 우수사례를 공유하고 공공데이터 활용의 실무 길잡이를 제시한다 - 12월 22일 「2026년 가명정보 활용 우수사례 공유회(밋업데이)」 개최 - 「가명정보의 관리 및 제공에 관한 규정」 시행에 따른 공공부문 가명정보 실무 안내서 소개 및 현장 궁금증 해소 - 가명정보 활용 사례 발표부터 현장상담·기관 간 만남까지, 새로운 연구·서비스 기획 지원개인정보보호위원회(위원장 송경희, 이하 '개인정보위')는 12월 22일(화) 섬유센터빌딩(서울 강남)에서 가명정보 활용에 관심이 있거나 관련 연구·사업을 준비 중인 기업·지",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616688&tblKey=GMN",
+          "filename": "[261222 17시보도] 가명정보 활용 우수사례 성과공유(데이터안전정책과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616689&tblKey=GMN",
+          "filename": "[261222 17시보도] 가명정보 활용 우수사례 성과공유(데이터안전정책과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-22T08:22:49.567376+00:00"
     },
     {
       "title": "공간정보산업, 데이터·SW 날개 달고 '내실 성장'",
