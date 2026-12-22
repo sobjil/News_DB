@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T20:52:46.230482+00:00",
-  "count": 2870,
+  "updated": "2026-12-22T21:08:13.474854+00:00",
+  "count": 2871,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -124,6 +124,27 @@
         }
       ],
       "_attAt": "2026-12-22T18:22:46.387760+00:00"
+    },
+    {
+      "title": "노후 산업단지 재생사업 신규 대상지 3곳 선정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795066",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-23T00:00:00+09:00",
+      "description": "노후 산업단지 재생사업 신규 대상지 3곳 선정 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616946&tblKey=GMN",
+          "filename": "261223(석간) 노후 산업단지 재생사업 신규 대상지 3곳 선정(산업입지정책과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616947&tblKey=GMN",
+          "filename": "261223(석간) 노후 산업단지 재생사업 신규 대상지 3곳 선정(산업입지정책과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-22T21:08:07.350296+00:00"
     },
     {
       "title": "항공안전을 위한 약속, 현장의 실천으로 이어갑니다",
@@ -1407,8 +1428,8 @@
           "filename": "261222_보도자료_’27년_민간단체_고용평등상담실_사업_공모.pdf"
         }
       ],
-      "_attAt": "2026-12-22T14:52:48.951444+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-22T21:08:07.350296+00:00",
+      "_attRev": 3
     },
     {
       "title": "「2027년 경제정책방향」 발표",
@@ -1439,8 +1460,8 @@
           "filename": "(별책) 3대 성장동력 육성과제 27년도 중점 추진계획_f.pdf"
         }
       ],
-      "_attAt": "2026-12-22T14:52:48.951444+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-22T21:08:07.350296+00:00",
+      "_attRev": 3
     },
     {
       "title": "2027학년도 정시 원서접수 안정적 운영 방안 발표",
