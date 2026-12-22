@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:07:55.596868+00:00",
+  "updated": "2026-12-22T10:23:02.621306+00:00",
   "count": 2980,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
@@ -1795,16 +1795,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198616110&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616224&tblKey=GMN",
           "filename": "[26-1074](공동보도자료) 제3차 외교부-중기부 실장급 정책협의회 개최.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198616111&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616225&tblKey=GMN",
           "filename": "[26-1074](공동보도자료) 제3차 외교부-중기부 실장급 정책협의회 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-22T04:16:47.138331+00:00"
+      "_attAt": "2026-12-22T10:22:58.139966+00:00",
+      "_attRev": 1
     },
     {
       "title": "「고등교육법 시행령」 일부개정령안 국무회의 통과",
@@ -1813,8 +1814,15 @@
       "agencyCode": "moe",
       "pubDate": "2026-12-22T00:00:00+09:00",
       "description": "「고등교육법 시행령」 일부개정령안 국무회의 통과",
-      "attachments": [],
-      "_attAt": "2026-12-22T04:16:47.138331+00:00"
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616401&tblKey=GMN",
+          "filename": "[교육부 12-22(화) 국무회의종료시보도자료] 고등교육법 일부개정령안 국무회의 통과.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-22T10:22:58.139966+00:00",
+      "_attRev": 1
     },
     {
       "title": "[관계부처 합동] 운영자 검거·사이트 폐쇄에도 끊임없이 되살아나는 불법사이트, 끝까지 추적해 추가 검거",
@@ -1826,21 +1834,22 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198616103&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616149&tblKey=GMN",
           "filename": "261221 (별첨) [엠바고] 불법사이트 통합 대응방안 추진실적 및 주요성과.hwpx"
         },
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198616104&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616150&tblKey=GMN",
           "filename": "261221 (관계부처 합동) [엠바고] 운영자 검거·사이트 폐쇄에도 끊임없이 되살아나는 불법사이트, 끝까지 추적해 추가 검거.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198616102&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616148&tblKey=GMN",
           "filename": "261221 (관계부처 합동) [엠바고] 운영자 검거·사이트 폐쇄에도 끊임없이 되살아나는 불법사이트, 끝까지 추적해 추가 검거.pdf"
         }
       ],
-      "_attAt": "2026-12-22T04:16:47.138331+00:00"
+      "_attAt": "2026-12-22T10:22:58.139966+00:00",
+      "_attRev": 1
     },
     {
       "title": "중부지방산림청, 산불감시카메라 확충으로 '빈틈없는 산불 예방 체계' 구축",
