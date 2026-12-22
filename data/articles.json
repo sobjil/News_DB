@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T06:37:47.722223+00:00",
-  "count": 2915,
+  "updated": "2026-12-22T06:52:57.292926+00:00",
+  "count": 2919,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -797,8 +797,20 @@
       "agencyCode": "moj",
       "pubDate": "2026-12-22T00:00:00+09:00",
       "description": "범죄피해자 지원, 24시간 연결, 원데이(1Day)로 지급 !- 긴급지원 하루만에 결정, 결정 당일 지급피해자국선변호사 신속선정 연락망·지원기관 핫라인 구축- 법무부(장관 이용철)는 범죄피해자가 가장 도움이 필요한 순간에 지원을 받을 수 있도록, 언제든 연결되는 '24시간 지원' 연락체계를 갖추고, 긴급한 지원은 24시간 내 결정하고, 당일 지원금을 지급하는 '원데이 지원' 등 피해자지원 신속화 방안을 추진합니다. [※ 상세내용 첨부파일 참조]",
-      "attachments": [],
-      "_attAt": "2026-12-22T00:37:46.797721+00:00"
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615930&tblKey=GMN",
+          "filename": "(보도자료) 범죄피해자 지원, 24시간 연결, 원데이(1Day)로 지급 ! (배포즉시보도).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615929&tblKey=GMN",
+          "filename": "(보도자료) 범죄피해자 지원, 24시간 연결, 원데이(1Day)로 지급 ! (배포즉시보도).pdf"
+        }
+      ],
+      "_attAt": "2026-12-22T06:52:45.612635+00:00",
+      "_attRev": 1
     },
     {
       "title": "임금님 수라상에 오르던 '어수리', 스마트팜에서 사계절 재배에 도전 - 국립산림과학원, 영양군·(주)엔씽과 산채 스마트재배기술 개발·실용화 업무 협약",
@@ -810,11 +822,12 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615907&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198615914&tblKey=GMN",
           "filename": "(국립산림과학원 보도자료)임금님 수라상에 오르던 ‘어수리’, 스마트팜에서 사계절 재배에 도전.hwpx"
         }
       ],
-      "_attAt": "2026-12-22T00:37:46.797721+00:00"
+      "_attAt": "2026-12-22T06:52:45.612635+00:00",
+      "_attRev": 1
     },
     {
       "title": "최대 5배 배상, 특허·영업비밀에 이어 상표·디자인까지 적용 확대",
@@ -826,16 +839,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615895&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616402&tblKey=GMN",
           "filename": "440 [국가지식재산위원회 지식재산전략기획단] 최대 5배 배상, 특허·영업비밀에 이어 상표·디자인까지 적용 확대.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615896&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616403&tblKey=GMN",
           "filename": "440 [국가지식재산위원회 지식재산전략기획단] 최대 5배 배상, 특허·영업비밀에 이어 상표·디자인까지 적용 확대.pdf"
         }
       ],
-      "_attAt": "2026-12-22T00:37:46.797721+00:00"
+      "_attAt": "2026-12-22T06:52:45.612635+00:00",
+      "_attRev": 1
     },
     {
       "title": "특허심사 기준, 기술별 특성에 맞춰 더욱 촘촘히 마련한다",
@@ -847,16 +861,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615893&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616373&tblKey=GMN",
           "filename": "439 [지식재산처] 특허심사 기준, 기술별 특성에 맞춰 더욱 촘촘히 마련한다.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198615894&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616374&tblKey=GMN",
           "filename": "439 [지식재산처] 특허심사 기준, 기술별 특성에 맞춰 더욱 촘촘히 마련한다.pdf"
         }
       ],
-      "_attAt": "2026-12-22T00:37:46.797721+00:00"
+      "_attAt": "2026-12-22T06:52:45.612635+00:00",
+      "_attRev": 1
     },
     {
       "title": "제1회 ｢인공지능 안전 주간｣ 개최",
@@ -2382,6 +2397,90 @@
         }
       ],
       "_attAt": "2026-12-22T06:22:52.545670+00:00"
+    },
+    {
+      "title": "공정한 평가로, 더 나은 산림정책을 여는 힘",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794982",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-12-22T00:00:00+09:00",
+      "description": "공정한 평가로, 더 나은 산림정책을 여는 힘- 제3차 산림정책평가위원회 개최···민간 전문가와 소통·협력 강화- 산림청(청장 박은식)은 서울특별시 영등포구 산림스마트워크센터에서 산림정책의 성과를 점검하고 발전 방향을 논의하기 위해 청장 주재로 '제3차 산림정책평가위원회'를 개최했다고 22일 밝혔다. 산림정책평가위원회는 학계·연구기관·시민단체 등 다양한 분야의 외부 전문가 24명이 위원으로 참여하고 있다. 산림청은 위원회에서 제시하는 다양한 제언을 산림정책 수립 및 추진 과정에 적극 반영하고, 정책 성과를 지속적으로 점검·개선해 나갈",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616484&tblKey=GMN",
+          "filename": "(261222)보도자료-공정한_평가로__더_나은_산림정책을_여는_힘.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616485&tblKey=GMN",
+          "filename": "(261222)보도자료-공정한_평가로__더_나은_산림정책을_여는_힘.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616483&tblKey=GMN",
+          "filename": "(261222)보도자료-공정한_평가로__더_나은_산림정책을_여는_힘.hwp"
+        }
+      ],
+      "_attAt": "2026-12-22T06:52:45.612635+00:00"
+    },
+    {
+      "title": "정확한 통역, 공정한 심사, 존중받는 인권",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794983",
+      "agency": "법무부",
+      "agencyCode": "moj",
+      "pubDate": "2026-12-22T00:00:00+09:00",
+      "description": "정확한 통역, 공정한 심사, 존중받는 인권법무부, 제6회 난민전문통역인 위촉식 개최법무부(장관 이용철)는 2026. 12. 22.(화) 제6회 난민전문통역인 위촉식을 개최하고, 올해 선발된 18개 언어 111명의 통역인에게 위촉장을 수여하였다. [※ 상세내용 첨부파일 참조]",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616486&tblKey=GMN",
+          "filename": "(보도자료) 정확한 통역, 공정한 심사, 존중받는 인권 (배포즉시보도).hwpx"
+        }
+      ],
+      "_attAt": "2026-12-22T06:52:45.612635+00:00"
+    },
+    {
+      "title": "청소년 소셜미디어 과의존 대응, 우리 사회에 맞는 해법 찾는다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794978",
+      "agency": "방송미디어통신위원회",
+      "agencyCode": "kmcc",
+      "pubDate": "2026-12-22T00:00:00+09:00",
+      "description": "청소년 소셜미디어 과의존 대응, 우리 사회에 맞는 해법 찾는다- 청소년의 안전한 소셜미디어(SNS) 이용환경 조성을 위한 논의의 장 마련 - 청소년의 SNS 과의존 문제에 대응해 우리 사회에 적합한 제도적 방안을 모색하기 위한 논의의 장이 마련됐다. 방송미디어통신위원회(위원장 김종철)는 22일 '청소년의 안전한 SNS 이용환경 조성방안 모색'을 주제로 정책토론회를 개최했다. 토론회는 청소년 SNS 과의존에 대한 적절한 대응 방안에 대한 다양한 의견이 제기되는 가운데, 청소년과 학부모, 전문가, 사업자 등 각계의 의견을 폭넓게 청취하",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616471&tblKey=GMN",
+          "filename": "261222 (보도자료) [엠바고] 청소년 소셜미디어 과의존 대응, 우리 사회에 맞는 해법 찾는다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616470&tblKey=GMN",
+          "filename": "261222 (보도자료) [엠바고] 청소년 소셜미디어 과의존 대응, 우리 사회에 맞는 해법 찾는다.pdf"
+        }
+      ],
+      "_attAt": "2026-12-22T06:52:45.612635+00:00"
+    },
+    {
+      "title": "(참고자료)반도체 수출통제 파고, 정부와 기업이 함께 넘는다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794980",
+      "agency": "산업통상부",
+      "agencyCode": "motir",
+      "pubDate": "2026-12-22T00:00:00+09:00",
+      "description": "반도체 수출통제 파고, 정부와 기업이 함께 넘는다- 제3회「민-관 산업안보 대화」개최, 반도체 기업과 밀착 논의- 美 반도체 수출통제 입법 동향 등 설명, 1:1 간담회를 통해 대응방안 점검 산업통상부(장관 김정관, 이하 산업부)는 12월 22일(화) 14시 30분, 무역안보관리원(서울 강남구)에서 반도체 분야 주요기업 및 유관 협회와 함께 제3회 ｢민-관 산업안보 대화｣를 개최하였다. 최근 첨단 반도체를 둘러싼 수출통제 움직임이 급격히 늘어나고 있다. 美 의회는 반도체 수출통제 관련 3개법(MATCH Act, AI Overwatc",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616475&tblKey=GMN",
+          "filename": "(참고자료, 22(화) 14시30분엠바고)무역안보정책과, 반도체 수출통제 파고, 정부와 기업이 함께 넘는다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616474&tblKey=GMN",
+          "filename": "(참고자료, 22(화) 14시30분엠바고)무역안보정책과, 반도체 수출통제 파고, 정부와 기업이 함께 넘는다.pdf"
+        }
+      ],
+      "_attAt": "2026-12-22T06:52:45.612635+00:00"
     },
     {
       "title": "공간정보산업, 데이터·SW 날개 달고 '내실 성장'",
