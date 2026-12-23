@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-22T23:52:57.907166+00:00",
-  "count": 2879,
+  "updated": "2026-12-23T00:08:09.898395+00:00",
+  "count": 2880,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -305,6 +305,32 @@
         }
       ],
       "_attAt": "2026-12-22T23:22:49.251434+00:00"
+    },
+    {
+      "title": "[12.23.보도참고자료] 인공지능 기반 질병관리 청사진 마련 제3차 질병관리 인공지능 전환(AX) 위원회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795075",
+      "agency": "질병관리청",
+      "agencyCode": "kdca",
+      "pubDate": "2026-12-23T00:00:00+09:00",
+      "description": "인공지능 기반 질병관리 청사진 마련, 제3차 질병관리 인공지능 전환(AX) 위원회 개최- 향후 5년간('27~'31) 질병관리 AX 추진방향을 담은 중장기전략 심의·의결- 4대 전략·41개 과제로 감시·예측부터 방역·의료대응,데이터 기반까지 인공지능 전환질병관리청(청장 임승관)은 12월 22일(화) 제3차 ｢질병관리 AX 위원회｣를 개최하고, 향후 5년간(2027~2031) 질병관리 분야 인공지능 전환의 방향을 담은 ｢질병관리 AX 중장기전략｣을 심의·의결하였다. 이번 중장기전략은 지난 7월 출범한 위원회를 중심으로 분야별 전문가 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616969&tblKey=GMN",
+          "filename": "[12.23.보도참고자료] 인공지능 기반 질병관리 청사진 마련 제3차 ｢질병관리 인공지능 전환(AX) 위원회｣ 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616970&tblKey=GMN",
+          "filename": "[12.23.보도참고자료] 인공지능 기반 질병관리 청사진 마련 제3차 ｢질병관리 인공지능 전환(AX) 위원회｣ 개최.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616971&tblKey=GMN",
+          "filename": "[별첨] ｢질병관리 AX 중장기전략｣ 요약본.pdf"
+        }
+      ],
+      "_attAt": "2026-12-23T00:08:06.154591+00:00"
     },
     {
       "title": "항공안전을 위한 약속, 현장의 실천으로 이어갑니다",
