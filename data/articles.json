@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T08:27:55.327700+00:00",
-  "count": 2999,
+  "updated": "2026-12-23T08:42:54.901850+00:00",
+  "count": 3000,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1175,11 +1175,12 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198617163&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617179&tblKey=GMN",
           "filename": "(261223)국립자연휴양림 보도자료-유지보수전담반 성과보고회.hwpx"
         }
       ],
-      "_attAt": "2026-12-23T02:42:45.405163+00:00"
+      "_attAt": "2026-12-23T08:42:48.470416+00:00",
+      "_attRev": 1
     },
     {
       "title": "강유정 장관, \"국악계 이번에는 반드시 제대로 바꾸겠다고 약속\"",
@@ -1191,16 +1192,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198617155&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617477&tblKey=GMN",
           "filename": "[1223]문체부보도자료-국악계 민관 협의체 2차 회의 개최.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198617154&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617478&tblKey=GMN",
           "filename": "[1223]문체부보도자료-국악계 민관 협의체 2차 회의 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-23T02:42:45.405163+00:00"
+      "_attAt": "2026-12-23T08:42:48.470416+00:00",
+      "_attRev": 1
     },
     {
       "title": "언어의 장벽을 넘어, 세계와 미래를 잇다 '제3차 특수외국어 교육 진흥 기본계획' 발표",
@@ -2931,6 +2933,27 @@
         }
       ],
       "_attAt": "2026-12-23T08:27:48.456388+00:00"
+    },
+    {
+      "title": "[보도참고] 알레르기 유발물질 미표시 '절임식품' 회수 조치",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795227",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-23T00:00:00+09:00",
+      "description": "[보도참고자료] 알레르기 유발물질 미표시 '절임식품' 회수 조치",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617711&tblKey=GMN",
+          "filename": "[26.12.23.(수) 보도참고자료] 알레르기 유발물질 미표시 &amp;apos;절임식품&amp;apos; 회수 조치.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617712&tblKey=GMN",
+          "filename": "[26.12.23.(수) 보도참고자료] 알레르기 유발물질 미표시 &amp;apos;절임식품&amp;apos; 회수 조치.pdf"
+        }
+      ],
+      "_attAt": "2026-12-23T08:42:48.470416+00:00"
     },
     {
       "title": "항공안전을 위한 약속, 현장의 실천으로 이어갑니다",
