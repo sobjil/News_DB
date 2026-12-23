@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T05:28:02.729605+00:00",
-  "count": 2967,
+  "updated": "2026-12-23T05:42:49.503734+00:00",
+  "count": 2968,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -2197,6 +2197,27 @@
         }
       ],
       "_attAt": "2026-12-23T05:27:46.709455+00:00"
+    },
+    {
+      "title": "민간 첨단기술을 미래국방의 핵심전력으로! 과기정통부, 국방부, 방사청이 힘을 모은다.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795179",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-23T00:00:00+09:00",
+      "description": "민간 첨단기술을 미래국방의 핵심전력으로! 과기정통부, 국방부, 방사청이 힘을 모은다. 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617442&tblKey=GMN",
+          "filename": "261224 조간 (보도) 민간 첨단기술을 미래국방의 핵심전력으로! 과기정통부, 국방부, 방사청이 힘을 모은다..hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617443&tblKey=GMN",
+          "filename": "261224 조간 (보도) 민간 첨단기술을 미래국방의 핵심전력으로! 과기정통부, 국방부, 방사청이 힘을 모은다..pdf"
+        }
+      ],
+      "_attAt": "2026-12-23T05:42:46.735101+00:00"
     },
     {
       "title": "항공안전을 위한 약속, 현장의 실천으로 이어갑니다",
