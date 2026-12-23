@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T23:43:15.948013+00:00",
-  "count": 2905,
+  "updated": "2026-12-23T23:57:50.891591+00:00",
+  "count": 2906,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -219,6 +219,27 @@
         }
       ],
       "_attAt": "2026-12-23T23:28:01.128042+00:00"
+    },
+    {
+      "title": "중기부, 소상공인 정책의 새로운 소통 창구'소소정책협의회' 출범",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795296",
+      "agency": "중소벤처기업부",
+      "agencyCode": "mss",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "중소벤처기업부(장관 이소영, 이하 중기부)는 12월 23일(수) 서울 SVC에서 소상공인 주요 협·단체, 생업 현장 소상공인, 분야별 전문가 등이 참석한 가운데 소상공인 정책의 새로운 소통 창구인 「소정책협의회」 출범을 알리는 출범 행사를 개최했다고 밝혔다. * '소소정책' : 소상공인이 스스로 만드는 소상공인 정책 이번 행사는 협의회 활동에 앞서 정책의 당사자인 소상공인과 정책 추진 방향을 공유하고, 현장의 목소리를 정책에 반영하기 위한 첫걸음을 함께하기 위해 마련되었다. 그동안 다양한 현장 간담회가 이어졌음에도 생업 현장의 소상",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618020&tblKey=GMN",
+          "filename": "261223_보도자료-_중기부,_소상공인_정책의_새로운_소통창구_소소정책협의회_출범.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618019&tblKey=GMN",
+          "filename": "261223_보도자료-_중기부,_소상공인_정책의_새로운_소통창구_소소정책협의회_출범.pdf"
+        }
+      ],
+      "_attAt": "2026-12-23T23:57:47.195568+00:00"
     },
     {
       "title": "충청남도 서천군, 규모 3.6 (최대진도 Ⅴ) 지진 발생(1보)",
