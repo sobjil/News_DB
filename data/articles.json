@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T01:13:02.460591+00:00",
-  "count": 2899,
+  "updated": "2026-12-23T01:27:47.982351+00:00",
+  "count": 2900,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -720,6 +720,27 @@
         }
       ],
       "_attAt": "2026-12-23T01:12:47.796625+00:00"
+    },
+    {
+      "title": "교정시설, 점자와 수어로 장애의 벽을 넘다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795097",
+      "agency": "법무부",
+      "agencyCode": "moj",
+      "pubDate": "2026-12-23T00:00:00+09:00",
+      "description": "교정시설, 점자와 수어로 장애의 벽을 넘다- 시각·청각장애 수용자를 위한 점자 안내책자 및 수어 안내영상 제작 -- 장애인 수용자의 정보접근권 보장 및 맞춤형 처우 강화 -법무부(장관 이용철)는 시각·청각장애 수용자의 정보접근권을 보장하고 안정적인 수용생활을 지원하기 위해 점자 안내책자 300부와 수어 안내영상을 제작하여 전국 교정시설에 배포하였습니다. [※ 상세내용 첨부파일 참조]",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617064&tblKey=GMN",
+          "filename": "(보도자료) 교정시설, 점자와 수어로 장애의 벽을 넘다 (배포즉시보도).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617063&tblKey=GMN",
+          "filename": "(보도자료) 교정시설, 점자와 수어로 장애의 벽을 넘다 (배포즉시보도).pdf"
+        }
+      ],
+      "_attAt": "2026-12-23T01:27:44.755859+00:00"
     },
     {
       "title": "항공안전을 위한 약속, 현장의 실천으로 이어갑니다",
