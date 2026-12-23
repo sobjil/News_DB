@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T00:08:09.898395+00:00",
-  "count": 2880,
+  "updated": "2026-12-23T00:12:48.355292+00:00",
+  "count": 2881,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -331,6 +331,27 @@
         }
       ],
       "_attAt": "2026-12-23T00:08:06.154591+00:00"
+    },
+    {
+      "title": "행복도시 평생교육원, 2026 녹색건축대전 국토부장관상 수상",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795077",
+      "agency": "행정중심복합도시건설청",
+      "agencyCode": "",
+      "pubDate": "2026-12-23T00:00:00+09:00",
+      "description": "행복도시 평생교육원, 2026 녹색건축대전 국토부장관상 수상 관련 보도자료입니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616975&tblKey=GMN",
+          "filename": "261223 행복청 26-110호 보도자료(평생교육원 녹색건축대전 수상).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616974&tblKey=GMN",
+          "filename": "261223 행복청 26-110호 보도자료(평생교육원 녹색건축대전 수상).pdf"
+        }
+      ],
+      "_attAt": "2026-12-23T00:12:44.349041+00:00"
     },
     {
       "title": "항공안전을 위한 약속, 현장의 실천으로 이어갑니다",
