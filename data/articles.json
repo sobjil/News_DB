@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T05:57:47.561657+00:00",
-  "count": 2968,
+  "updated": "2026-12-23T06:13:07.216045+00:00",
+  "count": 2969,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -326,21 +326,22 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198616969&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617006&tblKey=GMN",
           "filename": "[12.23.보도참고자료] 인공지능 기반 질병관리 청사진 마련 제3차 ｢질병관리 인공지능 전환(AX) 위원회｣ 개최.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198616970&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617007&tblKey=GMN",
           "filename": "[12.23.보도참고자료] 인공지능 기반 질병관리 청사진 마련 제3차 ｢질병관리 인공지능 전환(AX) 위원회｣ 개최.pdf"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198616971&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617008&tblKey=GMN",
           "filename": "[별첨] ｢질병관리 AX 중장기전략｣ 요약본.pdf"
         }
       ],
-      "_attAt": "2026-12-23T00:08:06.154591+00:00"
+      "_attAt": "2026-12-23T06:13:01.639436+00:00",
+      "_attRev": 1
     },
     {
       "title": "행복도시 평생교육원, 2026 녹색건축대전 국토부장관상 수상",
@@ -352,16 +353,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198616975&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616992&tblKey=GMN",
           "filename": "261223 행복청 26-110호 보도자료(평생교육원 녹색건축대전 수상).hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198616974&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198616991&tblKey=GMN",
           "filename": "261223 행복청 26-110호 보도자료(평생교육원 녹색건축대전 수상).pdf"
         }
       ],
-      "_attAt": "2026-12-23T00:12:44.349041+00:00"
+      "_attAt": "2026-12-23T06:13:01.639436+00:00",
+      "_attRev": 1
     },
     {
       "title": "충남 서천군 인근 규모 3.6 지진 관련, 원자로 시설 안전에는 영향 없는 것으로 확인",
@@ -2218,6 +2220,27 @@
         }
       ],
       "_attAt": "2026-12-23T05:42:46.735101+00:00"
+    },
+    {
+      "title": "크리에이터미디어산업 육성 성과를 한자리에",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795181",
+      "agency": "방송미디어통신위원회",
+      "agencyCode": "kmcc",
+      "pubDate": "2026-12-23T00:00:00+09:00",
+      "description": "크리에이터미디어산업 육성 성과를 한자리에- '2026 크리에이터미디어 지원사업 성과공유회' 개최… 우수기업 시상, 성장 모색 - 2026 크리에이터미디어산업 육성 성과를 공유하고 새로운 성장 기회를 모색하기 위한 성과 공유회가 개최됐다. 방송미디어통신위원회(위원장 김종철)와 한국전파진흥협회(회장 홍범식)는 23일 서울 크리에이터미디어콤플렉스에서 '2026 크리에이터미디어 지원사업 성과공유회'를 개최했다. 크리에이터와 미디어·콘텐츠 기업 등 산업계 관계자 30여 명이 참석하는 이번 행사에서는 사업 성과 공유, 산업 발전 유공자 및 우",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617499&tblKey=GMN",
+          "filename": "261223 (보도자료) 크리에이터미디어산업 육성 성과를 한자리에.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617498&tblKey=GMN",
+          "filename": "261223 (보도자료) 크리에이터미디어산업 육성 성과를 한자리에.pdf"
+        }
+      ],
+      "_attAt": "2026-12-23T06:13:01.639436+00:00"
     },
     {
       "title": "항공안전을 위한 약속, 현장의 실천으로 이어갑니다",
