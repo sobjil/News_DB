@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-23T02:13:09.357543+00:00",
-  "count": 2916,
+  "updated": "2026-12-23T02:27:49.790120+00:00",
+  "count": 2917,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1097,6 +1097,27 @@
         }
       ],
       "_attAt": "2026-12-23T02:12:47.284434+00:00"
+    },
+    {
+      "title": "고용노동 데이터, 어디에 무엇이 있을까? 500,349개 항목 담은 '데이터 지도' 공개",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795114",
+      "agency": "고용노동부",
+      "agencyCode": "moel",
+      "pubDate": "2026-12-23T00:00:00+09:00",
+      "description": "- 12월 23일(수), 고용노동부·12개 산하기관 메타데이터 공개고용노동부(장관 김영훈)는 본부와 12개 산하기관이 운영하는 정보시스템의 메타데이터를 12월 23일(수) 공공데이터포털(data.go.kr)에 공개한다. 메타데이터는 어느 기관의 어떤 시스템에 어떤 데이터가 있는지 알려주는 '데이터 지도'라고 할 수 있다. 고용노동부와 산하기관은 활용 가능성 등을 검토해 전체 컬럼 789,570개 중 500,349개(63.4%)를 공개 대상으로 정했으며, 공개 항목은 시스템 구성 정보 등 보안과 관련된 정보를 제외한 10개 항목이다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617135&tblKey=GMN",
+          "filename": "261223_보도자료_고용노동부·12개 산하기관 메타데이터 공개.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198617134&tblKey=GMN",
+          "filename": "261223_보도자료_고용노동부·12개 산하기관 메타데이터 공개.pdf"
+        }
+      ],
+      "_attAt": "2026-12-23T02:27:46.436055+00:00"
     },
     {
       "title": "항공안전을 위한 약속, 현장의 실천으로 이어갑니다",
