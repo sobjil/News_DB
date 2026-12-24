@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T05:28:00.908330+00:00",
-  "count": 2950,
+  "updated": "2026-12-24T05:42:51.441073+00:00",
+  "count": 2951,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -221,16 +221,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198618011&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618014&tblKey=GMN",
           "filename": "[26-1081] (보도자료) 한미 외교장관 통화(12.24) 결과.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198618012&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618015&tblKey=GMN",
           "filename": "[26-1081] (보도자료) 한미 외교장관 통화(12.24) 결과.pdf"
         }
       ],
-      "_attAt": "2026-12-23T23:28:01.128042+00:00"
+      "_attAt": "2026-12-24T05:42:46.253136+00:00",
+      "_attRev": 1
     },
     {
       "title": "중기부, 소상공인 정책의 새로운 소통 창구'소소정책협의회' 출범",
@@ -1246,6 +1247,27 @@
         }
       ],
       "_attAt": "2026-12-24T05:12:47.664224+00:00"
+    },
+    {
+      "title": "12.5.~6. 호우·우박 피해 복구에 총 133억 원 투입",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795356",
+      "agency": "행정안전부",
+      "agencyCode": "mois",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "- 농작물 등 사유시설 피해에 재난지원금 133억원 지원 결정- 세금 납부 유예 등 간접 지원 병행...피해 주민 일상 회복 지원 중앙재난안전대책본부(본부장: 한준호 행정안전부 장관)는 12월 24일(목) 중앙재난안전대책본부회의 심의를 거쳐 지난 12월 5일~6일 호우·우박·강풍 피해액을 129억 원으로 확정하고, 복구비 총 133억 원을 투입하기로 결정했다. 평년과 달리 12월 초순 기상관측소 중 38개 지점에서 일강수량 최고 기록을 경신하는 많은 비가 내렸다. 이로 인해 전남광주 무안군·함평군, 경북 고령군 등 전국 20개 시·",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618336&tblKey=GMN",
+          "filename": "261224 (즉시) 12.5.~6. 호우·우박 피해 복구에 총 133억 원 투입(복구지원과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618337&tblKey=GMN",
+          "filename": "261224 (즉시) 12.5.~6. 호우·우박 피해 복구에 총 133억 원 투입(복구지원과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T05:42:46.253136+00:00"
     },
     {
       "title": "충청남도 서천군, 규모 3.6 (최대진도 Ⅴ) 지진 발생(1보)",
