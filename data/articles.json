@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T09:28:09.487304+00:00",
-  "count": 2965,
+  "updated": "2026-12-24T09:42:51.883895+00:00",
+  "count": 2966,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1592,6 +1592,27 @@
         }
       ],
       "_attAt": "2026-12-24T09:27:47.460275+00:00"
+    },
+    {
+      "title": "(참고자료)14차 최고가격 동결, 정유사 3분기 손실보전금액 확정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795382",
+      "agency": "산업통상부",
+      "agencyCode": "motir",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "14차 최고가격 동결,정유사 3분기 손실보전금액 확정- 리터당 휘발유 1,724원, 경유 1,713원, 등유 1,320원 -- 국제 유가 안정세를 감안하여 최고가격제도의 단계적 정상화 검토 -- 원가 기반 손실보전 원칙 하, 5개 석유정제업자에 총 1조 78억원 통보- 산업통상부(장관 김정관, 이하 산업부)는 12월 25일(금) 00시부터 적용될 14차 석유 최고가격을 기존 13차 최고가격으로 동결한다고 발표하였다. 이번 14차 최고가격은 리터당 휘발유 1,724원, 경유 1,713원, 등유 1,320원이다. 최근 호르무즈 해협 인",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618518&tblKey=GMN",
+          "filename": "(참고자료, 24(목) 18시 엠바고) 석유산업과, 14차 최고가격 동결, 정유사 3분기 손실보전금액 확정.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618517&tblKey=GMN",
+          "filename": "(참고자료, 24(목) 18시 엠바고) 석유산업과, 14차 최고가격 동결, 정유사 3분기 손실보전금액 확정.pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T09:42:48.618529+00:00"
     },
     {
       "title": "충청남도 서천군, 규모 3.6 (최대진도 Ⅴ) 지진 발생(1보)",
