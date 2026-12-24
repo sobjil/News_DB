@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T02:27:48.124112+00:00",
-  "count": 2931,
+  "updated": "2026-12-24T02:31:16.479593+00:00",
+  "count": 2932,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -775,6 +775,27 @@
         }
       ],
       "_attAt": "2026-12-24T02:27:44.424675+00:00"
+    },
+    {
+      "title": "2026년 상반기 통신이용자정보 및통신사실확인자료 제공 등 현황 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795329",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "2026년 상반기 통신이용자정보 및통신사실확인자료 제공 등 현황 발표 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618147&tblKey=GMN",
+          "filename": "261224 즉시 (보도) 2026년 상반기 통신이용자정보 및통신사실확인자료 제공 등 현황 발표.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618148&tblKey=GMN",
+          "filename": "261224 즉시 (보도) 2026년 상반기 통신이용자정보 및통신사실확인자료 제공 등 현황 발표.pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T02:31:01.322908+00:00"
     },
     {
       "title": "충청남도 서천군, 규모 3.6 (최대진도 Ⅴ) 지진 발생(1보)",
@@ -3659,8 +3680,8 @@
           "filename": "261223 (통일부 보도자료) 백낙청 서울대 명예교수 등 54명(단체), 「2026 민간통일운동 유공」 포상 수상.pdf"
         }
       ],
-      "_attAt": "2026-12-23T20:27:47.135754+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-24T02:31:01.322908+00:00",
+      "_attRev": 3
     },
     {
       "title": "30일 이상 미국 체류시 반드시 주소 변경 신고하세요!",
