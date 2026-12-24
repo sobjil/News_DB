@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T03:00:57.067681+00:00",
-  "count": 2934,
+  "updated": "2026-12-24T03:16:03.263113+00:00",
+  "count": 2940,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -72,16 +72,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198618002&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618061&tblKey=GMN",
           "filename": "[12.24.목 석간] 제6기(’27~’29) 상급종합병원 47개소 지정.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198618003&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618062&tblKey=GMN",
           "filename": "[12.24.목 석간] 제6기(’27~’29) 상급종합병원 47개소 지정.pdf"
         }
       ],
-      "_attAt": "2026-12-23T21:12:46.322416+00:00"
+      "_attAt": "2026-12-24T03:15:45.446958+00:00",
+      "_attRev": 1
     },
     {
       "title": "철도안전 강화 종합대책 발표 \"사후 대응에서 선제적 예방으로 전환\"",
@@ -102,7 +103,8 @@
           "filename": "261224(석간) 철도안전 강화 종합대책 발표(철도안전정책과).pdf"
         }
       ],
-      "_attAt": "2026-12-23T21:12:46.322416+00:00"
+      "_attAt": "2026-12-24T03:15:45.446958+00:00",
+      "_attRev": 1
     },
     {
       "title": "'26년 3분기 건설공사 계약액",
@@ -123,7 +125,8 @@
           "filename": "261224(석간) 26년 3분기 건설공사 계약액(건설정책과).pdf"
         }
       ],
-      "_attAt": "2026-12-23T21:12:46.322416+00:00"
+      "_attAt": "2026-12-24T03:15:45.446958+00:00",
+      "_attRev": 1
     },
     {
       "title": "해양수산부, 연안 여객 항로 안정화 지원으로 섬 주민의 일상을 지킨다",
@@ -144,7 +147,8 @@
           "filename": "261224(6시) 해양수산부, 연안 여객 항로 안정화 지원으로 섬 주민의 일상을 지킨다(연안해운과).pdf"
         }
       ],
-      "_attAt": "2026-12-23T21:12:46.322416+00:00"
+      "_attAt": "2026-12-24T03:15:45.446958+00:00",
+      "_attRev": 1
     },
     {
       "title": "북미에서 날아온 겨울손님, 미기록종 작은흰기러기 첫 확인",
@@ -155,12 +159,18 @@
       "description": "▷ 국립생물자원관, 겨울철 조류 동시총조사(센서스)에서 발견··· 북미 대륙에 주로 분포하는 종의 이례적 국내 도래기후에너지환경부 소속 국립생물자원관(관장 유호)은 올해 12월에 실시한 '겨울철 조류 동시총조사(센서스)'에서 그동안 국내에 관찰 기록이 없었던 미기록종* '작은흰기러기(가칭)'를 경기도 파주시 공릉천 하류에서 처음으로 확인했다고 밝혔다.* 다른 나라에는 서식이 알려졌지만 국내(대한민국)에 처음으로 서식이 확인된 종작은흰기러기(영명 Ross's Goose, 학명 Anser rossii)는 오리과에 속하는 몸길이 57~6",
       "attachments": [
         {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618042&tblKey=GMN",
+          "filename": "(자원관 12.24) 북미에서 날아온 겨울손님 미기록종 작은흰기러기 첫 확인(보도자료).hwpx"
+        },
+        {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198618004&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618041&tblKey=GMN",
           "filename": "(자원관 12.24) 북미에서 날아온 겨울손님, 미기록종 작은흰기러기 첫 확인(보도자료).pdf"
         }
       ],
-      "_attAt": "2026-12-23T21:12:46.322416+00:00"
+      "_attAt": "2026-12-24T03:15:45.446958+00:00",
+      "_attRev": 1
     },
     {
       "title": "소방청, 성탄절·연말연시 특별경계근무 돌입…국민안전 확보에 온 힘(총력)",
@@ -848,6 +858,132 @@
         }
       ],
       "_attAt": "2026-12-24T03:00:46.751860+00:00"
+    },
+    {
+      "title": "성탄절, 새해 연휴 기온 급락...\"야외활동 시 한랭질환 주의\"",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795338",
+      "agency": "행정안전부",
+      "agencyCode": "mois",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "- 성탄절 이후 기온 크게 떨어질 전망…외출 전 날씨정보 확인 및 방한용품 준비- 2021년 성탄절 주말, 추위 겹치며 야외 환자 늘어- 올해 첫날(2026.1.1.) 한랭질환자 21명 발생, 지난겨울 하루 기준 최다 행정안전부(장관 한준호)는 성탄절부터 새해까지 이어지는 연말연시를 맞아 산행, 해맞이 등 야외 활동 시 동상과 저체온증 같은 한랭질환에 각별히 주의해 달라고 당부했다. 국립재난안전연구원(이하 연구원)이 최근 13년간(2013년 12월~2026년 2월) 질병관리청 한랭질환 응급실감시체계 자료와 기상청 기온 자료를 분석한",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618204&tblKey=GMN",
+          "filename": "261225 (조간) 성탄절 새해 연휴 기온 급락...“ 야외활동 시 한랭질환 주의”(국립재난안전연구원 방재연구실).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618205&tblKey=GMN",
+          "filename": "261225 (조간) 성탄절 새해 연휴 기온 급락...“ 야외활동 시 한랭질환 주의”(국립재난안전연구원 방재연구실).pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T03:15:45.446958+00:00"
+    },
+    {
+      "title": "2025년 프랜차이즈(가맹점)통계 결과(잠정)",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795336",
+      "agency": "국가데이터처",
+      "agencyCode": "mods",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "2025년 프랜차이즈(가맹점)통계 결과(잠정) 보도자료 입니다. ◇ 프랜차이즈 가맹점수는 35만 9천개로 전년 대비 3.3% 증가◇ 종사자수는 103만 8천명으로 7.1% 감소, 가맹점당 종사자수는 10.1% 감소◇ 매출액은 125조 1천억원으로 2.4% 증가, 가맹점당 매출액은 0.9% 감소※ 자세한 사항은 첨부된 파일을 참조하여 주시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618200&tblKey=GMN",
+          "filename": "2025년 프랜차이즈(가맹점)통계 결과(잠정).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618201&tblKey=GMN",
+          "filename": "2025년 프랜차이즈(가맹점)통계 결과(잠정).pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T03:15:45.446958+00:00"
+    },
+    {
+      "title": "한국의 사회동향 2026",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795335",
+      "agency": "국가데이터처",
+      "agencyCode": "mods",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "Ⅰ. 인구, 가구·가족, 주거 영역 1. 최근 출생아 수 및 출산율 반등의 인구학적 요인 분석 2. 가족 돌봄 현황과 추세, 미래 3. 1인 가구 증가에 따른 주거실태 변화와 주거격차 4. 대도시권 통근 여건과 주거환경의 관계 분석Ⅱ. 소득·소비·자산, 노동, 여가 영역 1. 자산불평등 현황과 세대 간 이전 효과 2. 초고령사회 노인가구의 소비구조 변화와 집단별 소비격차 3. 쉬었음 청년의 이해 4. 여가시간의 성별 차이 및 돌봄의 영향Ⅲ. 범죄･안전, 생활환경, 주관적 웰빙, 교육·훈련 영역 1. 청소년 범죄의 변화 추이와 특성에",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618198&tblKey=GMN",
+          "filename": "한국의 사회동향 2026.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618199&tblKey=GMN",
+          "filename": "한국의 사회동향 2026.pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T03:15:45.446958+00:00"
+    },
+    {
+      "title": "2025년 일자리행정통계 개인사업자 부채(잠정)",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795334",
+      "agency": "국가데이터처",
+      "agencyCode": "mods",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "[2025년 일자리행정통계 개인사업자 부채(잠정) 주요결과]1. 개인사업자 부채 총괄□ 2025년 12월말 기준 개인사업자 평균대출은 1억 7,872만원으로 전년 대비 0.2%(-40만원) 감소 ㅇ 연체율(대출잔액 기준)은 1.16%로 전년보다 0.19%p 상승2. 성별·연령별 부채□ (성별) 평균대출은 남자 2억 544만원, 여자 1억 4,305만원이며, 전년 대비 남자는 0.1%(21만원) 증가, 여자는 0.9%(-135만원) 감소 ㅇ 연체율(대출잔액 기준)은 남자 1.17%, 여자 1.14%임□ (연령별) 평균대출은 50대(2",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618196&tblKey=GMN",
+          "filename": "2025년 일자리행정통계 개인사업자 부채(잠정).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618197&tblKey=GMN",
+          "filename": "2025년 일자리행정통계 개인사업자 부채(잠정).pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T03:15:45.446958+00:00"
+    },
+    {
+      "title": "선거철 공직기강 등 점검",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795333",
+      "agency": "감사원",
+      "agencyCode": "",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "선거철 공직기강 등 점검 자세한 내용은 첨부파일 확인해주세요.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618190&tblKey=GMN",
+          "filename": "(20261224)보도자료(선거철 공직기강 등 점검).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618188&tblKey=GMN",
+          "filename": "공개문 전문.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618191&tblKey=GMN",
+          "filename": "(20261224)보도자료(선거철 공직기강 등 점검).pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T03:15:45.446958+00:00"
+    },
+    {
+      "title": "경기도교육청 '운전면허취득지원사업' 예산 부실 편성 등에 대한 감사(국회감사요구)",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795332",
+      "agency": "감사원",
+      "agencyCode": "",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "경기도교육청 '운전면허취득지원사업' 예산 부실 편성 등에 대한 감사(국회감사요구) 자세한 내용은 첨부파일 확인해주세요.",
+      "attachments": [
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618186&tblKey=GMN",
+          "filename": "공개문 전문.pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T03:15:45.446958+00:00"
     },
     {
       "title": "충청남도 서천군, 규모 3.6 (최대진도 Ⅴ) 지진 발생(1보)",
