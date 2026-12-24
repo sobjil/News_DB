@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T04:42:49.651589+00:00",
-  "count": 2944,
+  "updated": "2026-12-24T04:57:50.840352+00:00",
+  "count": 2946,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1099,6 +1099,53 @@
         }
       ],
       "_attAt": "2026-12-24T04:42:42.987823+00:00"
+    },
+    {
+      "title": "산림청, 100만 그루 나무의 이야기와 함께한 특별한 송년회",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795346",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "산림청, 100만 그루 나무의 이야기와 함께한 특별한 송년회- 다큐멘터리 '나무의 노래' 관람과 감독과의 대화로 숲의 가치 되새겨 - 산림청(청장 박은식)은 23일 대전광역시 소재 독립영화관에서 기획조정관실·직속실과 직원 57명이 참석한 가운데 숲과 나무를 주제로 한 특별한 송년 모임을 개최했다고 밝혔다. 이번 송년 모임은 의례적인 송년 모임에서 벗어나 문화예술을 매개로, 한 해 동안의 노고를 서로 격려하고 산림 공직자로서의 자긍심과 산림행정의 가치를 되새기기 위해 마련됐다. 이날 관람한 다큐멘터리 영화 '나무의 노래'는 중앙아메리",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618256&tblKey=GMN",
+          "filename": "(261224)보도자료-산림청__100만_그루_나무의_이야기와_함께한_특별한_송년회.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618258&tblKey=GMN",
+          "filename": "(261224)보도자료-산림청__100만_그루_나무의_이야기와_함께한_특별한_송년회.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618257&tblKey=GMN",
+          "filename": "(261224)보도자료-산림청__100만_그루_나무의_이야기와_함께한_특별한_송년회.hwp"
+        }
+      ],
+      "_attAt": "2026-12-24T04:57:45.577804+00:00"
+    },
+    {
+      "title": "장관, 여명학교 방문 및 북향민 청소년 격려",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795347",
+      "agency": "통일부",
+      "agencyCode": "unikorea",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "홍익표 통일부 장관, 성탄절을 앞두고 여명학교 방문해 북향민 청소년 격려- \"여러분의 용기와 꿈이 한반도의 평화와 미래\" 강조- 학생들의 새해 소망 담긴 '소망카드' 직접 읽고 응원 메시지 전달 【관련 국정과제】 116. 분단고통 해소와 인도적 문제 해결 □ 홍익표 통일부 장관은 12월 24일(목) 오전, 서울 소재 북향민 청소년 대안학교인 여명학교(교장 조명숙)를 방문하여 학생들과 교직원을 격려하고 소통의 시간을 가졌다. o 이번 방문은 연말연시를 맞아 낯선 환경 속에서 학업에 매진하고 있는 북향민 청소년들을 응원하고, 학교 현장",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618264&tblKey=GMN",
+          "filename": "261224 (통일부 보도자료) 장관, 여명학교 방문 및 북향민 청소년 격려.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618265&tblKey=GMN",
+          "filename": "261224 (통일부 보도자료) 장관, 여명학교 방문 및 북향민 청소년 격려.pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T04:57:45.577804+00:00"
     },
     {
       "title": "충청남도 서천군, 규모 3.6 (최대진도 Ⅴ) 지진 발생(1보)",
@@ -4313,8 +4360,8 @@
           "filename": "261223_보도자료_2027년_창업지원_4조_6,943억_원,_역대_최대_규모.pdf"
         }
       ],
-      "_attAt": "2026-12-23T22:43:00.569878+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-24T04:57:45.577804+00:00",
+      "_attRev": 3
     },
     {
       "title": "(참고) 「(약칭)초광역특구법 관련 원포인트 사회적 대화」 제16차 실무협의체 개최",
