@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T04:57:50.840352+00:00",
-  "count": 2946,
+  "updated": "2026-12-24T05:12:57.060199+00:00",
+  "count": 2950,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -208,7 +208,8 @@
           "filename": "[1224]문체부보도자료-2026년 11월 방한 관광 동향 발표.pdf"
         }
       ],
-      "_attAt": "2026-12-23T23:12:45.800516+00:00"
+      "_attAt": "2026-12-24T05:12:47.664224+00:00",
+      "_attRev": 1
     },
     {
       "title": "한미 외교장관 통화(12.24.) 결과",
@@ -1146,6 +1147,105 @@
         }
       ],
       "_attAt": "2026-12-24T04:57:45.577804+00:00"
+    },
+    {
+      "title": "국민과 함께 만드는 미래 의료, 「의료혁신 2045 녹서」 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795352",
+      "agency": "보건복지부",
+      "agencyCode": "mw",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "국민과 함께 만드는 미래 의료, 「의료혁신 2045 녹서」 발표- 제13차 의료혁신위원회(12.24.) 논의 거쳐 3대 분야 10대 의제 제시 - - 2027년 연중 사회적 대화 추진, 결과 바탕으로 「의료혁신 2045 백서」 마련 -- 국민 중 '현재 의료에 만족' 75.8%, 20년 뒤 '나아질 것'은 36.7% - 정부는 12월 24일(목) 오전 10시 정부서울청사에서 정기현 위원장 주재로 제13차 의료혁신위원회*(위원장 정기현)를 개최하고, 「의료혁신 2045 녹서**」(이하 '녹서(綠書, Green Paper)')를 발표하",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618299&tblKey=GMN",
+          "filename": "[12.24.목 브리핑 시작(14시) 이후] 국민과 함께 만드는 미래 의료, 의료혁신 2045 녹서 발표.hwpx"
+        },
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618301&tblKey=GMN",
+          "filename": "(별첨2) 2045 보건의료 국민 인식조사 개요 및 주요 결과.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618300&tblKey=GMN",
+          "filename": "[12.24.목 브리핑 시작(14시) 이후] 국민과 함께 만드는 미래 의료, 의료혁신 2045 녹서 발표.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618302&tblKey=GMN",
+          "filename": "(별첨2) 2045 보건의료 국민 인식조사 개요 및 주요 결과.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618303&tblKey=GMN",
+          "filename": "(별첨1) 국민과 함께 만드는 미래 의료 의료혁신 2045 녹서.pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T05:12:47.664224+00:00"
+    },
+    {
+      "title": "농식품부, 한파 및 강설 대비 상황 점검 회의 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795351",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 24일(목) 오후, 농업재해대책상황실에서 김영수 농촌소득에너지정책관 주재로 농촌진흥청과 9개 시도가 참석한 가운데 한파 및 강설에 따른 재해대비 상황점검 회의를 개최하였다. 이번 회의는 성탄절 연휴에 충청권, 전라권 중심으로 비 또는 눈이 내리고 12월 26일에는 제주도를 제외한 전국이 영하 10도에 가까운 한파가 예보됨에 따라 농업 분야 피해 최소화를 위해 지방정부의 대비 상황을 점검하기 위해 마련되었다. 이번 회의에서는 강설로 인한 비닐하우스, 축사시설 등에 대한 재해예방",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618286&tblKey=GMN",
+          "filename": "(농촌소득에너지정책관-농업재해지원팀) 농식품부 한파 및 강설 대비 상황 점검 회의 개최 보도자료(12.24. 14시 배포 시).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618287&tblKey=GMN",
+          "filename": "(농촌소득에너지정책관-농업재해지원팀) 농식품부 한파 및 강설 대비 상황 점검 회의 개최 보도자료(12.24. 14시 배포 시).pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T05:12:47.664224+00:00"
+    },
+    {
+      "title": "적극행정으로 지방정부 가축방역 인력 보강",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795350",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "농림축산식품부(장관 송미령, 이하 '농식품부')는 지방정부의 가축방역 인력 공백을 해소하기 위해 적극행정위원회 심의·의결을 거쳐, 지방자치단체의 장이 퇴직 수의직 공무원을 가축방역관으로 위촉할 수 있도록 하였다. 일선 시·군에서는 가축방역관 결원이 지속되고 신규 공중방역수의사도 급감하면서 가축전염병 예방과 발생 대응에 어려움을 겪어 왔다. 특히 고병원성 조류인플루엔자(AI), 구제역 등 가축전염병 발생 위험이 높은 겨울철에는 현장 방역관리와 발생농장 주변 예찰 등 방역 수요가 집중되어 현장 인력의 부담이 더욱 가중되고 있다. * 지",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618284&tblKey=GMN",
+          "filename": "(방역정책국-방역정책과) 적극행정으로 지방정부 가축방역 인력 보강 보도자료(12.24. 배포 시).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618285&tblKey=GMN",
+          "filename": "(방역정책국-방역정책과) 적극행정으로 지방정부 가축방역 인력 보강 보도자료(12.24. 배포 시).pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T05:12:47.664224+00:00"
+    },
+    {
+      "title": "[보도자료] 제20회 국가정책조정회의",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795349",
+      "agency": "국무조정실",
+      "agencyCode": "opm",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "국민의 더 나은 일상을 위해시대의 변화에 대응하는 정부- 한성숙 국무총리, 2026년 마지막 국가정책조정회의 주재- (안건1) 범정부 드론·대드론 표준·인증체계 구축으로 국내산업 성장 뒷받침- (안건2) 국민이 체감하는 민원 혁신 성과 창출 및 실천사례 확산- (안건3) 업역 규제 합리화를 통한 국가유산수리 품질 및 효율성 제고【관련 국정과제】(안건1) 109. 국방 환경 변화에 대비한 정예 군사력 건설(안건2) 16. 국민권익을 실현하는 반부패 개혁(안건3) 104. 전 국민이 누리고 세계인과 소통하는 K-컬쳐□한성숙 국무총리는 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618282&tblKey=GMN",
+          "filename": "261224 제20회 국가정책조정회의 통합보도자료(최종).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618283&tblKey=GMN",
+          "filename": "261224 제20회 국가정책조정회의 통합보도자료(최종).pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T05:12:47.664224+00:00"
     },
     {
       "title": "충청남도 서천군, 규모 3.6 (최대진도 Ⅴ) 지진 발생(1보)",
