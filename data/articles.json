@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T05:57:47.009511+00:00",
-  "count": 2951,
+  "updated": "2026-12-24T06:12:52.728965+00:00",
+  "count": 2953,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -252,7 +252,8 @@
           "filename": "261223_보도자료-_중기부,_소상공인_정책의_새로운_소통창구_소소정책협의회_출범.pdf"
         }
       ],
-      "_attAt": "2026-12-23T23:57:47.195568+00:00"
+      "_attAt": "2026-12-24T06:12:45.918250+00:00",
+      "_attRev": 1
     },
     {
       "title": "온누리상품권 역대 최대 6.1조원 판매...2027년 전통시장 소비혜택 최대 15%로 확대",
@@ -1268,6 +1269,48 @@
         }
       ],
       "_attAt": "2026-12-24T05:42:46.253136+00:00"
+    },
+    {
+      "title": "저수온 재난 예·경보 '주의' 단계 발령",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795360",
+      "agency": "해양수산부",
+      "agencyCode": "mof",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "저수온 재난 예·경보 '주의' 단계 발령 - 서해 연안 및 남해서부 내만 14개 해역에 저수온 예비특보 발표 - 주말 한파로 수온 급락 예상... 사료 공급량 조절과 보온시설 점검 당부 해양수산부(장관 황종우)는 12월 24일(목) 15시 부로 저수온 재난 예·경보 '주의*'단계를 발령한다고 밝혔다. 이는 국립수산과학원(이하 '수과원')이 이날 14시를 기해 서해 연안 및 남해서부 내만 등 14개 해역**에 저수온 예비특보를 발표한 데 따른 조치이다. * 저수온 재난 예·경보 단계: 관심 → 주의 → 심각 Ⅰ → 심각 Ⅱ ** 인천",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618357&tblKey=GMN",
+          "filename": "261224(즉시 보도 가능) 저수온 재난 예·경보 &#039;주의&#039; 단계 발령(어촌양식정책과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618356&tblKey=GMN",
+          "filename": "261224(즉시 보도 가능) 저수온 재난 예·경보 &#039;주의&#039; 단계 발령(어촌양식정책과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T06:12:45.918250+00:00"
+    },
+    {
+      "title": "법무부 기술직 공무원 인사",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795361",
+      "agency": "법무부",
+      "agencyCode": "moj",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "법무부 기술직 공무원 인사○ 법무부는 기술직 공무원 인사를 아래와 같이 시행함. - 서기관 전보 : 2명 - 인사 일정 : 2027. 1. 1.(금) [※ 상세내용 첨부파일 참조]",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618359&tblKey=GMN",
+          "filename": "(보도자료) 법무부 기술직 공무원 인사(배포즉시보도).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618358&tblKey=GMN",
+          "filename": "(보도자료) 법무부 기술직 공무원 인사(배포즉시보도).pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T06:12:45.918250+00:00"
     },
     {
       "title": "충청남도 서천군, 규모 3.6 (최대진도 Ⅴ) 지진 발생(1보)",
