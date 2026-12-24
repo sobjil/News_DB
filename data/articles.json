@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T07:13:05.130513+00:00",
-  "count": 2955,
+  "updated": "2026-12-24T07:27:49.946419+00:00",
+  "count": 2957,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1363,6 +1363,48 @@
         }
       ],
       "_attAt": "2026-12-24T06:57:45.773460+00:00"
+    },
+    {
+      "title": "2026년 제61차 위원회 결과",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795365",
+      "agency": "방송미디어통신위원회",
+      "agencyCode": "kmcc",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "2026년 제61차 위원회 결과[의결 안건]가. 지상파방송사업자 방송국 변경허가에 관한 건(KBS 제1UHDTV방송국) o 「전파법」 및 같은 법 시행령에 따라 한국방송공사(KBS) 제1UHDTV방송국의 방송사항(시범방송 허가 유효기간)에 대한 변경허가를 심의·의결했습니다.나. 「위치정보의 관리적·기술적 보호조치 기준」 고시 개정(안)에 관한 건 o 위치정보시스템 접근권한 부여·변경·말소 내역 기록의 최소 보관 기관을 5년에서 3년으로 개정하고, 위치정보사업자 등이 실시해야 하는 정기적 교육의 주기를 연 1회 이상으로 명확화하는 「",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618399&tblKey=GMN",
+          "filename": "261224 제61차 위원회 결과 브리핑.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618398&tblKey=GMN",
+          "filename": "261224 제61차 위원회 결과 브리핑.pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T07:27:45.564512+00:00"
+    },
+    {
+      "title": "'암표 이제 그만!' 문체부, ''착!'한 운전 캠페인' 경찰청, 국민이 직접 4분기 정책 소통 혁신 사례로 선정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795367",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "'암표 이제 그만!' 문체부, ''착!'한 운전 캠페인' 경찰청, 국민이 직접 4분기 정책 소통 혁신 사례로 선정 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1224]문체부보도자료-2026년 4분기 내가 뽑은 정책 소통 케이 선정.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618403&tblKey=GMN",
+          "filename": "[1224]문체부보도자료-2026년 4분기 내가 뽑은 정책 소통 케이 선정.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618402&tblKey=GMN",
+          "filename": "[1224]문체부보도자료-2026년 4분기 내가 뽑은 정책 소통 케이 선정.pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T07:27:45.564512+00:00"
     },
     {
       "title": "충청남도 서천군, 규모 3.6 (최대진도 Ⅴ) 지진 발생(1보)",
