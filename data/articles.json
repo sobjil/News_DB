@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-24T02:31:16.479593+00:00",
-  "count": 2932,
+  "updated": "2026-12-24T02:46:04.796933+00:00",
+  "count": 2933,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -796,6 +796,27 @@
         }
       ],
       "_attAt": "2026-12-24T02:31:01.322908+00:00"
+    },
+    {
+      "title": "[12.24.보도참고자료] 국내 개발 메르스 치료 항체로 선제적 대응 기반 마련",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795330",
+      "agency": "질병관리청",
+      "agencyCode": "kdca",
+      "pubDate": "2026-12-24T00:00:00+09:00",
+      "description": "국내 개발 메르스 치료 항체로 선제적 대응 기반 마련 - 동물실험에서 메르스 치료제 후보물질의 예방·치료효과 확인 - 2029~2030년 임상시험 진입 목표로 후속 연구 추진 - mRNA 기반 차세대 항체치료제 개발 연구 병행질병관리청(청장 임승관) 국립보건연구원(원장 남재환)은 중동호흡기증후군(이하 메르스)*의 국내 유입 및 재유행에 선제적으로 대비하기 위해 그간 추진해 온 메르스 치료제 개발 연구 성과와 향후 계획을 공개하였다. * 중동호흡기증후군: 메르스 코로나바이러스(MERS-CoV) 감염에 의한 급성 호흡기 질환 최근 중국",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618151&tblKey=GMN",
+          "filename": "[12.24.보도참고자료] 국내 개발 메르스 치료 항체로 선제적 대응 기반 마련.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618152&tblKey=GMN",
+          "filename": "[12.24.보도참고자료] 국내 개발 메르스 치료 항체로 선제적 대응 기반 마련.pdf"
+        }
+      ],
+      "_attAt": "2026-12-24T02:46:01.935697+00:00"
     },
     {
       "title": "충청남도 서천군, 규모 3.6 (최대진도 Ⅴ) 지진 발생(1보)",
