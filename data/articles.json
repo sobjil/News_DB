@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-25T00:49:50.032032+00:00",
-  "count": 2814,
+  "updated": "2026-12-25T01:05:07.922805+00:00",
+  "count": 2815,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -82,6 +82,27 @@
         }
       ],
       "_attAt": "2026-12-24T22:49:46.661962+00:00"
+    },
+    {
+      "title": "(보도설명)이제 혁신도시 기업의 입주와 성장 공공기관 협업 등 전 과정을 지원합니다.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795398",
+      "agency": "기획예산처",
+      "agencyCode": "mpb",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "description": "2026.12.24. 매일경제 「지방 살린다면서 기업유치 예산은 40% 삭감」 보도 관련입니다자세한 내용은 첨부파일을 참고하여 주시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618645&tblKey=GMN",
+          "filename": "261225(보도설명) 이제 혁신도시 기업의 입주와 성장 공공기관 협업 등 전 과정을 지원합니다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618646&tblKey=GMN",
+          "filename": "261225(보도설명) 이제 혁신도시 기업의 입주와 성장 공공기관 협업 등 전 과정을 지원합니다.pdf"
+        }
+      ],
+      "_attAt": "2026-12-25T01:05:02.275047+00:00"
     },
     {
       "title": "제6기('27~'29) 상급종합병원 47개소 지정",
@@ -1404,8 +1425,8 @@
           "filename": "261224_(보도자료)_｢제31회_중소벤처기업_금융지원상｣_시상식_개최.pdf"
         }
       ],
-      "_attAt": "2026-12-24T19:04:56.609451+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-25T01:05:02.275047+00:00",
+      "_attRev": 3
     },
     {
       "title": "6·25 전사자 유해발굴사업 관계기관 협의회 개최…유해발굴 성과제고 방안 모색",
@@ -1421,8 +1442,8 @@
           "filename": "261224 [국방부보도자료] 유해발굴 관계기관 협의회.pdf"
         }
       ],
-      "_attAt": "2026-12-24T19:04:56.609451+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-25T01:05:02.275047+00:00",
+      "_attRev": 3
     },
     {
       "title": "2026년 제61차 위원회 결과",
