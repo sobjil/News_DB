@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T05:33:27.406186+00:00",
-  "count": 2673,
+  "updated": "2026-12-26T05:48:28.034613+00:00",
+  "count": 2674,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -149,6 +149,27 @@
       ],
       "_attAt": "2026-12-25T23:03:28.255303+00:00",
       "_attRev": 3
+    },
+    {
+      "title": "청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방역관리 강화",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795411",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "description": "구제역 중앙사고수습본부(본부장 송미령 농림축산식품부장관, 이하 '중수본')는 12월 25일(금) 충청북도 청주 및 충주 방역지역 내 농장에 대한 예찰 강화 검사에서 구제역이 추가 확인되어 방역관리를 강화한다고 밝혔다. 1. 발생 상황 중수본은 이번 발생농장(5호 : 돼지 1호, 염소 4호)은 지난 12월 18일 발생(확진)한 충북 청주 및 충주 발생 관련 방역지역(3km) 내에 위치하여 이동제한 등 관리 중인 농장으로 해당 방역지역 전체 농장(81호)에 대한 예찰을 강화하여 검사를 실시하는 과정에서 구제역 양성축 151두를 확인하였",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618698&tblKey=GMN",
+          "filename": "(방역정책국-구제역방역과) 청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방역관리 강화 보도자료(12.25. 배포시).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618697&tblKey=GMN",
+          "filename": "(방역정책국-구제역방역과) 청주 및 충주 방역지역 내 예찰 검사 과정에서 구제역이 추가 확인되어 방역관리 강화 보도자료(12.25. 배포시).pdf"
+        }
+      ],
+      "_attAt": "2026-12-26T05:48:24.573502+00:00"
     },
     {
       "title": "제6기('27~'29) 상급종합병원 47개소 지정",
