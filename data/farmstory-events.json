@@ -1,21 +1,8 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "retentionDays": 7,
   "count": 110,
   "events": [
-    {
-      "id": "156794572",
-      "agency": "행정안전부",
-      "title": "행정안전부 장관, 대전 대덕구 숙박시설 화재 관련 긴급 지시",
-      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156794572",
-      "pubDate": "2026-12-19T00:00:00+09:00",
-      "scope": "무관",
-      "kind": "중립",
-      "strength": "약",
-      "emoji": "📰",
-      "flavor": "대전 숙박시설 화재 소식이 전해졌지만, 다행히 우리 농장 운영에는 아무런 영향이 없어요.",
-      "weight": 1
-    },
     {
       "id": "156794617",
       "agency": "기후에너지환경부",
@@ -1431,6 +1418,19 @@
       "strength": "강",
       "emoji": "🌀",
       "flavor": "올겨울 가장 매서운 성탄절 한파와 강설 예보에 농장 시설물과 작물이 피해를 입지 않도록 긴급 점검에 나섰어요!",
+      "weight": 5
+    },
+    {
+      "id": "156795402",
+      "agency": "행정안전부",
+      "title": "성탄절 연휴 강추위 대비, 한파 재난 위기경보 '주의' 단계 격상",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795402",
+      "pubDate": "2026-12-25T00:00:00+09:00",
+      "scope": "전체",
+      "kind": "재해",
+      "strength": "중",
+      "emoji": "🌀",
+      "flavor": "갑작스러운 성탄절 한파 주의보 소식에 농장 시설물 동파 방지와 온열 관리를 서둘러 점검했어요!",
       "weight": 5
     }
   ]
