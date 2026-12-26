@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-26T06:03:28.837601+00:00",
-  "count": 2674,
+  "updated": "2026-12-26T06:18:31.101872+00:00",
+  "count": 2675,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,27 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "반디돌봄센터 찾은 강유정 장관, \"예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것\"",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-26T00:00:00+09:00",
+      "description": "반디돌봄센터 찾은 강유정 장관, \"예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것\" 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1226]문체부보도자료-강유정 장관 예술인 자녀돌봄센터 방문.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618707&tblKey=GMN",
+          "filename": "[1226]문체부보도자료-강유정 장관 예술인 자녀돌봄센터 방문.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618706&tblKey=GMN",
+          "filename": "[1226]문체부보도자료-강유정 장관 예술인 자녀돌봄센터 방문.pdf"
+        }
+      ],
+      "_attAt": "2026-12-26T06:18:27.496529+00:00"
+    },
     {
       "title": "행정안전부 장관, 전남광주시 진도군 선박(석유제품운반선) 충돌, 해양오염 사고 관련 긴급지시",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795397",
