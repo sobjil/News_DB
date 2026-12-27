@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T12:03:46.720190+00:00",
-  "count": 2575,
+  "updated": "2026-12-27T12:18:47.150691+00:00",
+  "count": 2576,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -412,6 +412,27 @@
         }
       ],
       "_attAt": "2026-12-27T10:03:53.673256+00:00"
+    },
+    {
+      "title": "경제현안간담회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795460",
+      "agency": "재정경제부",
+      "agencyCode": "moef",
+      "pubDate": "2026-12-27T00:00:00+09:00",
+      "description": "이형일 부총리 겸 재정경제부 장관은 관계부처 장관 및 청와대 정책실장 등과 함께 경제현안간담회를 개최해 양극화 대응 추진방향 및 주요 추진과제, '27년 재정집행 관리계획을 논의하였습니다. * 자세한 사항은 첨부파일을 참고하여 주시기 바랍니다.문의. 재정경제부 경제정책국 종합정책과 서지수 (044-215-2715)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618895&tblKey=GMN",
+          "filename": "261227_경제현안간담회 보도자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618894&tblKey=GMN",
+          "filename": "261227_경제현안간담회 보도자료.pdf"
+        }
+      ],
+      "_attAt": "2026-12-27T12:18:44.283374+00:00"
     },
     {
       "title": "반디돌봄센터 찾은 강유정 장관, \"예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것\"",
