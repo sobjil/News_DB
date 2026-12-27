@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T00:41:48.418098+00:00",
-  "count": 2558,
+  "updated": "2026-12-27T00:56:50.530244+00:00",
+  "count": 2559,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,27 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "비대면진료, 이렇게 이용하세요",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795413",
+      "agency": "보건복지부",
+      "agencyCode": "mw",
+      "pubDate": "2026-12-27T00:00:00+09:00",
+      "description": "비대면진료, 이렇게 이용하세요- 환자 유형별 비대면진료 이용방법 및 의약품 수령절차 안내 -- 제도 시행 초기 국민 불편 최소화를 위한 단계적 정착 지원 - 보건복지부(장관 정은경)는 지난 12월 24일부터 비대면진료 제도가 본격 시행됨에 따라 국민들이 비대면진료를 편리하고 안전하게 이용할 수 있도록 환자 유형별 이용방법과 진료 신청부터 의약품 수령까지의 절차를 안내하였다. 비대면진료는 대면진료를 보완하는 수단으로, 평소 다니던 의료기관을 방문하기 어렵거나 지속적인 치료와 건강관리가 필요한 경우 등에 활용할 수 있다.□ 환자 유형별",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618764&tblKey=GMN",
+          "filename": "[보도참고자료] 비대면진료, 이렇게 이용하세요.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618765&tblKey=GMN",
+          "filename": "[보도참고자료] 비대면진료, 이렇게 이용하세요.pdf"
+        }
+      ],
+      "_attAt": "2026-12-27T00:56:46.764375+00:00"
+    },
     {
       "title": "반디돌봄센터 찾은 강유정 장관, \"예술인들 마음 놓고 자녀 맡길 수 있도록 시설과 서비스 지속 개선할 것\"",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795412",
