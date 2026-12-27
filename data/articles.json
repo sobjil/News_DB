@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T22:48:46.102671+00:00",
-  "count": 2573,
+  "updated": "2026-12-27T23:03:47.435055+00:00",
+  "count": 2574,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -82,6 +82,27 @@
         }
       ],
       "_attAt": "2026-12-27T21:03:45.947122+00:00"
+    },
+    {
+      "title": "국민 문화예술 현장 경험 늘고, 취향과 경험 중심의 여가활동 확대",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795462",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "국민 문화예술 현장 경험 늘고, 취향과 경험 중심의 여가활동 확대 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1228]문체부보도자료-2026년 국민문화예술활동조사 국민여가활동조사 근로자 휴가조사 결과 발표.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618905&tblKey=GMN",
+          "filename": "[1228]문체부보도자료-2026년 국민문화예술활동조사 국민여가활동조사 근로자 휴가조사 결과 발표.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618904&tblKey=GMN",
+          "filename": "[1228]문체부보도자료-2026년 국민문화예술활동조사 국민여가활동조사 근로자 휴가조사 결과 발표.pdf"
+        }
+      ],
+      "_attAt": "2026-12-27T23:03:43.731682+00:00"
     },
     {
       "title": "비대면진료, 이렇게 이용하세요",
