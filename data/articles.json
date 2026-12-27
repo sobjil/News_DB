@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T20:48:59.129748+00:00",
-  "count": 2572,
+  "updated": "2026-12-27T21:03:49.375414+00:00",
+  "count": 2573,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,27 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795461",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618902&tblKey=GMN",
+          "filename": "261228(석간) 자율주행 실증 무대 전국으로_교통취약지역 이동도 더 편리하게(자율주행실증추진단).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618903&tblKey=GMN",
+          "filename": "261228(석간) 자율주행 실증 무대 전국으로_교통취약지역 이동도 더 편리하게(자율주행실증추진단).pdf"
+        }
+      ],
+      "_attAt": "2026-12-27T21:03:45.947122+00:00"
+    },
     {
       "title": "비대면진료, 이렇게 이용하세요",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795413",
