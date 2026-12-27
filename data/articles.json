@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T23:03:47.435055+00:00",
-  "count": 2574,
+  "updated": "2026-12-27T23:18:52.348724+00:00",
+  "count": 2576,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -103,6 +103,48 @@
         }
       ],
       "_attAt": "2026-12-27T23:03:43.731682+00:00"
+    },
+    {
+      "title": "2027년 '인공지능', '취향', '관계', '가족', '건강', '경제생활', '케이-컬처' 등 7대 사회문화 흐름 전망",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795464",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "2027년 '인공지능', '취향', '관계', '가족', '건강', '경제생활', '케이-컬처' 등 7대 사회문화 흐름 전망 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1228]문체부보도자료-2027년 7대 사회문화 흐름 전망.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618909&tblKey=GMN",
+          "filename": "[1228]문체부보도자료-2027년 7대 사회문화 흐름 전망.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618908&tblKey=GMN",
+          "filename": "[1228]문체부보도자료-2027년 7대 사회문화 흐름 전망.pdf"
+        }
+      ],
+      "_attAt": "2026-12-27T23:18:47.665341+00:00"
+    },
+    {
+      "title": "급식 자율영양표시, 더 쉽고 더 편리하게",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795463",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "급식 자율영양표시, 더 쉽고 더 편리하게",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618907&tblKey=GMN",
+          "filename": "[26.12.28.(월) 보도자료] 급식 자율영양표시, 더 쉽고 더 편리하게.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618906&tblKey=GMN",
+          "filename": "[26.12.28.(월) 보도자료] 급식 자율영양표시, 더 쉽고 더 편리하게.pdf"
+        }
+      ],
+      "_attAt": "2026-12-27T23:18:47.665341+00:00"
     },
     {
       "title": "비대면진료, 이렇게 이용하세요",
