@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T23:00:39.170330+00:00",
-  "count": 2677,
+  "updated": "2026-12-28T23:15:23.255739+00:00",
+  "count": 2680,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -230,6 +230,69 @@
         }
       ],
       "_attAt": "2026-12-28T22:15:15.507679+00:00"
+    },
+    {
+      "title": "12월 31일, GMO 완전표시제 시행",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795692",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "12월 31일, GMO 완전표시제 시행",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619843&tblKey=GMN",
+          "filename": "[26.12.29.(화) 보도자료] 12월 31일, GMO 완전표시제 시행.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619844&tblKey=GMN",
+          "filename": "[26.12.29.(화) 보도자료] 12월 31일, GMO 완전표시제 시행.pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T23:15:17.548684+00:00"
+    },
+    {
+      "title": "해썹인증원, UAE 할랄인증기관으로 인정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795691",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "해썹인증원, UAE 할랄인증기관으로 인정",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619841&tblKey=GMN",
+          "filename": "[26.12.29.(화) 보도자료] 해썹인증원, UAE 할랄인증기관으로 인정.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619842&tblKey=GMN",
+          "filename": "[26.12.29.(화) 보도자료] 해썹인증원, UAE 할랄인증기관으로 인정.pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T23:15:17.548684+00:00"
+    },
+    {
+      "title": "[보도참고] '덜 짠', '덜 단' 표시, 이렇게 해보세요",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795690",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "[보도참고] '덜 짠', '덜 단' 표시, 이렇게 해보세요",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619839&tblKey=GMN",
+          "filename": "[26.12.29.(화) 보도참고자료] ‘덜 짠’, ‘덜 단’ 표시, 이렇게 해보세요.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619840&tblKey=GMN",
+          "filename": "[26.12.29.(화) 보도참고자료] ‘덜 짠’, ‘덜 단’ 표시, 이렇게 해보세요.pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T23:15:17.548684+00:00"
     },
     {
       "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
