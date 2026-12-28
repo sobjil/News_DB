@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-27T23:48:50.245641+00:00",
-  "count": 2579,
+  "updated": "2026-12-28T00:03:50.895791+00:00",
+  "count": 2580,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -208,6 +208,27 @@
         }
       ],
       "_attAt": "2026-12-27T23:48:44.834526+00:00"
+    },
+    {
+      "title": "[12.28.보도참고자료] 한국인 21만 명의 건강정보 연계자료 개방, 만성질환 연구 활성화 기대",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795468",
+      "agency": "질병관리청",
+      "agencyCode": "kdca",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "한국인 21만 명의 건강정보 연계자료 개방, 만성질환 연구 활성화 기대- 한국인유전체역학조사사업(KoGES) 임상·역학자료와 국민건강보험공단 건강보험자료 연계- 질병 발생 위험요인부터 치료 및 장기 예후까지 종합적인 연구 가능- 12월 28일부터 건강보험 빅데이터 플랫폼을 통해 연구용 자료 신청 가능질병관리청(청장 임승관) 국립보건연구원(원장 남재환)과 국민건강보험공단(이사장 강청희)은 12월 28일(월)부터 한국인유전체역학조사사업(Korean Genome and Epidemiology Study, 이하 KoGES) 참여자 약 21",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618916&tblKey=GMN",
+          "filename": "[12.28.보도참고자료] 한국인 21만 명의 건강정보 연계자료 개방, 만성질환 연구 활성화 기대.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198618917&tblKey=GMN",
+          "filename": "[12.28.보도참고자료] 한국인 21만 명의 건강정보 연계자료 개방, 만성질환 연구 활성화 기대.pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T00:03:47.304860+00:00"
     },
     {
       "title": "비대면진료, 이렇게 이용하세요",
