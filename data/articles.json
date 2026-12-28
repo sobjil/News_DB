@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T04:53:53.132315+00:00",
-  "count": 2665,
+  "updated": "2026-12-28T05:08:57.039976+00:00",
+  "count": 2668,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -103,7 +103,8 @@
           "filename": "[1228]문체부보도자료-2026년 국민문화예술활동조사 국민여가활동조사 근로자 휴가조사 결과 발표.pdf"
         }
       ],
-      "_attAt": "2026-12-27T23:03:43.731682+00:00"
+      "_attAt": "2026-12-28T05:08:48.176561+00:00",
+      "_attRev": 1
     },
     {
       "title": "2027년 '인공지능', '취향', '관계', '가족', '건강', '경제생활', '케이-컬처' 등 7대 사회문화 흐름 전망",
@@ -1956,6 +1957,69 @@
         }
       ],
       "_attAt": "2026-12-28T04:53:47.902095+00:00"
+    },
+    {
+      "title": "｢제16회 원자력 안전 및 진흥의 날｣ 기념행사 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795598",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "- 과학기술정보통신부·기후 에너지환경부·산업통상부·원자력안전위원회 공동 개최 -- 과학기술훈·포장, 대통령·국무총리 표창 등 원자력 유공자 16명 수상 -",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619363&tblKey=GMN",
+          "filename": "261229 조간 (보도) 제16회 원자력 안전 및 진흥의 날 행사 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619364&tblKey=GMN",
+          "filename": "261229 조간 (보도) 제16회 원자력 안전 및 진흥의 날 행사 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T05:08:48.176561+00:00"
+    },
+    {
+      "title": "3기 신도시 인천계양·부천대장 광역교통 개선대책 추진방안 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795600",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "3기 신도시 인천계양·부천대장 광역교통 개선대책 추진방안 발표 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619369&tblKey=GMN",
+          "filename": "261229(조간)_3기_신도시_인천계양부천대장_광역교통_개선대책_추진방안_발표(광역교통정책과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619370&tblKey=GMN",
+          "filename": "261229(조간)_3기_신도시_인천계양부천대장_광역교통_개선대책_추진방안_발표(광역교통정책과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T05:08:48.176561+00:00"
+    },
+    {
+      "title": "준비는 꼼꼼하게,문턱은 낮게, 부담은 가볍게... 내년 청년농 지원 확 바뀐다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795599",
+      "agency": "농림축산식품부",
+      "agencyCode": "mafra",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "농림축산식품부(장관 송미령, 이하 '농식품부')는 12월 28일(월) 청년이 충분히 준비한 뒤 농업을 시작하고, 더 폭넓게 지원받을 수 있도록 ｢2027년 청년농 지원정책 개편방안｣을 확정했다고 밝혔다. 그간 농식품부는 2018년 영농정착지원사업 도입 이후, 준비-진입·정착-성장단계에 따라 농지, 자금, 교육 등을 지원해오고 있다. 그 결과 2025년 기준 청년농은 약 1만 4천명*으로, 2020년 1만 2천명보다 증가하였다. 1960년 농림어업총조사를 개시한 이래 지속적으로 감소 추세이던 만 40세 미만 농가 경영주가 처음으로 반",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619367&tblKey=GMN",
+          "filename": "(농업정책관-청년농육성정책팀) 준비는 꼼꼼하게 문턱은 낮게 부담은 가볍게... 내년 청년농 지원 확 바뀐다(12. 28. 14시부터)(수정).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619368&tblKey=GMN",
+          "filename": "(농업정책관-청년농육성정책팀) 준비는 꼼꼼하게 문턱은 낮게 부담은 가볍게... 내년 청년농 지원 확 바뀐다(12. 28. 14시부터)(수정).pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T05:08:48.176561+00:00"
     },
     {
       "title": "비대면진료, 이렇게 이용하세요",
