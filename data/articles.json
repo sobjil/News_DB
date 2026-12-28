@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T04:08:49.985911+00:00",
-  "count": 2658,
+  "updated": "2026-12-28T04:23:51.848044+00:00",
+  "count": 2660,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1814,6 +1814,48 @@
         }
       ],
       "_attAt": "2026-12-28T03:18:56.194455+00:00"
+    },
+    {
+      "title": "'25년 노동조합 조직률 13.1%, 조합원 수 282.5만명",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795583",
+      "agency": "고용노동부",
+      "agencyCode": "moel",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "- '25년 노동조합 조직률은 0.1%p 증가 -고용노동부(장관 김영훈)는 12.28.(월) 노동조합 조직률과 조합원 수 등 주요 지표를 포함한 2025년 전국 노동조합 조직현황을 발표했다.노동부가 발표한 자료에 따르면, 2025년 노동조합 조직률은 13.1%('24년 13.0%), 전체 조합원 수는 282.5만명('24년 277.7만명)으로 집계되었으며, 노동조합 수는 6,234개로 전년 대비 109개(1.8%) 증가하였다.조합원 수는 전년에 비해 4.8만명(1.7%)이 증가하였는데, 조직대상 근로자 수는 이보다 낮은 비율로 21",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619308&tblKey=GMN",
+          "filename": "261228_보도자료_’25년_전국_노동조합_조직현황_발표.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619307&tblKey=GMN",
+          "filename": "261228_보도자료_’25년_전국_노동조합_조직현황_발표.pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T04:23:46.526978+00:00"
+    },
+    {
+      "title": "2027년, 국민내일배움카드와 함께 새로운 내일을 준비하세요",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795582",
+      "agency": "고용노동부",
+      "agencyCode": "moel",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "- 인공지능(AI) 전문인력 양성부터 국민 인공지능(AI) 기초역량 향상까지 직업훈련 확대 -- 비수도권 첨단산업 훈련비 지원강화 및 훈련생 자부담 면제 -- 산업 인력수요에 신속히 대응하고 다양한 일하는 사람의 훈련기회 확대 - 고용노동부는 2027년에도 국민들이 새로운 기술을 배우고 더 나은 내일을 준비할 수 있도록 국민내일배움카드를 통한 직업훈련 지원을 확대한다. 특히, 3대 민생 프로젝트 중 국민일자리 프로젝트의 일환으로 AI 시대에 필요한 인재를 양성하고, 누구나 일하는 형태에 관계없이 자신에게 필요한 직업훈련을 받을 수 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619306&tblKey=GMN",
+          "filename": "261228_보도자료_’27년 내일배움카드 주요 개편 사항 안내.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619305&tblKey=GMN",
+          "filename": "261228_보도자료_’27년 내일배움카드 주요 개편 사항 안내.pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T04:23:46.526978+00:00"
     },
     {
       "title": "비대면진료, 이렇게 이용하세요",
