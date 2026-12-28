@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T23:15:23.255739+00:00",
-  "count": 2680,
+  "updated": "2026-12-28T23:30:24.745381+00:00",
+  "count": 2682,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -293,6 +293,48 @@
         }
       ],
       "_attAt": "2026-12-28T23:15:17.548684+00:00"
+    },
+    {
+      "title": "'마약제로 대한민국'을 위한 당신의 선택은? 정부 첫 상호작용(인터랙티브) 영화에서 확인하세요",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795694",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "'마약제로 대한민국'을 위한 당신의 선택은 정부 첫 상호작용(인터랙티브) 영화에서 확인하세요 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1229]문체부보도자료-마약 근절 캠페인 영화 시사회 개최.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619848&tblKey=GMN",
+          "filename": "[1229]문체부보도자료-마약 근절 캠페인 영화 시사회 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619847&tblKey=GMN",
+          "filename": "[1229]문체부보도자료-마약 근절 캠페인 영화 시사회 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T23:30:19.154810+00:00"
+    },
+    {
+      "title": "청년의 시선으로 문화정책 함께 만들어 갈 '제3기 문체부 2030 청년자문단' 모집",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795693",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "청년의 시선으로 문화정책 함께 만들어 갈 '제3기 문체부 2030 청년자문단' 모집 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1229]문체부보도자료-제3기 문체부 2030청년자문단 공모.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619846&tblKey=GMN",
+          "filename": "[1229]문체부보도자료-제3기 문체부 2030청년자문단 공모.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619845&tblKey=GMN",
+          "filename": "[1229]문체부보도자료-제3기 문체부 2030청년자문단 공모.pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T23:30:19.154810+00:00"
     },
     {
       "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
