@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T02:33:53.475920+00:00",
-  "count": 2641,
+  "updated": "2026-12-28T02:48:49.750204+00:00",
+  "count": 2643,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1431,6 +1431,48 @@
         }
       ],
       "_attAt": "2026-12-28T02:33:44.836189+00:00"
+    },
+    {
+      "title": "모두아이 성장 기록 ①",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795561",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "- 맥락 이해, 우리 역사·문화 질문 등에 대한 답변 오류 개선중 - - 대중교통 길 찾기·인공지능 전화 불편 개선, 내주부터 이음 큐브에서도 KTX 예매 가능 -- 외식 장소 예약부터 소상공인 임대차 상담까지 생생한 활용 사례 이어져 -",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619204&tblKey=GMN",
+          "filename": "261227 즉시 (보도) 「모두의 AI」 성장 기록 ①.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619205&tblKey=GMN",
+          "filename": "261227 즉시 (보도) 「모두의 AI」 성장 기록 ①.pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T02:48:44.809972+00:00"
+    },
+    {
+      "title": "과학기술원 부설 과학영재학교 지정·전환 대상 4개 학교 최종 선정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795562",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "- 선정평가 및 중앙 영재교육 진흥위 심의를 거쳐 경남·경산·전북·충남과학고 4개교 선정 - - '27년부터 본격 준비하여, '29년에 과기원 부설 과학영재학교로서 개교 예정 -",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619208&tblKey=GMN",
+          "filename": "261228 즉시 (보도) 과학기술원 부설 영재학교 지정·전환 대상으로 4개 학교 최종 선정.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619209&tblKey=GMN",
+          "filename": "261228 즉시 (보도) 과학기술원 부설 영재학교 지정·전환 대상으로 4개 학교 최종 선정.pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T02:48:44.809972+00:00"
     },
     {
       "title": "비대면진료, 이렇게 이용하세요",
