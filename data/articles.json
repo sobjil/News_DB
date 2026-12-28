@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T04:38:55.949685+00:00",
-  "count": 2663,
+  "updated": "2026-12-28T04:53:53.132315+00:00",
+  "count": 2665,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1914,6 +1914,48 @@
         }
       ],
       "_attAt": "2026-12-28T04:38:47.123591+00:00"
+    },
+    {
+      "title": "제2026-22회 원자력안전위원회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795593",
+      "agency": "원자력안전위원회",
+      "agencyCode": "nssc",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "제2026-22회 원자력안전위원회 개최원자력안전위원회(위원장 최원호, 이하 원안위)는 12월 24일(목) 제2026-22회 원자력안전위원회 회의를 서면으로 개최하여 「원자력안전 규제지침 신설(안)」을 보고받았다. 이번 안건은 원안위가 원자력시설의 안전기준에 대한 해석과 기준 충족 방법을 규제지침으로 제시하고, 이를 체계적으로 관리하기 위한 것이다. 원안위는 지난 3월 '원자력안전규제 기술기준 규정체계 정비 계획(안)'을 마련('26.3.26., 제2026-4회 원안위 보고)한 데 이어, 8월에는「원자력안전 규제지침 및 심사기술서 운",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619332&tblKey=GMN",
+          "filename": "261228_제2026-22회_원자력안전위원회_개최_보도자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619333&tblKey=GMN",
+          "filename": "261228_제2026-22회_원자력안전위원회_개최_보도자료.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619334&tblKey=GMN",
+          "filename": "제2026-22회 (보고 1호) 원자력안전 규제지침 신설(안).pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T04:53:47.902095+00:00"
+    },
+    {
+      "title": "한국데이터원 설립 본격화, 관계기관 실무협력 착수",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795594",
+      "agency": "국가데이터처",
+      "agencyCode": "mods",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "한국데이터원 설립 본격화, 관계기관 실무협력 착수 - 한국통계정보원·한국통계진흥원 통합을 위한 세부방안 수립 착수- 조직·인력·재정·통합시스템 등 주요 분야별 검토체계 마련국가데이터처(처장 안형준)는 12월 28일(월) 한국통계정보원 및 한국통계진흥원 실무자, 기관 통합 컨설팅 용역진과 함께 한국데이터원 설립을 위한 실무분과 착수회의를 개최했다. 이번 회의는 지난 9월 발표한 양 기관 통합 추진계획에 따라 「한국데이터원」 설립을 위한 세부 실행방안을 구체화하고, 관계기관간 실무협력을 강화하기 위해 마련됐다. 회의에서는 기관 통합과정",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619338&tblKey=GMN",
+          "filename": "(261228 보도자료) 한국데이터원 설립 본격화, 관계기관 실무협력 착수.hwpx"
+        }
+      ],
+      "_attAt": "2026-12-28T04:53:47.902095+00:00"
     },
     {
       "title": "비대면진료, 이렇게 이용하세요",
