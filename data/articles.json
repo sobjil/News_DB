@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-28T01:33:47.175178+00:00",
-  "count": 2622,
+  "updated": "2026-12-28T01:48:49.422335+00:00",
+  "count": 2623,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1032,6 +1032,27 @@
         }
       ],
       "_attAt": "2026-12-28T01:18:44.586417+00:00"
+    },
+    {
+      "title": "[기품원] 2026년 '자랑스러운 기품원人' 선정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795536",
+      "agency": "방위사업청",
+      "agencyCode": "dapa",
+      "pubDate": "2026-12-28T00:00:00+09:00",
+      "description": "- 김창영 수석연구원, 36년간 항공무기체계 품질 향상과 국방 품질관리 제도 발전에 기여- 기술연구·품질연구·기관경영 분야별 우수 직원 3명도 선정국방기술품질원(원장 신상범)은 2026년 '자랑스러운 기품원人'으로 김창영 수석연구원을 선정했습니다.올해로 15회째를 맞는 '자랑스러운 기품원人' 상은 투철한 사명감과 헌신으로 기관의 위상을 높이고, 다른 직원에게 귀감이 된 직원을 선정해 수여하는 상입니다.김창영 수석연구원은 1990년 입사 이후 36년간 국방기술품질원에 재직하며 무기체계의 품질과 신뢰성을 높여 자주국방 역량과 방위산업 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619118&tblKey=GMN",
+          "filename": "261224 [기품원 보도자료] 2026년 &#039;자랑스러운 기품원人&#039; 선정.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619119&tblKey=GMN",
+          "filename": "261224 [기품원 보도자료] 2026년 &#039;자랑스러운 기품원人&#039; 선정.pdf"
+        }
+      ],
+      "_attAt": "2026-12-28T01:48:45.642911+00:00"
     },
     {
       "title": "비대면진료, 이렇게 이용하세요",
