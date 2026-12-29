@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T06:42:03.513422+00:00",
-  "count": 2776,
+  "updated": "2026-12-29T06:56:56.022770+00:00",
+  "count": 2778,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -589,7 +589,8 @@
           "filename": "261229_보도자료_중장년 ‘산업별 경력성장 로드맵’ 발간(노사발전재단).pdf"
         }
       ],
-      "_attAt": "2026-12-29T00:46:46.410441+00:00"
+      "_attAt": "2026-12-29T06:56:46.274850+00:00",
+      "_attRev": 1
     },
     {
       "title": "'27년 1월 1일부터 디자인 물품분류가 달라집니다",
@@ -610,7 +611,8 @@
           "filename": "445 [지식재산처] ’27년 1월 1일부터 디자인 물품분류가 달라집니다.pdf"
         }
       ],
-      "_attAt": "2026-12-29T00:46:46.410441+00:00"
+      "_attAt": "2026-12-29T06:56:46.274850+00:00",
+      "_attRev": 1
     },
     {
       "title": "2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.",
@@ -622,16 +624,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198619904&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620402&tblKey=GMN",
           "filename": "261228(보도자료) 2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다_F.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198619905&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620403&tblKey=GMN",
           "filename": "261228(보도자료) 2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다_F.pdf"
         }
       ],
-      "_attAt": "2026-12-29T00:46:46.410441+00:00"
+      "_attAt": "2026-12-29T06:56:46.274850+00:00",
+      "_attRev": 1
     },
     {
       "title": "공직유관단체 채용실태 조사 결과, 채용비리 24건 적발…전년 대비 29.4% 감소",
@@ -2363,6 +2366,58 @@
         }
       ],
       "_attAt": "2026-12-29T06:41:44.564108+00:00"
+    },
+    {
+      "title": "\"6톤 물 싣고 산불현장 누빈다···국산 대형진화차, 조기 실증 착수\"",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795842",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "\"6톤 물 싣고 산불현장 누빈다···국산 대형진화차, 조기 실증 착수\"- 1년 4개월 만에 R&D 시제품 완성···내년 7월까지 산악현장 본격 검증 나서 산림청(청장 박은식)은 국립세종수목원에서 6,000리터(이하 ℓ)급 국산 대형산불진화차 연구개발 시제품의 개발 현황을 점검하고, 산악·GOP 등 현장 투입을 위한 구체적 실증 및 활용 방안을 논의했다고 29일 밝혔다. 국산 대형산불진화차는 과학기술정보통신부와 행정안전부가 공동 주관하는 '국민생활안전 긴급대응연구' 사업을 통해 개발 중이며, 산불진화대원이 직접 연구에 참여하는 리빙랩",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620556&tblKey=GMN",
+          "filename": "(261229)보도자료-“6톤_물_싣고_산불현장_누빈다···국산_대형진화차__조기_실증_착수”.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620558&tblKey=GMN",
+          "filename": "(261229)보도자료-“6톤_물_싣고_산불현장_누빈다···국산_대형진화차__조기_실증_착수”.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620557&tblKey=GMN",
+          "filename": "(261229)보도자료-“6톤_물_싣고_산불현장_누빈다···국산_대형진화차__조기_실증_착수”.hwp"
+        }
+      ],
+      "_attAt": "2026-12-29T06:56:46.274850+00:00"
+    },
+    {
+      "title": "산림청, 이상기후로 인한 곶감 피해 임가 지원 강화",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795840",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "산림청, 이상기후로 인한 곶감 피해 임가 지원 강화 산림청(청장 박은식)은 최근 이상기후로 곶감 생산에 어려움을 겪고 있는 임업인의 경영안정을 도모하고, 유사 피해의 재발을 방지하기 위해 금융·시설·판로 지원을 강화한다고 29일 밝혔다. 올해 11월부터 12월까지 잦은 강우와 고온다습한 기상 여건으로 곶감 주요 생산지인 경상남도 산청군, 전북특별자치도 완주군 등에서 건조 중인 곶감이 건조걸이에서 떨어지는 등의 피해가 발생했다. 특히 기상 변화에 취약한 개방형 자연건조 시설을 중심으로 피해가 집중된 것으로 파악됐다. * (12월14일",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620545&tblKey=GMN",
+          "filename": "(261229)보도자료-산림청_이상기후로_인한_곶감_피해_임가_지원_강화.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620546&tblKey=GMN",
+          "filename": "(261229)보도자료-산림청_이상기후로_인한_곶감_피해_임가_지원_강화.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620544&tblKey=GMN",
+          "filename": "(261229)보도자료-산림청_이상기후로_인한_곶감_피해_임가_지원_강화.hwp"
+        }
+      ],
+      "_attAt": "2026-12-29T06:56:46.274850+00:00"
     },
     {
       "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
