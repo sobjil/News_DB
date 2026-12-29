@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T03:21:07.925133+00:00",
-  "count": 2734,
+  "updated": "2026-12-29T03:26:05.220166+00:00",
+  "count": 2735,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -160,11 +160,12 @@
       "attachments": [
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198619829&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619833&tblKey=GMN",
           "filename": "(재생에너지정책 12.29) 민관 재생에너지 비용평가 전담반 출범(보도자료).pdf"
         }
       ],
-      "_attAt": "2026-12-28T21:23:50.250404+00:00"
+      "_attAt": "2026-12-29T03:25:57.269454+00:00",
+      "_attRev": 1
     },
     {
       "title": "2026년 국제교육교류 성과 한자리에, 유공자 표창 및 국제교육협력 우수사례 공유",
@@ -1451,6 +1452,27 @@
         }
       ],
       "_attAt": "2026-12-29T03:20:47.019840+00:00"
+    },
+    {
+      "title": "\"내년도 9급 공무원 월평균 300만 원 받는다\"",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795767",
+      "agency": "인사혁신처",
+      "agencyCode": "mpm",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "2027년 전체 공무원 보수가 전년 대비 3.9% 인상된다. 7~9급(상당) 저연차 실무 공무원 초임 봉급은 5.9% 인상되고 경찰･소방, 교정 등 현장 공무원 처우개선도 함께 추진된다. 인사혁신처(처장 최동석)는 내년도 공무원 처우개선 내용을 담은 ｢공무원 보수규정｣ 및 ｢공무원수당 등에 관한 규정｣ 개정안이 29일 국무회의를 통과했다고 밝혔다. 2027년 1월 1일부터 적용되는 개정안의 주요 내용은 다음과 같다. ◆ 공무원 보수 3.9% 인상 및 저연차 실무 공무원 추가 처우개선 공무원 보수를 3.9% 인상하고 저연차 실무 공무",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620141&tblKey=GMN",
+          "filename": "261229 (급여정책과) “내년도 9급 공무원 월평균 300만 원 받는다“.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620142&tblKey=GMN",
+          "filename": "261229 (급여정책과) “내년도 9급 공무원 월평균 300만 원 받는다“.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T03:25:57.269454+00:00"
     },
     {
       "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
@@ -4136,8 +4158,8 @@
           "filename": "[26.12.28.(월) 보도참고자료] 카드뮴 초과 검출된 수입 데침 고사리 회수 조치.pdf"
         }
       ],
-      "_attAt": "2026-12-28T21:23:50.250404+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-29T03:25:57.269454+00:00",
+      "_attRev": 3
     },
     {
       "title": "비대면진료, 이렇게 이용하세요",
