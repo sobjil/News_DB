@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T05:12:00.999057+00:00",
-  "count": 2760,
+  "updated": "2026-12-29T05:27:03.857716+00:00",
+  "count": 2765,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -259,7 +259,8 @@
           "filename": "[26.12.29.(화) 보도자료] 12월 31일, GMO 완전표시제 시행.pdf"
         }
       ],
-      "_attAt": "2026-12-28T23:15:17.548684+00:00"
+      "_attAt": "2026-12-29T05:26:47.230792+00:00",
+      "_attRev": 1
     },
     {
       "title": "해썹인증원, UAE 할랄인증기관으로 인정",
@@ -280,7 +281,8 @@
           "filename": "[26.12.29.(화) 보도자료] 해썹인증원, UAE 할랄인증기관으로 인정.pdf"
         }
       ],
-      "_attAt": "2026-12-28T23:15:17.548684+00:00"
+      "_attAt": "2026-12-29T05:26:47.230792+00:00",
+      "_attRev": 1
     },
     {
       "title": "[보도참고] '덜 짠', '덜 단' 표시, 이렇게 해보세요",
@@ -301,7 +303,8 @@
           "filename": "[26.12.29.(화) 보도참고자료] ‘덜 짠’, ‘덜 단’ 표시, 이렇게 해보세요.pdf"
         }
       ],
-      "_attAt": "2026-12-28T23:15:17.548684+00:00"
+      "_attAt": "2026-12-29T05:26:47.230792+00:00",
+      "_attRev": 1
     },
     {
       "title": "'마약제로 대한민국'을 위한 당신의 선택은? 정부 첫 상호작용(인터랙티브) 영화에서 확인하세요",
@@ -2017,6 +2020,106 @@
         }
       ],
       "_attAt": "2026-12-29T05:11:46.459421+00:00"
+    },
+    {
+      "title": "[보도자료] 제26차 부동산 불법행위 대응협의회",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795817",
+      "agency": "국무조정실",
+      "agencyCode": "opm",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "재개발·재건축 조합 특별 현장점검 결과 위법행위 244건 적발- 국토교통부, 특별 현장점검 15개 사업장에서 위법행위 244건 적발, 조합 총회 없는 계약 등 38건 수사의뢰 예정- 공사비 검증 강화 및 조합 운영 투명성 제고를 위한 후속조치 추진□ 국무조정실 부동산감독추진단(단장 : 김용수 국무2차장겸임)은 12월 29일(화) 정부세종청사에서 제26차 부동산 불법행위 대응협의회*를 개최하고, 국토교통부, 금융위원회, 국세청, 경찰청 등 각 부처가 추진하고 있는 부동산 불법행위 조사·수사 결과와 향후 대응계획 등을 점검하였다.* (",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620381&tblKey=GMN",
+          "filename": "261229_제26차 부동산 불법행위 대응협의회 보도자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620382&tblKey=GMN",
+          "filename": "261229_제26차 부동산 불법행위 대응협의회 보도자료.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T05:26:47.230792+00:00"
+    },
+    {
+      "title": "[참고] 포천-철원 고속도로 신설·남해고속도로 창원-진영 구간 확장 '예타 통과'",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795818",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "[참고] 포천-철원 고속도로 신설·남해고속도로 창원-진영 구간 확장 '예타 통과' 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620386&tblKey=GMN",
+          "filename": "261229(참고) 포천-철원 고속도로 신설·남해고속도로 창원-진영 구간 확장 예타 통과(도로정책과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620387&tblKey=GMN",
+          "filename": "261229(참고) 포천-철원 고속도로 신설·남해고속도로 창원-진영 구간 확장 예타 통과(도로정책과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T05:26:47.230792+00:00"
+    },
+    {
+      "title": "중소·중견 알뜰폰 전파사용료 감면율 90%로 대폭 확대 이용자 보호·정보보호 법령 위반 사업자는 감면율 축소",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795816",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "- 「전파법 시행령」 일부개정령안 국무회의 의결, 2029년까지 감면 기한 3년 연장 -- 중소･중견 알뜰폰의 요금 인하 여력 확보 지원으로 가계통신비 부담 완화 기대 -- 법령 준수 여부와 연계한 차등 감면제도 도입으로 알뜰폰 시장의 신뢰성 제고 -",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620377&tblKey=GMN",
+          "filename": "261229 (보도) 알뜰폰 전파사용료 감면율 90%로 확대, 이용자 보호 노력도 강화.(수정).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620378&tblKey=GMN",
+          "filename": "261229 (보도) 알뜰폰 전파사용료 감면율 90%로 확대, 이용자 보호 노력도 강화.(수정).pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T05:26:47.230792+00:00"
+    },
+    {
+      "title": "「신규 통계등록부 구축 및 서비스 개시」보도자료",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795814",
+      "agency": "국가데이터처",
+      "agencyCode": "mods",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "\"국가데이터처, '고령자, 사망자, 주택소유자 통계등록부 3종 신규 구축 및 서비스 개시\"국가데이터처는 인구구조의 급격한 변화, 자살예방, 부동산 등 사회적 요구에 선제적으로 대응하기 위해 「고령자통계등록부」, 「사망자통계등록부」, 「주택소유자통계등록부」 3종의 신규 통계등록부를 구축하고 12월29일(화)부터 통계데이터센터(SDC)를 통해 제공한다.※ 자세한 사항은 첨부파일 참조",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620371&tblKey=GMN",
+          "filename": "(보도자료) 신규 통계등록부 구축 및 서비스 개시.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620372&tblKey=GMN",
+          "filename": "(보도자료) 신규 통계등록부 구축 및 서비스 개시.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T05:26:47.230792+00:00"
+    },
+    {
+      "title": "메가프로젝트 지원, 순환경제사회 전환 등 기후부 조직 개편안, 국무회의 의결",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795813",
+      "agency": "기후에너지환경부",
+      "agencyCode": "mcee",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "▷ '기후에너지환경부와 그 소속기관 직제 개정령안' 국무회의 의결(12.29.)▷ '첨단산업전력공급과' 신설, 메가프로젝트 전력공급 지원 전담▷ '태양광보급추진단' 신설, 2030년 재생에너지 100GW 이상 보급 목표 달성 전담▷ '순환경제정책실' 신설, 지속가능한 순환경제 사회 전환 가속화▷ '국립기후과학원' 출범, 과학적 근거에 기반한 기후정책 연구 전담기후에너지환경부(장관 김성환)와 행정안전부(장관 한준호)는 △메가프로젝트에 필요한 전력의 적기 공급 지원을 위한 '첨단산업전력공급과' 신설, △태양광 보급 확대를 위한 국장급 ",
+      "attachments": [
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620370&tblKey=GMN",
+          "filename": "(혁신행정 12.29) 메가프로젝트 지원, 순환경제사회 전환 등 기후부 조직 개편안, 국무회의 의결(보도자료).pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T05:26:47.230792+00:00"
     },
     {
       "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
