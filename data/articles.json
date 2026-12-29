@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T23:37:08.694984+00:00",
-  "count": 2648,
+  "updated": "2026-12-29T23:52:01.187290+00:00",
+  "count": 2649,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -292,6 +292,27 @@
         }
       ],
       "_attAt": "2026-12-29T23:36:58.354423+00:00"
+    },
+    {
+      "title": "'26.11월 산업활동동향 및 평가",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795916",
+      "agency": "재정경제부",
+      "agencyCode": "moef",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "description": "'26.11월 산업활동동향 및 평가입니다. 자세한 내용은 첨부파일을 참고해 주시기 바랍니다.문의. 재정경제부 경제정책국 경제분석과 김수현 (044-215-2731)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621008&tblKey=GMN",
+          "filename": "★261230 (보도자료) 11월 산업활동동향_Final.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621009&tblKey=GMN",
+          "filename": "★261230 (보도자료) 11월 산업활동동향_Final.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T23:51:57.351520+00:00"
     },
     {
       "title": "2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.",
