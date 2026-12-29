@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T01:46:53.691605+00:00",
-  "count": 2703,
+  "updated": "2026-12-29T02:02:15.934299+00:00",
+  "count": 2704,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -776,6 +776,27 @@
         }
       ],
       "_attAt": "2026-12-29T01:17:00.165574+00:00"
+    },
+    {
+      "title": "[보도자료] 기후대응위,기후과학위원회 위원 모집",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795730",
+      "agency": "국무조정실",
+      "agencyCode": "opm",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "탄소중립의 새로운 미래를 여는 기후과학의 주역을 찾습니다- 내년 3월 기후과학위원회 출범…기후변화 정책 관련 과학적 분석·예측·자문 수행- 온실가스 배출·감축, 기후변화 영향·적응 등 4개 분야 전문가 모집- 12월 29일부터 2027년 1월 18일까지 공개 모집, 관계 기관 추천 병행□ 국가기후위기대응위원회(공동위원장: 한성숙 국무총리, 이창훈 민간위원장, 이하 '기후대응위')는 2027년 3월 출범을 목표로 하는 기후과학위원회*의 위원을 12월 29일(화)부터 내년 1월 18일(월)까지 3주간 공개 모집한다. 모집 공고는 기후대",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619997&tblKey=GMN",
+          "filename": "261229_기후대응위,기후과학위원회 위원 모집 보도자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198619998&tblKey=GMN",
+          "filename": "261229_기후대응위,기후과학위원회 위원 모집 보도자료.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T02:02:12.698439+00:00"
     },
     {
       "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
