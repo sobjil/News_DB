@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T02:55:38.133622+00:00",
-  "count": 2715,
+  "updated": "2026-12-29T03:11:00.638466+00:00",
+  "count": 2724,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -81,7 +81,8 @@
           "filename": "261229 석간 (보도) 2026년 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.pdf"
         }
       ],
-      "_attAt": "2026-12-28T21:08:51.076655+00:00"
+      "_attAt": "2026-12-29T03:10:36.200056+00:00",
+      "_attRev": 1
     },
     {
       "title": "아파트와 빌라 사이, 새로운 도심주택 대안 찾는다 저층주거지 대안개발을 위한 토론회 개최",
@@ -102,7 +103,8 @@
           "filename": "261229(석간)_저층주거지_대안개발을_위한_토론회_개최(건축문화경관과_등).pdf"
         }
       ],
-      "_attAt": "2026-12-28T21:08:51.076655+00:00"
+      "_attAt": "2026-12-29T03:10:36.200056+00:00",
+      "_attRev": 1
     },
     {
       "title": "건물 사이 보행통로와 건물 앞 공간, 계획단계부터 활용·관리방안 모색",
@@ -123,7 +125,8 @@
           "filename": "261229(석간)_건물_사이_보행통로와_건물_앞_공간__계획단계부터_활용·관리방안_모색(도시정책과).pdf"
         }
       ],
-      "_attAt": "2026-12-28T21:08:51.076655+00:00"
+      "_attAt": "2026-12-29T03:10:36.200056+00:00",
+      "_attRev": 1
     },
     {
       "title": "[12.29.화.석간] 「2026 만성질환 현황과 이슈」 발간",
@@ -144,7 +147,8 @@
           "filename": "[12.29.화.석간] 「2026 만성질환 현황과 이슈」 발간.pdf"
         }
       ],
-      "_attAt": "2026-12-28T21:08:51.076655+00:00"
+      "_attAt": "2026-12-29T03:10:36.200056+00:00",
+      "_attRev": 1
     },
     {
       "title": "민관 재생에너지 비용평가 전담반 출범… 계약시장 가격 산정의 투명성 높인다",
@@ -1033,6 +1037,215 @@
         }
       ],
       "_attAt": "2026-12-29T02:40:37.983768+00:00"
+    },
+    {
+      "title": "2027년 달라지는 복지제도 반영을 위한 사회보장정보시스템 연도전환 실시",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795750",
+      "agency": "보건복지부",
+      "agencyCode": "mw",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "2027년 달라지는 복지제도 반영을 위한 사회보장정보시스템 연도전환 실시- 시스템 작업 일정 및 증명서 발급 등 정상 서비스 안내 - 보건복지부(장관 정은경)와 한국사회보장정보원(원장 김현준)은 2026년 12월 30일(수) 19시부터 2027년 1월 4일(월) 08시까지, 2027년도부터 변경되는 복지제도*를 사회보장정보시스템에 반영하는 연도전환 작업을 실시할 예정이라고 밝혔다. * 2027년 기준중위소득 변경 및 긴급지원 생계비 지원단가 인상, 한부모가족지원사업 소득·재산 기준 상향 등 주요 제도 변경사항 작업 기간 동안 지방정",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620102&tblKey=GMN",
+          "filename": "[12.30.수 조간] 2027년 달라지는 복지제도 반영을 위한 사회보장정보시스템 연도전환 실시.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620103&tblKey=GMN",
+          "filename": "[12.30.수 조간] 2027년 달라지는 복지제도 반영을 위한 사회보장정보시스템 연도전환 실시.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T03:10:36.200056+00:00"
+    },
+    {
+      "title": "성공적인 인공지능 전환을 위한 「인공지능 데이터 구축·활용 안내서」 발간",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795748",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "- 학습용·검색증강용(RAG)·에이전틱 데이터의 유형별 구축·방법론 제시 -- 데이터 기획·구축부터 품질관리, 활용·개방까지 전주기 안내 -",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620095&tblKey=GMN",
+          "filename": "261230 조간 (보도) 성공적인 AI 전환(AX)을 위한 「AI 데이터 구축·활용 가이드」 발간.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620096&tblKey=GMN",
+          "filename": "261230 조간 (보도) 성공적인 AI 전환(AX)을 위한 「AI 데이터 구축·활용 가이드」 발간.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T03:10:36.200056+00:00"
+    },
+    {
+      "title": "과기정통부, 교육부, 학교에서 안전한 생성형 인공지능 활용을 위한 안내서 배포",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795747",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "발달단계와 역할에 따라 초등학생, 중·고등학생, 교사 총 3종의 '생성형 인공지능 활용 안내서' 개발·배포 -교실에서의 인간 주도적 생성형 인공지능 활용과 개인정보 유출·오남용 및 인공지능 과의존 방지, 문제발생 시 대응방법 등에 대해 사례 중심으로 구성 -",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620091&tblKey=GMN",
+          "filename": "261230 조간 (보도) 과기정통부, 교육부, 학교에서 안전한 생성형 AI 활용을 위한 안내서(가이드) 배포.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620092&tblKey=GMN",
+          "filename": "261230 조간 (보도) 과기정통부, 교육부, 학교에서 안전한 생성형 AI 활용을 위한 안내서(가이드) 배포.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T03:10:36.200056+00:00"
+    },
+    {
+      "title": "2026년 12월 퇴직공직자 취업심사 결과 공개",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795753",
+      "agency": "인사혁신처",
+      "agencyCode": "mpm",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "2026년 12월 퇴직공직자 취업심사 결과가 공개됐다. 정부공직자윤리위원회(위원장 강형주)는 지난 23일 퇴직공직자가 취업심사를 요청한 93건에 대해 취업심사하고, 그 결과를 공직윤리시스템 누리집(www.peti.go.kr)에 공개한다고 29일 밝혔다. 윤리위는 퇴직 전 5년 동안 소속했던 부서 또는 기관 업무와 취업 예정 기관 간 밀접한 업무 관련성이 인정된 5건은 '취업 제한', 법령에서 정한 취업 승인 사유에 해당하지 않는다고 판단된 5건은 '취업 불승인' 결정했다. 또한, 취업심사 대상임에도 윤리위의 사전 취업 심사를 거치지",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620110&tblKey=GMN",
+          "filename": "261229 (취업심사과) 2026년 12월 퇴직공직자 취업심사 결과 공개.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620109&tblKey=GMN",
+          "filename": "261229 (취업심사과) 2026년 12월 퇴직공직자 취업심사 결과 공개.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T03:10:36.200056+00:00"
+    },
+    {
+      "title": "풍수해·지진재해보험 피해 원인, 기상감정으로 더 명확하게 밝힌다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795752",
+      "agency": "기상청",
+      "agencyCode": "kma",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "풍수해·지진재해보험 피해 원인, 기상감정으로 더 명확하게 밝힌다 관련 내용입니다. 자세한 사항은 붙임파일 (20261229_보도자료_풍수해·지진재해보험 피해 원인, 기상감정으로 더 명확하게 밝힌다.hwpx)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620106&tblKey=GMN",
+          "filename": "20261229_보도자료_풍수해·지진재해보험 피해 원인, 기상감정으로 더 명확하게 밝힌다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620108&tblKey=GMN",
+          "filename": "20261229_보도자료_풍수해·지진재해보험 피해 원인, 기상감정으로 더 명확하게 밝힌다.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620107&tblKey=GMN",
+          "filename": "20261229_보도자료_풍수해·지진재해보험 피해 원인, 기상감정으로 더 명확하게 밝힌다.hwp"
+        }
+      ],
+      "_attAt": "2026-12-29T03:10:36.200056+00:00"
+    },
+    {
+      "title": "AI 서비스 시장과 경쟁｣ 정책보고서 발간",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795746",
+      "agency": "공정거래위원회",
+      "agencyCode": "ftc",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "공정위, ｢AI 서비스 시장과 경쟁｣ 정책보고서 발간- AI 서비스 시장의 경쟁제한 및 소비자 권익 저해 우려를 분석하고, 향후 정책방향 제시 -공정거래위원회(위원장 주병기, 이하 '공정위')는 국내 AI 서비스 시장의 경쟁상황·구조와 주요 경쟁 및 소비자 이슈를 종합적으로 분석한 「AI 서비스 시장과 경쟁(AI Downstream Market and Competition)」 정책보고서를 발간한다. 이번 정책보고서는 공정위가 2022년부터 지속적으로 추진해 온 AI 생태계에 관한 실태조사 및 정책연구*의 일환으로서, 그간의 연구 성",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620075&tblKey=GMN",
+          "filename": "261230(조간) AI 서비스 시장과 경쟁 정책보고서 발간.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620076&tblKey=GMN",
+          "filename": "261230(조간) AI 서비스 시장과 경쟁 정책보고서 발간.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620078&tblKey=GMN",
+          "filename": "(별첨) AI 서비스 시장과 경쟁 정책보고서 전문.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T03:10:36.200056+00:00"
+    },
+    {
+      "title": "2026년 지주회사 소유․출자 현황 및 수익 구조 분석․공개",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795745",
+      "agency": "공정거래위원회",
+      "agencyCode": "ftc",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "2026년 지주회사 소유․출자 현황 및 수익 구조 분석․공개- 지주회사 체제 전환집단 지난 10년간 증가세 지속, 올해 48개 ('26.9월 기준)- 지주회사 행위제한 규정, 단순·투명한 출자구조 유지에 실질적 기여- 지주회사 규제 우회하는 출자구조, 지주회사 체제 밖 계열사를 통한 지배력 확대 및 사익편취 가능성 지속 점검 필요공정거래위원회(위원장 주병기, 이하 '공정위')는「독점규제 및 공정거래에 관한 법률」(이하 '법')상 지주회사의 소유·출자 현황과 수익 구조를 분석·공개하였다. 공정위는 지주회사 제도의 운영 효과를 점검하고",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620070&tblKey=GMN",
+          "filename": "261230(조간)2026년 지주회사 소유출자 현황 및 수익구조 분석 공개.hwpx"
+        },
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620072&tblKey=GMN",
+          "filename": "(별첨)2026년 지주회사 소유출자 현황 및 수익구조 분석 공개.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620071&tblKey=GMN",
+          "filename": "261230(조간)2026년 지주회사 소유출자 현황 및 수익구조 분석 공개.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T03:10:36.200056+00:00"
+    },
+    {
+      "title": "2026년 경쟁제한적 규제 개선방안 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795744",
+      "agency": "공정거래위원회",
+      "agencyCode": "ftc",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "2026년 경쟁제한적 규제 개선방안 발표- 전자서명인증업무 운영기준 준수사실 인정제도 개선, 방위산업 시장 경쟁 촉진, 전기설비 시험·측정 시장 지역제한 개선 등 20건 - 공정거래위원회(위원장 주병기, 이하 '공정위')는 신규사업자의 시장진입을 저해하거나 기업의 사업활동을 제약해 온 경쟁제한적 규제 20건에 대하여 관계부처와의 협의를 통해 개선안을 마련하고, 규제합리화위원회('26.12.4)에 보고하였다. 공정위는 매년 시장분석 결과, 사업자단체 등 정책 수요자와 전문가의 폭넓은 의견수렴을 바탕으로 진입제한, 사업 활동 제약 등 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620066&tblKey=GMN",
+          "filename": "261230(조간) 2026년 경쟁제한적 규제 개선방안 발표.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620067&tblKey=GMN",
+          "filename": "261230(조간) 2026년 경쟁제한적 규제 개선방안 발표.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T03:10:36.200056+00:00"
+    },
+    {
+      "title": "국민건강보험공단 총인건비 운영실태 점검",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795749",
+      "agency": "감사원",
+      "agencyCode": "",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "국민건강보험공단 총인건비 운영실태 점검 자세한 내용은 첨부파일 확인해주세요.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620101&tblKey=GMN",
+          "filename": "(20261229)보도자료(국민건강보험공단 총인건비 운영실태 점검).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620099&tblKey=GMN",
+          "filename": "공개문 전문.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620100&tblKey=GMN",
+          "filename": "(20261229)보도자료(국민건강보험공단 총인건비 운영실태 점검).pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T03:10:36.200056+00:00"
     },
     {
       "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
@@ -3652,8 +3865,8 @@
           "filename": "(보도자료) 검찰총장후보추천위원회 회의 결과 (배포즉시보도).pdf"
         }
       ],
-      "_attAt": "2026-12-28T21:08:51.076655+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-29T03:10:36.200056+00:00",
+      "_attRev": 3
     },
     {
       "title": "[보도자료] 국무조정실장 주재 광주 군 공항 이전사업 지원위원회",
@@ -3674,8 +3887,8 @@
           "filename": "261228 제1회 광주 군 공항 이전사업 지원위원회.pdf"
         }
       ],
-      "_attAt": "2026-12-28T21:08:51.076655+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-29T03:10:36.200056+00:00",
+      "_attRev": 3
     },
     {
       "title": "[보도자료] 2026 조세심판원 심포지엄 및 우수심판례 보고회",
@@ -3696,8 +3909,8 @@
           "filename": "261228_2026 조세심판원 심포지엄 및 우수심판례 보고회 보도자료.pdf"
         }
       ],
-      "_attAt": "2026-12-28T21:08:51.076655+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-29T03:10:36.200056+00:00",
+      "_attRev": 3
     },
     {
       "title": "[보도참고] 카드뮴 초과 검출된 수입 데침 고사리 회수 조치",
