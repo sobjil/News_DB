@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T06:56:56.022770+00:00",
-  "count": 2778,
+  "updated": "2026-12-29T07:12:05.902296+00:00",
+  "count": 2780,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -2418,6 +2418,48 @@
         }
       ],
       "_attAt": "2026-12-29T06:56:46.274850+00:00"
+    },
+    {
+      "title": "청소년·청년의 참신한 시선으로 '마약제로 대한민국' 우수사례 확산",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795844",
+      "agency": "식품의약품안전처",
+      "agencyCode": "mfds",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "청소년·청년의 참신한 시선으로 '마약제로 대한민국' 우수사례 확산",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620606&tblKey=GMN",
+          "filename": "[26.12.29.(화) 보도참고자료] 청소년·청년의 참신한 시선으로 ‘마약제로 대한민국’ 우수사례 확산.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620607&tblKey=GMN",
+          "filename": "[26.12.29.(화) 보도참고자료] 청소년·청년의 참신한 시선으로 ‘마약제로 대한민국’ 우수사례 확산.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T07:11:47.262664+00:00"
+    },
+    {
+      "title": "\"경찰의 존재 이유를 다시 묻고, 지향점을 국민으로 바꾸다\" 「경찰개혁 100일, 국민께 드리는 보고」 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795843",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "\"경찰의 존재 이유를 다시 묻고, 지향점을 국민으로 바꾸다\" 「경찰개혁 100일, 국민께 드리는 보고」 개최 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620566&tblKey=GMN",
+          "filename": "261229(1530) 경찰개혁 100일 보고회 개최(경찰개혁단).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620565&tblKey=GMN",
+          "filename": "261229(1530) 경찰개혁 100일 보고회 개최(경찰개혁단).pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T07:11:47.262664+00:00"
     },
     {
       "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
