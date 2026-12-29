@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T08:41:52.710145+00:00",
-  "count": 2795,
+  "updated": "2026-12-29T08:56:48.478701+00:00",
+  "count": 2796,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -2795,6 +2795,27 @@
         }
       ],
       "_attAt": "2026-12-29T08:41:45.263374+00:00"
+    },
+    {
+      "title": "새만금 제2산단 인허가 절차 본격화",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795871",
+      "agency": "새만금개발청",
+      "agencyCode": "sda",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "□ 새만금개발청(청장 문성요, 이하 '새만금청')과 새만금개발공사(사장 나경균, 이하 '새만금공사')는 12월 29일 새만금 제2산업단지 통합개발계획 승인 신청을 계기로 인허가 절차를 본격 추진한다고 밝혔다. ㅇ새만금공사는 지난해 3월 새만금 제2산단에 대한 사업시행자로 지정된 이후 산업, 도시계획, 경관 등 5개 분야 전문가 자문 등을 거쳐 통합개발계획안을 마련하였고, 이날(29일) 새만금청에 승인을 신청했다.□ 새만금청과 새만금공사는 최근 새만금에서의 기업 투자 활성화 상황에 발맞춰 산업용지를 안정적으로 공급하고, 미래 첨단산업",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620737&tblKey=GMN",
+          "filename": "새만금 제2산단 인허가 절차 본격화.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620738&tblKey=GMN",
+          "filename": "새만금 제2산단 인허가 절차 본격화.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T08:56:45.231726+00:00"
     },
     {
       "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
