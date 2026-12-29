@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T14:22:17.342977+00:00",
+  "updated": "2026-12-29T14:36:59.315047+00:00",
   "count": 2797,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
@@ -2835,21 +2835,22 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198620707&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620727&tblKey=GMN",
           "filename": "(261229)보도자료-서천_지진발생에_따른_산사태취약지역_등_점검완료.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198620708&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620728&tblKey=GMN",
           "filename": "(261229)보도자료-서천_지진발생에_따른_산사태취약지역_등_점검완료.pdf"
         },
         {
           "ext": "hwp",
-          "url": "https://www.korea.kr/common/download.do?fileId=198620706&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620726&tblKey=GMN",
           "filename": "(261229)보도자료-서천_지진발생에_따른_산사태취약지역_등_점검완료.hwp"
         }
       ],
-      "_attAt": "2026-12-29T08:26:52.846712+00:00"
+      "_attAt": "2026-12-29T14:36:55.299897+00:00",
+      "_attRev": 1
     },
     {
       "title": "[보도참고자료] 12·29 여객기참사 중간보고서 공개",
@@ -2870,7 +2871,8 @@
           "filename": "261229_12.29 여객기참사 중간보고서 공개 보도참고자료.pdf"
         }
       ],
-      "_attAt": "2026-12-29T08:26:52.846712+00:00"
+      "_attAt": "2026-12-29T14:36:55.299897+00:00",
+      "_attRev": 1
     },
     {
       "title": "농촌창업 네트워크 성과공유회 개최 네트워크 출범 후 9개월 동안의 결실!",
