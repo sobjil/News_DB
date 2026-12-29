@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T08:12:22.246154+00:00",
-  "count": 2792,
+  "updated": "2026-12-29T08:26:57.676938+00:00",
+  "count": 2794,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -2726,6 +2726,53 @@
         }
       ],
       "_attAt": "2026-12-29T08:11:59.093921+00:00"
+    },
+    {
+      "title": "산림청, 서천 지진 발생지역 926개소 전수점검 완료···\"이상 없음\" 확인",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795869",
+      "agency": "산림청",
+      "agencyCode": "forest",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "산림청, 서천 지진 발생지역 926개소 전수점검 완료···\"이상 없음\" 확인- 균열·지표면 변위·계측시설 이상 등 특이사항 미확인 - 산림청(청장 박은식)은 지난 22일 발생한 충청남도 서천군 지진에 따른 산사태 등 2차 산림재난을 예방하기 위해 진앙지 반경 30km 이내 산사태취약지역과 사방댐, 땅밀림 우려지역 등 총 926개소를 대상으로 긴급 현장 전수점검을 실시한 결과, 모든 대상지에서 이상이 없는 것으로 확인됐다고 29일 밝혔다. 이번 점검은 지난 22일 오후 11시 58분경 충남 서천군 동쪽 9km 지역에서 규모 3.6의 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620707&tblKey=GMN",
+          "filename": "(261229)보도자료-서천_지진발생에_따른_산사태취약지역_등_점검완료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620708&tblKey=GMN",
+          "filename": "(261229)보도자료-서천_지진발생에_따른_산사태취약지역_등_점검완료.pdf"
+        },
+        {
+          "ext": "hwp",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620706&tblKey=GMN",
+          "filename": "(261229)보도자료-서천_지진발생에_따른_산사태취약지역_등_점검완료.hwp"
+        }
+      ],
+      "_attAt": "2026-12-29T08:26:52.846712+00:00"
+    },
+    {
+      "title": "[보도참고자료] 12·29 여객기참사 중간보고서 공개",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795867",
+      "agency": "국무조정실",
+      "agencyCode": "opm",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "12.29 여객기참사 중간보고서 공개- 둔덕·조류 등 연구용역 결과와 사고 원인 분석은 최종보고서에 반영 예정□ 항공·철도사고조사위원회(이하 '위원회')는 2024년 12월 29일 무안국제공항에서 발생한 제주항공 2216편 사고와 관련하여, 사고조사 진행 상황과 조사 과정에서 제기된 안전 문제 등을 담은 중간보고서*를 12월 29일 위원회 홈페이지를 통해 공개한다.* 중간보고서: 국제민간항공기구(ICAO) 부속서 13 제6.6항 및 「항공·철도사고조사위원회 운영규정」 제44조에 따라, 사고 발생 후 12개월 이내에 최종보고서를 공표",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620699&tblKey=GMN",
+          "filename": "261229_12.29 여객기참사 중간보고서 공개 보도참고자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620700&tblKey=GMN",
+          "filename": "261229_12.29 여객기참사 중간보고서 공개 보도참고자료.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T08:26:52.846712+00:00"
     },
     {
       "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
