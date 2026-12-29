@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-29T05:56:53.714368+00:00",
-  "count": 2768,
+  "updated": "2026-12-29T06:12:01.607284+00:00",
+  "count": 2772,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -369,7 +369,8 @@
           "filename": "261229 [국방부 보도자료] 국방 허위조작정보 온라인 제보센터 개설.pdf"
         }
       ],
-      "_attAt": "2026-12-28T23:59:58.236678+00:00"
+      "_attAt": "2026-12-29T06:11:50.146795+00:00",
+      "_attRev": 1
     },
     {
       "title": "산업부·노동부, 국제표준에 앞서 「휴머노이드 로봇 안전가이드」 선제 마련",
@@ -2185,6 +2186,95 @@
         }
       ],
       "_attAt": "2026-12-29T05:56:46.026740+00:00"
+    },
+    {
+      "title": "국민 10명 중 9명, \"한국 사람이라는 것이 자랑스럽다\"",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795826",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "국민 10명 중 9명, \"한국 사람이라는 것이 자랑스럽다\" 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1229]문체부보도자료-2026년 한국인의 의식 가치관 조사 결과 발표.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620486&tblKey=GMN",
+          "filename": "[1229]문체부보도자료-2026년 한국인의 의식 가치관 조사 결과 발표.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620485&tblKey=GMN",
+          "filename": "[1229]문체부보도자료-2026년 한국인의 의식 가치관 조사 결과 발표.pdf"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620487&tblKey=GMN",
+          "filename": "2026년 한국인의 의식·가치관 조사 주요 결과 보고서.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T06:11:50.146795+00:00"
+    },
+    {
+      "title": "과기정통부, 국내 주요 클라우드 기업(CSP) 보안 간담회 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795825",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "과기정통부, 국내 주요 클라우드 기업(CSP) 보안 간담회 개최 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620481&tblKey=GMN",
+          "filename": "261230 조간 (보도) 과기정통부, 국내 주요 클라우드 기업(CSP) 보안 간담회 개최.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620482&tblKey=GMN",
+          "filename": "261230 조간 (보도) 과기정통부, 국내 주요 클라우드 기업(CSP) 보안 간담회 개최.pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T06:11:50.146795+00:00"
+    },
+    {
+      "title": "70년 만에 달라지는 공영 항로 운영 체계, 공공기관 위탁 운영 시행",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795827",
+      "agency": "해양수산부",
+      "agencyCode": "mof",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "70년 만에 달라지는 공영 항로 운영 체계, 공공기관 위탁 운영 시행 - 내년 1월 1일부터 서해 권역 9개 공영항로를 한국해양교통안전공단이 운영 - 2028년부터는 28개 전체 공영항로로 확대 해양수산부(장관 황종우)는 공영 항로의 안전하고 안정적인 운영과 이용객의 편의 증진을 위해 내년 1월 1일(금)부터 서해 권역의 9개 공영 항로* 운영을 한국해양교통안전공단에 위탁한다고 밝혔다. * 인천권역 : 인천-풍·육도, 하리-서검충남권역 : 대천-외연, 오천-선촌, 구도-고파, 안흥-가의전북권역 : 군산-개야, 군산-어청, 군산-연도",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620489&tblKey=GMN",
+          "filename": "261231(조간) 70년 만에 달라지는 공영 항로 운영 체계, 공공기관 위탁 운영 시행(연안해운과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620488&tblKey=GMN",
+          "filename": "261231(조간) 70년 만에 달라지는 공영 항로 운영 체계, 공공기관 위탁 운영 시행(연안해운과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T06:11:50.146795+00:00"
+    },
+    {
+      "title": "법무부, 「교정시설 조성 부지 선정 공모」 결과 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795828",
+      "agency": "법무부",
+      "agencyCode": "moj",
+      "pubDate": "2026-12-29T00:00:00+09:00",
+      "description": "법무부, 「교정시설 조성 부지 선정 공모」 결과 발표법무부(장관 이용철)는 교정시설 과밀화 개선 및 입지 선정 과정의 사회적 갈등을 최소화하기 위해 2026년 8월 28일부터 전국 지방자치단체를 대상으로 교정시설 유치를 위한 \"교정시설 조성 부지 선정 공모\"사업을 진행하였습니다. [※ 상세내용 첨부파일 참조]",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620497&tblKey=GMN",
+          "filename": "(보도자료) 법무부, 「교정시설 조성 부지 선정 공모」 결과 발표 (배포즉시보도).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198620496&tblKey=GMN",
+          "filename": "(보도자료) 법무부, 「교정시설 조성 부지 선정 공모」 결과 발표 (배포즉시보도).pdf"
+        }
+      ],
+      "_attAt": "2026-12-29T06:11:50.146795+00:00"
     },
     {
       "title": "자율주행 실증 무대 전국으로… 교통취약지역 이동도 더 편리하게",
