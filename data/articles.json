@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T05:37:10.621540+00:00",
-  "count": 2758,
+  "updated": "2026-12-30T05:52:09.793878+00:00",
+  "count": 2759,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -279,7 +279,8 @@
           "filename": "제2차 공공디자인 진흥 종합계획(2026~2030).pdf"
         }
       ],
-      "_attAt": "2026-12-29T23:36:58.354423+00:00"
+      "_attAt": "2026-12-30T05:52:01.768700+00:00",
+      "_attRev": 1
     },
     {
       "title": "불법사이트 긴급·접속차단 제도 시행 이후 불법사이트 이용 경험 응답자 74.4%가 이용 중단 또는 감소",
@@ -300,7 +301,8 @@
           "filename": "[1230]문체부보도자료-콘텐츠 무료 보기 사이트 노출도 조사 결과 발표.pdf"
         }
       ],
-      "_attAt": "2026-12-29T23:36:58.354423+00:00"
+      "_attAt": "2026-12-30T05:52:01.768700+00:00",
+      "_attRev": 1
     },
     {
       "title": "'26.11월 산업활동동향 및 평가",
@@ -312,16 +314,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198621008&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621032&tblKey=GMN",
           "filename": "★261230 (보도자료) 11월 산업활동동향_Final.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198621009&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621033&tblKey=GMN",
           "filename": "★261230 (보도자료) 11월 산업활동동향_Final.pdf"
         }
       ],
-      "_attAt": "2026-12-29T23:51:57.351520+00:00"
+      "_attAt": "2026-12-30T05:52:01.768700+00:00",
+      "_attRev": 1
     },
     {
       "title": "방한 관광객 역대 최다 2,260만 명 달성 등 문체부 주역 58명에게 특별성과 포상",
@@ -2635,6 +2638,27 @@
         }
       ],
       "_attAt": "2026-12-30T05:36:57.320894+00:00"
+    },
+    {
+      "title": "'2026 방송매체 이용행태 조사' 결과 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796050",
+      "agency": "방송미디어통신위원회",
+      "agencyCode": "kmcc",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "description": "'2026 방송매체 이용행태 조사' 결과 발표 - 일상생활 및 재해·재난 상황 시 TV의 필수매체 인식 확대 - 유료 OTT 이용 확대와 광고형 요금제 성장, 계정공유·결합 등 구독방식 다변화 - OTT의 AI 추천 기능을 통한 새로운 콘텐츠 시청 경험 및 선택 편의성 인식 - 유료방송 가입률과 방송프로그램(실시간다시보기) 이용의 감소세 지속 티브이(TV) 이용률은 전년 대비 소폭 하락했지만, 일상생활 및 재해재난 상황에서 필수매체로서의 인식은 높아진 것으로 나타났다. 유료 온라인동영상서비스(OTT) 이용 확대와 구독 방식의 다변화",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621530&tblKey=GMN",
+          "filename": "261230 (보도자료) ‘2026 방송매체 이용행태 조사’ 결과 발표.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621529&tblKey=GMN",
+          "filename": "261230 (보도자료) ‘2026 방송매체 이용행태 조사’ 결과 발표.pdf"
+        }
+      ],
+      "_attAt": "2026-12-30T05:52:01.768700+00:00"
     },
     {
       "title": "2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.",
