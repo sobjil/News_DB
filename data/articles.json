@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T07:50:49.354356+00:00",
-  "count": 2787,
+  "updated": "2026-12-30T08:05:55.486857+00:00",
+  "count": 2788,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1223,7 +1223,8 @@
           "filename": "261230_보도자료_2026 고용 어워즈 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-30T01:51:56.676229+00:00"
+      "_attAt": "2026-12-30T08:05:45.743101+00:00",
+      "_attRev": 1
     },
     {
       "title": "장관, 접경지역 주민들과 세밑인사",
@@ -1235,16 +1236,17 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198621199&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621211&tblKey=GMN",
           "filename": "261230 (통일부 보도자료) 장관, 접경지역 주민들과 세밑인사.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198621200&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621212&tblKey=GMN",
           "filename": "261230 (통일부 보도자료) 장관, 접경지역 주민들과 세밑인사.pdf"
         }
       ],
-      "_attAt": "2026-12-30T01:51:56.676229+00:00"
+      "_attAt": "2026-12-30T08:05:45.743101+00:00",
+      "_attRev": 1
     },
     {
       "title": "판례 속 법조문, 이제 적용 당시 법령으로 바로 본다",
@@ -3328,6 +3330,27 @@
         }
       ],
       "_attAt": "2026-12-30T07:50:43.123210+00:00"
+    },
+    {
+      "title": "[보도자료] 국무조정실장 주재 외국인력통합정책협의회 및 외국인력정책위원회",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796094",
+      "agency": "국무조정실",
+      "agencyCode": "opm",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "description": "내년도 비전문 외국인력 19.2만명 도입 추진- 고용허가(E-9) 7.5만명, 계절근로(E-8) 11만 7천명 - 업종별 수급전망 및 수요조사 결과와 내년 경기 전망 반영1. '27년 비전문 외국인력 도입규모□ 정부는 12월 30일(수) 임기근 국무조정실장 주재로 제3차 외국인력통합정책협의회를 개최하고 2027년 비전문 외국인력을 19.2만명 수준에서 도입하기로 하였다.ㅇ 정부는 외국인력 활용의 체계적･통합적 관리를 위해 고용허가(E-9), 계절근로(E-8), 선원취업(E-10) 등 비전문 외국인력의 도입 규모를 협의·조정하는 체계",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621817&tblKey=GMN",
+          "filename": "261230 외국인력통합정책협의회 및 외국인력정책위원회(최종).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621818&tblKey=GMN",
+          "filename": "261230 외국인력통합정책협의회 및 외국인력정책위원회(최종).pdf"
+        }
+      ],
+      "_attAt": "2026-12-30T08:05:45.743101+00:00"
     },
     {
       "title": "2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.",
