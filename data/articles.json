@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T10:20:43.940698+00:00",
-  "count": 2797,
+  "updated": "2026-12-30T10:35:46.073045+00:00",
+  "count": 2798,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -120,8 +120,8 @@
           "filename": "(12.30.(수) 조간 보도자료) 소방 안전 관리부터 시설 점검 보고까지 소방서 방문없이%2C 이제 정부24에서 해결.hwpx"
         }
       ],
-      "_attAt": "2026-12-30T04:21:58.916574+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-30T10:35:41.286948+00:00",
+      "_attRev": 2
     },
     {
       "title": "축산물 현장 부담은 낮추고, 안전기준은 높인다",
@@ -3579,6 +3579,27 @@
         }
       ],
       "_attAt": "2026-12-30T09:50:42.401063+00:00"
+    },
+    {
+      "title": "한-UAE 외교장관 통화(12.30.) 결과",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796126",
+      "agency": "외교부",
+      "agencyCode": "mofa",
+      "pubDate": "2026-12-30T00:00:00+09:00",
+      "description": "임웅순 외교장관은 UAE측 요청에 따라 12.30.(수) 압둘라 빈 자이드 알 나흐얀(H.H. Sheikh Abdullah bin Zayed Al Nahyan) UAE 부총리 겸 외교장관과 취임 후 전화 통화를 갖고, ▴양국 관계, ▴고위급 교류 등에 대해 의견을 교환하였다. 양 장관은 한-UAE 특별 전략적 동반자 관계가 1980년 수교 이래 쌓아온 상호 신뢰를 바탕으로 꾸준히 발전해 왔음을 평가하였다. 특히 올해 중동 정세가 불안정한 가운데 양국 간 신뢰와 유대가 한층 공고해졌다고 평가하고, '100년을 함께할 동반자'로서 양국",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621933&tblKey=GMN",
+          "filename": "[26-1086](보도자료) 한-UAE 외교장관 통화(12.30.) 결과.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198621934&tblKey=GMN",
+          "filename": "[26-1086](보도자료) 한-UAE 외교장관 통화(12.30.) 결과.pdf"
+        }
+      ],
+      "_attAt": "2026-12-30T10:35:41.286948+00:00"
     },
     {
       "title": "2026년, 국민성장펀드는 총 34.7조원의 자금을 첨단전략산업에 공급하였습니다.",
