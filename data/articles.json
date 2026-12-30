@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-30T20:50:58.205367+00:00",
-  "count": 2664,
+  "updated": "2026-12-30T21:06:01.171686+00:00",
+  "count": 2669,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,111 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796146",
+      "agency": "과학기술정보통신부",
+      "agencyCode": "msit",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.※ 대용량 첨부파일은 바로보기가 지원되지 않으니, 첨부파일명을 클릭하여 확인하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622076&tblKey=GMN",
+          "filename": "261231 석간 (보도) 외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622077&tblKey=GMN",
+          "filename": "261231 석간 (보도) 외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간.pdf"
+        }
+      ],
+      "_attAt": "2026-12-30T21:05:44.960127+00:00"
+    },
+    {
+      "title": "새벽 4시부터 모두의카드 추가 환급, 내년부터 교통비 혜택 더 넓어진다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796150",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "새벽 4시부터 모두의카드 추가 환급, 내년부터 교통비 혜택 더 넓어진다 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622086&tblKey=GMN",
+          "filename": "261231(석간) 새벽 4시부터 모두의카드 추가 환급 내년부터 교통비 혜택 더 넓어진다(광역교통경제과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622087&tblKey=GMN",
+          "filename": "261231(석간) 새벽 4시부터 모두의카드 추가 환급 내년부터 교통비 혜택 더 넓어진다(광역교통경제과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-30T21:05:44.960127+00:00"
+    },
+    {
+      "title": "'26년 11월 주택통계",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796149",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "'26년 11월 주택통계 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622084&tblKey=GMN",
+          "filename": "261231(석간)_26년_11월_주택통계(주택정책과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622085&tblKey=GMN",
+          "filename": "261231(석간)_26년_11월_주택통계(주택정책과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-30T21:05:44.960127+00:00"
+    },
+    {
+      "title": "개발할 땅, 보전할 땅 더욱 쉽고 빠르게 검토한다",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796148",
+      "agency": "국토교통부",
+      "agencyCode": "molit",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "개발할 땅, 보전할 땅 더욱 쉽고 빠르게 검토한다 관련 보도자료 내용입니다. 자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622082&tblKey=GMN",
+          "filename": "261231(석간)_개발할_땅__보전할_땅_더욱_쉽고_빠르게_검토한다(도시정책과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622083&tblKey=GMN",
+          "filename": "261231(석간)_개발할_땅__보전할_땅_더욱_쉽고_빠르게_검토한다(도시정책과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-30T21:05:44.960127+00:00"
+    },
+    {
+      "title": "[12.31.목.석간] 2026년 감염병 예방행태 실태조사 상·하반기 종합 결과 발표",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796147",
+      "agency": "질병관리청",
+      "agencyCode": "kdca",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "2026년 감염병 예방행태 실태조사 상·하반기 종합 결과 발표- 화장실 이용 후 손씻기 실천율 86.5%(전년 84.1%), 비누 사용 손씻기 실천율 47.1%(전년 45.0%) 각각 2.4%p, 2.1%p 상승 - 비누 사용 손씻기를 실천한 사람 중 30초 이상 '올바른 손씻기' 실천율 11.8%, 전년(10.3%) 대비 1.5%p 상승- 손씻기 자기보고와 관찰 결과 간 차이 확인… 올바른 손씻기 습관 형성을 위한 교육·홍보 및 실천환경 조성 필요질병관리청(청장 임승관)은 일상생활에서의 감염병 예방행태 실천 현황을 파악하고 정책 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622080&tblKey=GMN",
+          "filename": "[12.31.목.석간] 2026년 감염병 예방행태 실태조사 상‧하반기 종합 결과 발표.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622081&tblKey=GMN",
+          "filename": "[12.31.목.석간] 2026년 감염병 예방행태 실태조사 상‧하반기 종합 결과 발표.pdf"
+        }
+      ],
+      "_attAt": "2026-12-30T21:05:44.960127+00:00"
+    },
     {
       "title": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 혜택",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156795906",
@@ -1685,8 +1790,8 @@
           "filename": "261230(보도자료)_태릉CC부터_쪽방촌_사업까지_속도낸다_도심_사업_곳곳_본궤도(주택공급정책과).pdf"
         }
       ],
-      "_attAt": "2026-12-30T14:50:43.800332+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-30T21:05:44.960127+00:00",
+      "_attRev": 3
     },
     {
       "title": "'26년 하반기 특화주택 공모사업 선정결과",
@@ -1707,8 +1812,8 @@
           "filename": "261231(조간)_26년_하반기_특화주택_선정결과(청년주거정책과).pdf"
         }
       ],
-      "_attAt": "2026-12-30T14:50:43.800332+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-30T21:05:44.960127+00:00",
+      "_attRev": 3
     },
     {
       "title": "국민 주거안정을 위한 공적임대주택 공급에 속도를 낸다",
@@ -1729,8 +1834,8 @@
           "filename": "261231(조간)_국민_주거안정을_위한_공적임대주택_공급에_속도를_낸다(주택기금과_등).pdf"
         }
       ],
-      "_attAt": "2026-12-30T14:50:43.800332+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-30T21:05:44.960127+00:00",
+      "_attRev": 3
     },
     {
       "title": "K-소비재 중남미 산·관·학 포럼 개최",
@@ -1751,8 +1856,8 @@
           "filename": "1230(31조간)중남미대양주통상팀, K-소비재 중남미 산‧관‧학 포럼 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-30T14:50:43.800332+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-30T21:05:44.960127+00:00",
+      "_attRev": 3
     },
     {
       "title": "소년의 사회복귀와 피해자 권리보호까지… 법무부,「소년사법제도 개선을 위한 정책토론회」개최",
@@ -3534,8 +3639,8 @@
           "filename": "261230_보도자료_외국인력정책위원회 개최.pdf"
         }
       ],
-      "_attAt": "2026-12-30T14:50:43.800332+00:00",
-      "_attRev": 1
+      "_attAt": "2026-12-30T21:05:44.960127+00:00",
+      "_attRev": 2
     },
     {
       "title": "법무부, 출입국·이민행정 홈페이지 재구축 추진",
