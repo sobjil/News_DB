@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T10:50:49.371979+00:00",
+  "updated": "2026-12-31T11:05:46.368867+00:00",
   "count": 2763,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
@@ -1896,21 +1896,22 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198622417&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622441&tblKey=GMN",
           "filename": "(261231)보도자료-2027년_달라지는_산림정책_및_제도.hwpx"
         },
         {
           "ext": "pdf",
-          "url": "https://www.korea.kr/common/download.do?fileId=198622418&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622442&tblKey=GMN",
           "filename": "(261231)보도자료-2027년_달라지는_산림정책_및_제도.pdf"
         },
         {
           "ext": "hwp",
-          "url": "https://www.korea.kr/common/download.do?fileId=198622416&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622440&tblKey=GMN",
           "filename": "(261231)보도자료-2027년_달라지는_산림정책_및_제도.hwp"
         }
       ],
-      "_attAt": "2026-12-31T05:05:42.227766+00:00"
+      "_attAt": "2026-12-31T11:05:44.000755+00:00",
+      "_attRev": 1
     },
     {
       "title": "기상청 인사발령(4급 전보)",
