@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T05:50:49.497908+00:00",
-  "count": 2752,
+  "updated": "2026-12-31T06:05:46.032606+00:00",
+  "count": 2753,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1956,6 +1956,27 @@
         }
       ],
       "_attAt": "2026-12-31T05:50:44.134512+00:00"
+    },
+    {
+      "title": "[보도자료] 한성숙 국무총리, 연말연시 안전 관련 지시",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796262",
+      "agency": "국무조정실",
+      "agencyCode": "opm",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "한성숙 국무총리, 연말연시 안전 관련 지시□ 한성숙 국무총리는 연말연시 전국에 한파 및 대설이 예상됨에 따라 관계부처에 다음과 같이 지시하였다.ㅇ 행안부, 국토부, 농식품부 등 관계부처 및 지방정부는 도로 및 노후주택, 농·축산시설, 비닐하우스 등 한파 및 강설에 취약한 시설·지역을 집중관리 하고, 강설 시 신속한 복구를 위한 제설장비·제설제 보유 상황 및 인력투입 계획 등도 집중점검 할 것- 재난 대응을 위한 비상 근무체계를 점검하고, 비상 시 신속한 주민대피 조치를 위한 연락체계도 철저히 점검할 것ㅇ 행안부, 복지부, 지방정부 ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622505&tblKey=GMN",
+          "filename": "261231 연말연시 안전 관련 국무총리 지시.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622506&tblKey=GMN",
+          "filename": "261231 연말연시 안전 관련 국무총리 지시.pdf"
+        }
+      ],
+      "_attAt": "2026-12-31T06:05:42.321023+00:00"
     },
     {
       "title": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 혜택",
