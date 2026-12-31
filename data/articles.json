@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T01:06:02.073680+00:00",
-  "count": 2711,
+  "updated": "2026-12-31T01:20:48.751589+00:00",
+  "count": 2713,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1053,6 +1053,48 @@
         }
       ],
       "_attAt": "2026-12-31T01:05:41.547270+00:00"
+    },
+    {
+      "title": "문체부, 스포츠·공연 복합형 돔구장 건립 후보지로 부산 북항과 인천문학경기장 일원 부지 선정",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796206",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "문체부, 스포츠·공연 복합형 돔구장 건립 후보지로 부산 북항과 인천문학경기장 일원 부지 선정 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1231]문체부보도자료-스포츠·공연 복합형 돔구장 건립 후보지 선정.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622240&tblKey=GMN",
+          "filename": "[1231]문체부보도자료-스포츠·공연 복합형 돔구장 건립 후보지 선정.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622239&tblKey=GMN",
+          "filename": "[1231]문체부보도자료-스포츠·공연 복합형 돔구장 건립 후보지 선정.pdf"
+        }
+      ],
+      "_attAt": "2026-12-31T01:20:44.012038+00:00"
+    },
+    {
+      "title": "지방세입 체납관리단 내년 1만 명으로 확대, 체납자 1,200만 명 전수 확인",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796204",
+      "agency": "행정안전부",
+      "agencyCode": "mois",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "- 올해 2천 명이 약 212만 명 체납자 살펴, 11월까지 체납액 802억 원 징수- 100만 원 미만 소액 체납자 중심에서 체납액 관계없이 전체 체납자로 확대 \"공무원들이야 매번 세금 내라, 과태료 내라 체납 독촉만 하는 줄 알았지... 내 얘기 잘 들어주고 같이 고민해 줘서 고마워요.\" 부산 해운대구 지방세입 체납관리단과 전화 상담을 한 체납자 A 씨의 이야기다. 이처럼 체납자에게 먼저 다가가 납부하지 못한 이유를 살피고, 각자의 상황에 맞는 해결 방안을 함께 찾는 '지방세입 체납관리단'이 내년에는 1만 명 규모로 확대된다. ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622234&tblKey=GMN",
+          "filename": "261231 (석간) 지방세입 체납관리단 내년 1만 명으로 확대 체납자 1 200만 명 전수 확인(지방세정책과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622235&tblKey=GMN",
+          "filename": "261231 (석간) 지방세입 체납관리단 내년 1만 명으로 확대 체납자 1 200만 명 전수 확인(지방세정책과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-31T01:20:44.012038+00:00"
     },
     {
       "title": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 혜택",
