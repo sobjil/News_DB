@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T07:06:11.935799+00:00",
-  "count": 2758,
+  "updated": "2026-12-31T07:21:03.691344+00:00",
+  "count": 2759,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1120,7 +1120,8 @@
           "filename": "[1231]문체부보도자료-스포츠·공연 복합형 돔구장 건립 후보지 선정.pdf"
         }
       ],
-      "_attAt": "2026-12-31T01:20:44.012038+00:00"
+      "_attAt": "2026-12-31T07:20:58.065610+00:00",
+      "_attRev": 1
     },
     {
       "title": "지방세입 체납관리단 내년 1만 명으로 확대, 체납자 1,200만 명 전수 확인",
@@ -1141,7 +1142,8 @@
           "filename": "261231 (석간) 지방세입 체납관리단 내년 1만 명으로 확대 체납자 1 200만 명 전수 확인(지방세정책과).pdf"
         }
       ],
-      "_attAt": "2026-12-31T01:20:44.012038+00:00"
+      "_attAt": "2026-12-31T07:20:58.065610+00:00",
+      "_attRev": 1
     },
     {
       "title": "축산물 현장 부담은 낮추고, 안전기준은 높인다",
@@ -2112,6 +2114,27 @@
         }
       ],
       "_attAt": "2026-12-31T06:50:43.186733+00:00"
+    },
+    {
+      "title": "경찰청장, 서울 보신각 '제야의 종' 타종행사 인파 안전관리 현장점검",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796277",
+      "agency": "경찰청",
+      "agencyCode": "npa",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "경찰청장, 서울 보신각 '제야의 종' 타종행사 인파 안전관리 현장점검 관련 보도자료 내용입니다.자세한 내용은 첨부파일을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622595&tblKey=GMN",
+          "filename": "261231(1200) 경찰청장 서울 보신각 현장점검(대테러).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622596&tblKey=GMN",
+          "filename": "261231(1200) 경찰청장 서울 보신각 현장점검(대테러).pdf"
+        }
+      ],
+      "_attAt": "2026-12-31T07:20:58.065610+00:00"
     },
     {
       "title": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 혜택",
