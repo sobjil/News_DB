@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T04:06:06.739145+00:00",
-  "count": 2740,
+  "updated": "2026-12-31T04:20:49.406072+00:00",
+  "count": 2742,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -204,11 +204,12 @@
       "attachments": [
         {
           "ext": "hwpx",
-          "url": "https://www.korea.kr/common/download.do?fileId=198622100&tblKey=GMN",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622101&tblKey=GMN",
           "filename": "(12.31.(목) 조간 보도자료) 소방서장급 지휘관 교육%2C 4주에서 6개월로 대폭 확대.hwpx"
         }
       ],
-      "_attAt": "2026-12-30T22:20:41.020735+00:00"
+      "_attAt": "2026-12-31T04:20:42.706878+00:00",
+      "_attRev": 1
     },
     {
       "title": "'우수 웰니스 관광지 88선'으로 특별한 여행 경험하세요",
@@ -1683,6 +1684,48 @@
         }
       ],
       "_attAt": "2026-12-31T03:20:43.871839+00:00"
+    },
+    {
+      "title": "2027년 국방부 이렇게 달라집니다.",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796244",
+      "agency": "국방부",
+      "agencyCode": "mnd",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "2027년 국방부 이렇게 달라집니다. - 병역자원 확보 및 AI･첨단기술을 활용한 국방 역량 강화 추진 - ▴초급간부의 월 평균 보수 인상(하사 1호봉 300만원 수준으로 인상),▴상비예비군 제도 확대 운영('27년 7,000명으로 확대),▴예비군훈련 참가비 인상(동원훈련Ⅰ형 기준 13만원 수준으로 인상)□ 국방부는 \"승리하는 대한민국 국군\" 육성을 위해 병역자원 감소에 대응한 군 인력 및 전투력 확보와 AI·첨단기술을 활용한 국방 역량 강화 등 안보환경 변화에 대비한 정책을 추진하고 있습니다.□ 미래 병역자원 감소에 대응하여 우수",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622397&tblKey=GMN",
+          "filename": "261231 [국방부 보도자료] 2027년 국방부 이렇게 달라집니다.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622398&tblKey=GMN",
+          "filename": "261231 [국방부 보도자료] 2027년 국방부 이렇게 달라집니다.pdf"
+        }
+      ],
+      "_attAt": "2026-12-31T04:20:42.706878+00:00"
+    },
+    {
+      "title": "한준호 장관, 연말연시 대설·한파·다중운집인파 총력 대응 지시",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796243",
+      "agency": "행정안전부",
+      "agencyCode": "mois",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "- 취약구간 사전점검·통제, 선제적 제설 및 한파 취약계층 밀착 관리 추진- 인파사고 위험장소 사전 점검, 기관간 긴밀한 협력체계 구축·운영행정안전부 한준호 장관은 오늘(31일)부터 중부지방을 중심으로 예보된 대설과 전국적인 강추위, 연말연시 해넘이·해맞이 행사 인파 밀집에 대비해 정부와 지방정부의 역량을 결집한 '총력 대응태세' 확립을 강조했다. 특히 예상치 못한 인명피해를 예방하기 위해 다음 4가지 중점사항을 지시했다.1. [취약계층 보호] 한파 취약계층 밀착 관리 및 동파 예방 • 강추위가 동반되는 만큼 홀로 지내는 어르신, ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622395&tblKey=GMN",
+          "filename": "261231 (즉시) 한준호 장관 연말연시 대설‧한파‧다중운집인파 총력 대응 지시(자연재난대응과).hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622396&tblKey=GMN",
+          "filename": "261231 (즉시) 한준호 장관 연말연시 대설‧한파‧다중운집인파 총력 대응 지시(자연재난대응과).pdf"
+        }
+      ],
+      "_attAt": "2026-12-31T04:20:42.706878+00:00"
     },
     {
       "title": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 혜택",
