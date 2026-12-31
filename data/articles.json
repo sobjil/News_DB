@@ -1,6 +1,6 @@
 {
-  "updated": "2026-12-31T02:05:49.452928+00:00",
-  "count": 2725,
+  "updated": "2026-12-31T02:21:04.917963+00:00",
+  "count": 2729,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -1352,6 +1352,90 @@
         }
       ],
       "_attAt": "2026-12-31T02:05:41.137900+00:00"
+    },
+    {
+      "title": "스포츠윤리센터 이사장에 김미정 용인대 교수 임명",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796226",
+      "agency": "문화체육관광부",
+      "agencyCode": "mcst",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "스포츠윤리센터 이사장에 김미정 용인대 교수 임명 관련 보도자료 내용입니다. 자세한 사항은 붙임파일([1231]문체부보도자료-스포츠윤리센터 신임 이사장 임명.pdf)을 참고하시기 바랍니다.",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622304&tblKey=GMN",
+          "filename": "[1231]문체부보도자료-스포츠윤리센터 신임 이사장 임명.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622303&tblKey=GMN",
+          "filename": "[1231]문체부보도자료-스포츠윤리센터 신임 이사장 임명.pdf"
+        }
+      ],
+      "_attAt": "2026-12-31T02:20:53.565776+00:00"
+    },
+    {
+      "title": "산업통상부, 2026년을 빛낸 우수성과 적극 보상",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796227",
+      "agency": "산업통상부",
+      "agencyCode": "motir",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "산업통상부,2026년을 빛낸 우수성과 적극 보상- 대미 전략투자, 공급망 위기 극복, 산업 경쟁력 강화 등 주요 성과 발굴 -- 올해 세 차례에 걸쳐 총 32건의 우수성과 선정 및 포상 - 산업통상부(장관 김정관, 이하 산업부)는 12월 31일(목) 정부세종청사에서 종무식을 개최하고, 국가적 현안 해결과 국민경제 발전에 기여한 직원 89명에게 총 1억 1,500만 원의 제3차 특별성과포상금을 수여하였다. 금번 특별성과포상은 정책 분야와 AI 활용 분야로 나누어 포상 대상을 선정하였다. 정책 분야에서는 대미 전략투자 이행체계 구축, ",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622307&tblKey=GMN",
+          "filename": "1230(31석간, 31(목) 10시엠바고)혁신행정담당관, 산업통상부, 2026년을 빛낸 우수성과 적극 보상.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622306&tblKey=GMN",
+          "filename": "1230(31석간, 31(목) 10시엠바고)혁신행정담당관, 산업통상부, 2026년을 빛낸 우수성과 적극 보상.pdf"
+        }
+      ],
+      "_attAt": "2026-12-31T02:20:53.565776+00:00"
+    },
+    {
+      "title": "'26.12월 소비자물가 동향",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796225",
+      "agency": "재정경제부",
+      "agencyCode": "moef",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "'26.12월 소비자물가 동향 보도자료입니다.자세한 사항은 첨부파일을 참고하시기 바랍니다문의. 재정경제부 민생경제국 물가정책과 권기민 (044-215-2822)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622301&tblKey=GMN",
+          "filename": "261231 12월 소비자물가 동향 보도자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622302&tblKey=GMN",
+          "filename": "261231 12월 소비자물가 동향 보도자료.pdf"
+        }
+      ],
+      "_attAt": "2026-12-31T02:20:53.565776+00:00"
+    },
+    {
+      "title": "'26.11월 국세수입 동향",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796224",
+      "agency": "재정경제부",
+      "agencyCode": "moef",
+      "pubDate": "2026-12-31T00:00:00+09:00",
+      "description": "'26.11월 국세수입 동향입니다. * 자세한 내용은 첨부자료를 참고하여 주시기 바랍니다.문의. 재정경제부 조세총괄정책관 조세추계과 기노선 (044-215-4123)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622299&tblKey=GMN",
+          "filename": "26.11월 국세수입 현황 보도자료.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622300&tblKey=GMN",
+          "filename": "26.11월 국세수입 현황 보도자료.pdf"
+        }
+      ],
+      "_attAt": "2026-12-31T02:20:53.565776+00:00"
     },
     {
       "title": "2027년 노인 의료급여 수급권자 건강검진 확대로 건강보험 가입자와 동일 혜택",
@@ -4737,8 +4821,8 @@
           "filename": "(보도자료) 비자정책 혁신으로 관광산업 키우고 지역경제 활력 불어넣는다 (배포즉시보도).pdf"
         }
       ],
-      "_attAt": "2026-12-30T20:05:58.076780+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-31T02:20:53.565776+00:00",
+      "_attRev": 3
     },
     {
       "title": "[보도자료] 국무조정실장 주재 외국인력통합정책협의회 및 외국인력정책위원회",
@@ -4759,8 +4843,8 @@
           "filename": "261230 외국인력통합정책협의회 및 외국인력정책위원회(최종).pdf"
         }
       ],
-      "_attAt": "2026-12-30T20:20:43.552966+00:00",
-      "_attRev": 2
+      "_attAt": "2026-12-31T02:20:53.565776+00:00",
+      "_attRev": 3
     },
     {
       "title": "여름철 재난과 추석 연휴에도국민 곁을 지킨 유공자 포상",
