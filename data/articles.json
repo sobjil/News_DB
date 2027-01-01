@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-01T02:26:44.461561+00:00",
-  "count": 2640,
+  "updated": "2027-01-01T02:41:46.341420+00:00",
+  "count": 2641,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -82,6 +82,27 @@
         }
       ],
       "_attAt": "2027-01-01T02:11:46.347691+00:00"
+    },
+    {
+      "title": "20207년 고용노동부 장관 신년사",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796296",
+      "agency": "고용노동부",
+      "agencyCode": "moel",
+      "pubDate": "2027-01-01T00:00:00+09:00",
+      "description": "존경하는 국민 여러분! 사랑하는 전국의 고용노동가족 여러분!2027년 정미년(丁未年), 붉은 양의 해가 밝았습니다.지난 한 해 우리 노동부는'모두가 행복하게 일할 수 있는 나라'를 만들기 위해쉼 없이 달려왔습니다.그 과정에서 미래를 고민하는 청년부터현장 노동자들, 플랫폼프리랜서 등 노무제공자까지 수많은 분들을 만나 이야기를 들었습니다. 일하고 싶다는 소망, 생활이 조금 더 나아지기를바라는 꿈은 한결같았습니다. 고용노동부는 일하는 사람의 생명·안전을 지키는특공대가 되고자 했습니다.땀 흘려 일한 보상을 제대로 받을 수 있도록전국의 노동",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622802&tblKey=GMN",
+          "filename": "2027년 고용노동부 장관 신년사.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622801&tblKey=GMN",
+          "filename": "2027년 고용노동부 장관 신년사.pdf"
+        }
+      ],
+      "_attAt": "2027-01-01T02:41:43.407671+00:00"
     },
     {
       "title": "외국 투자가를 위한 「한국 데이터센터 투자 가이드북」 발간",
