@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T07:56:44.878937+00:00",
-  "count": 2501,
+  "updated": "2027-01-02T08:11:47.725388+00:00",
+  "count": 2502,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -62,6 +62,27 @@
     "행정중심복합도시건설청"
   ],
   "articles": [
+    {
+      "title": "임웅순 외교부장관, 중동 지역 재외국민 안전 긴급 점검",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796308",
+      "agency": "외교부",
+      "agencyCode": "mofa",
+      "pubDate": "2027-01-02T00:00:00+09:00",
+      "description": "외교부는 오늘(1.2) 오후 임웅순 장관 주재로 중동 지역 15개 공관* 및 해수부·국방부·국토부 등 유관기관 참석 하에 재외국민보호대책본부 회의를 개최하여 현지 체류 우리 국민의 안전을 긴급 점검하고 안전 대책을 논의했다.* 주사우디대사관, 주젯다총영사관, 주예멘대사관, 주이란대사관, 주이스라엘대사관, 주쿠웨이트대사관, 주요르단대사관, 주바레인대사관, 주이라크대사관, 주이집트대사관, 주레바논대사관, 주카타르대사관, 주오만대사관, 주아랍에미리트대사관, 주두바이총영사관 임 장관은 \"미국 현지 시간으로 1월 1일, 미국과 이스라엘이 테",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622893&tblKey=GMN",
+          "filename": "[27-001](보도자료) 임웅순 외교부장관, 중동 지역 재외국민 안전 긴급 점검.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622894&tblKey=GMN",
+          "filename": "[27-001](보도자료) 임웅순 외교부장관, 중동 지역 재외국민 안전 긴급 점검.pdf"
+        }
+      ],
+      "_attAt": "2027-01-02T08:11:44.077210+00:00"
+    },
     {
       "title": "2026년 12월 및 연간 수출입 동향",
       "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796295",
