@@ -1,6 +1,6 @@
 {
-  "updated": "2027-01-02T09:41:46.081205+00:00",
-  "count": 2502,
+  "updated": "2027-01-02T09:56:46.780692+00:00",
+  "count": 2503,
   "retentionDays": 30,
   "source": "korea.kr pressReleaseList.do (HTML scrape; RSS/API discontinued 2026-07)",
   "agencies": [
@@ -82,6 +82,27 @@
         }
       ],
       "_attAt": "2027-01-02T08:11:44.077210+00:00"
+    },
+    {
+      "title": "중동상황 관련 관계기관 합동 긴급 경제상황점검회의 개최",
+      "url": "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156796309",
+      "agency": "재정경제부",
+      "agencyCode": "moef",
+      "pubDate": "2027-01-02T00:00:00+09:00",
+      "description": "정부는 1월 2일(토) 17시 권대영 재정경제부 제1차관 주재로 산업통상부 차관, 금융위원회 부위원장, 한국은행 부총재, 금융감독원 수석부원장 등이 참석한 가운데 「관계기관 합동 긴급 경제상황점검회의」를 개최하여, 금일 재개된 미국과 이스라엘의 이란 공습 상황과 그 파급 영향 등을 점검했다.※ 자세한 내용은 첨부를 참고해주시기 바랍니다.※문의. 재정경제부 경제정책국 경제분석과 전예지 (044-215-2732)",
+      "attachments": [
+        {
+          "ext": "hwpx",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622903&tblKey=GMN",
+          "filename": "270102_보도자료_중동상황_관계기관_합동_긴급_상황점검회의.hwpx"
+        },
+        {
+          "ext": "pdf",
+          "url": "https://www.korea.kr/common/download.do?fileId=198622904&tblKey=GMN",
+          "filename": "270102_보도자료_중동상황_관계기관_합동_긴급_상황점검회의.pdf"
+        }
+      ],
+      "_attAt": "2027-01-02T09:56:43.413568+00:00"
     },
     {
       "title": "2026년 12월 및 연간 수출입 동향",
